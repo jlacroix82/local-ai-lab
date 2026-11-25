@@ -1,0 +1,38 @@
+{
+  "target": "Qwen/Qwen3.8-Flash-Next-FP8",
+  "model_revision": "236dfdf285828023ca3bcd3f37366c58a3469b13",
+  "runtime_image_id": "sha256:fc120ece0a388cc0aa1caad4a9f1cd92113484ab7ec2fd0efadd62585be05bf8",
+  "gpu": "NVIDIA GB10",
+  "serving_nodes": 4,
+  "tensor_parallel_size": 4,
+  "expert_parallel_size": 4,
+  "hermes_commit": "caafe5389ae585ef77387a962aee05b1bcf17029",
+  "driver": "580.178.04",
+  "linux_kernel": "7.0.0-1024-nvidia",
+  "host_page_bytes": 4096,
+  "max_num_seqs": 8,
+  "max_model_len": 524288,
+  "max_num_batched_tokens": 8192,
+  "memory_utilization": 0.6,
+  "kv_cache_dtype_setting": "auto",
+  "shared_kv_tokens": 1139958,
+  "speculative_config": {
+    "method": "mtp",
+    "num_speculative_tokens": 3
+  },
+  "clock_cap_mhz": {
+    "CPU": 2000,
+    "GPU": 2000
+  },
+  "resource_gates": {
+    "available_memory_gib": 8,
+    "peak_gpu_c": 80,
+    "peak_acpi_c": 90
+  },
+  "engine_version": "v0.1.dev20073+g8e685d198",
+  "per_request_prefill_limit": {
+    "baseline": "unset",
+    "candidate": 2048
+  },
+  "cuda_graphs": "FULL_DECODE_ONLY"
+}

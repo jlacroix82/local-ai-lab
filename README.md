@@ -4,6 +4,7 @@ I run local AI on hardware I can measure. I’m interested in how long it takes 
 
 ## Lab Notes
 
+- **[06: What one long prompt does to seven active agents](notes/06-qwen-flash-next-prefill-under-load.md)** On Qwen TP4, a 2,048-token prefill limit cut the median longest decode pause from 5.47 to 1.06 seconds during a fresh 100K prompt.
 - **[05: Inkling 2 Mini on one GB10 at 2 GHz](notes/05-inkling2-mini-gb10.md)** DSpark raised end-to-end C16 code output from 131 to 192 tok/s. The note includes first-token latency, prefix reuse, and checked coding and tool work.
 - **[04: Will full GLM-5.3 K4 fit on four Sparks?](notes/04-glm53-k4-tp4-preflight.md)** The weights passed a small CPU split check. The TensorFold launch estimate exceeded the available memory, even with a compact core.
 - **[03: When a finished turn waits for its batch](notes/03-pico-independent-turns.md)** Independent completion reduced the warm foreground tool wait on Pico TP4 from 28.7 seconds to 0.82 seconds.
