@@ -1,0 +1,19 @@
+engine,task,context,checked_patch,exactly_one_write,agent_complete,verified,first_tool_s,wall_s,initial_native_prompt,qwen_user_prompt_tokens,target_in_retrieval,writes
+qwen,liveness endpoint,full,False,True,False,False,51.346718315035105,157.0912071610801,102456,99228,True,1
+qwen,liveness endpoint,retrieved,True,True,True,True,8.562172618927434,45.470983983017504,13989,10753,True,1
+qwen,tool forwarding,full,True,True,True,True,53.056481912964955,101.31838532094844,101921,98697,True,1
+qwen,tool forwarding,retrieved,False,True,False,False,10.52096108510159,134.83574074599892,13715,10483,True,1
+qwen,thread state update,full,False,False,False,False,41.573679332854226,132.044624685077,102360,99846,True,3
+qwen,thread state update,retrieved,False,False,False,False,5.845676477998495,66.58803632715717,13302,10782,True,0
+pico,liveness endpoint,retrieved,True,True,True,True,5.123920804820955,20.5025245109573,13606,10753,True,1
+pico,liveness endpoint,full,True,True,True,True,15.876463526161388,40.65927931293845,101413,99228,True,1
+pico,tool forwarding,retrieved,True,True,True,True,4.793622088851407,41.30620898399502,13414,10483,True,1
+pico,tool forwarding,full,True,True,True,True,13.380177528131753,51.65499040088616,100868,98697,True,1
+pico,thread state update,retrieved,False,False,False,False,3.6780970878899097,47.3807378411293,13228,10782,True,3
+pico,thread state update,full,False,False,False,False,16.12840538099408,63.367407721001655,101465,99846,True,5
+inkling,liveness endpoint,full,True,True,True,True,65.71497131697834,80.74297989811748,124978,99228,True,1
+inkling,liveness endpoint,retrieved,True,True,True,True,7.999413104029372,29.513224432012066,16539,10753,True,1
+inkling,tool forwarding,full,True,True,True,True,64.57476101489738,93.42397456802428,124260,98697,True,1
+inkling,tool forwarding,retrieved,True,True,True,True,6.424131941981614,29.981821862980723,16263,10483,True,1
+inkling,thread state update,full,False,False,False,False,66.77825860516168,313.4523622931447,126162,99846,True,4
+inkling,thread state update,retrieved,False,False,False,False,6.8169843659270555,147.07875475892797,16548,10782,True,6

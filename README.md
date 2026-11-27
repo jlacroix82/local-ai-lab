@@ -4,6 +4,7 @@ I run local AI on hardware I can measure. I’m interested in how long it takes 
 
 ## Lab Notes
 
+- **[07 · Two Qwen replicas on four DGX Sparks](notes/07-qwen-flash-next-two-tp2.md)** Two NVFP4 TP2 replicas reached 248 code and 200 prose tok/s at C8 on the same four Sparks, with 2 GHz CPU and GPU caps.
 - **[06: What one long prompt does to seven active agents](notes/06-qwen-flash-next-prefill-under-load.md)** On Qwen TP4, a 2,048-token prefill limit cut the median longest decode pause from 5.47 to 1.06 seconds during a fresh 100K prompt.
 - **[05: Inkling 2 Mini on one GB10 at 2 GHz](notes/05-inkling2-mini-gb10.md)** DSpark raised end-to-end C16 code output from 131 to 192 tok/s. The note includes first-token latency, prefix reuse, and checked coding and tool work.
 - **[04: Will full GLM-5.3 K4 fit on four Sparks?](notes/04-glm53-k4-tp4-preflight.md)** The weights passed a small CPU split check. The TensorFold launch estimate exceeded the available memory, even with a compact core.
