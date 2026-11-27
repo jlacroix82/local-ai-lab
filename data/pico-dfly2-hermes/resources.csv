@@ -1,0 +1,9 @@
+profile,tp_rank,min_available_gib,peak_gpu_c,peak_acpi_c,peak_sampled_graphics_mhz,swapout_delta_pages,rail_0_transmitted_activity,rail_1_transmitted_activity
+dspark,0,25.01938247680664,61,65.8,1989,7,True,True
+dspark,1,25.288471221923828,58,62.3,1989,5,True,True
+dspark,2,26.783676147460938,65,67.8,1982,6,True,True
+dspark,3,26.635303497314453,62,65.4,1969,0,True,True
+dfly2,0,11.150142669677734,64,68.0,1989,1,True,True
+dfly2,1,25.227882385253906,59,63.2,1989,4,True,True
+dfly2,2,26.53034210205078,67,69.7,1982,3,True,True
+dfly2,3,26.70166778564453,63,66.9,1989,0,True,True

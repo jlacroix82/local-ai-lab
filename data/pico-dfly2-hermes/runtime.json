@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-27",
+  "hardware": {
+    "gb10_nodes": 4,
+    "target_tensor_parallel_size": 4,
+    "roce_rails": 2,
+    "cpu_cap_mhz": 2000,
+    "gpu_cap_mhz": 2000,
+    "memory_floor_gib": 8,
+    "gpu_cutoff_c": 80,
+    "acpi_cutoff_c": 90
+  },
+  "kernel_versions": [
+    "7.0.0-1024-nvidia"
+  ],
+  "pico": {
+    "source_commit": "f2117916f2a4cac0f79fa41680ebd39bf5d42b51",
+    "experiment_patch_sha256": "8bd4ade61a706c11e14535f634c2b4f6a116b914df4bbb91ff4722bc115ed412",
+    "experiment_binary_sha256": "2fcdcddb5053301f082ba7c6c809f5f95c0cfe1d8c45fa72273ffc1ace6f6803",
+    "same_binary_in_both_arms": true,
+    "decode_step_ahead": false,
+    "cuda_compiler": "13.0.88",
+    "configured_context": 131072,
+    "slots": 8,
+    "engram_cache_mib_per_rank": 4096,
+    "session_store_gib_per_rank": 2,
+    "spill_gib_per_rank": 32,
+    "default_max_new_tokens": 32768
+  },
+  "target": {
+    "checkpoint": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "revision": "1bae0e1088993b9b82de08f59de5be5a34e42170",
+    "encoding": "1017"
+  },
+  "dfly2": {
+    "checkpoint": "AngelSlim/DS-V4.1-Flash-DFly2-B6",
+    "revision": "d08e55a6897b1974307ea9771038838de5986e66",
+    "angel_spec_commit": "e02ea36e65d44e6e165c4ba73c139d500e12f2d9",
+    "framework": "PyTorch 2.11.0+cu130",
+    "draft_worker_sha256": "4810770d2e11150b483ace42413aee4dc54a4c707fd3404ad34323e573e7f912",
+    "draft_shard_sha256": {
+      "model-00001-of-00004.safetensors": "3a8d253390daebb7f4279ad4edd0eb0a89561cf0bae610931fbc4c47a497345a",
+      "model-00002-of-00004.safetensors": "95da61fce834e4f2d1f3cc5a80656bd91ce624164cbc7f8d16726cab3e9f8701",
+      "model-00003-of-00004.safetensors": "a2a1480dedc6bbcc9f8f54c928ca6ae11eaf27a979b8de90beb8bdb8bd540e2e",
+      "model-00004-of-00004.safetensors": "0e42e694d739a7a4c07eb6c93be86a55b180f077273f11b129206d126a489a1d"
+    },
+    "proposal_mode": "confidence-product",
+    "drafts_per_block_max": 5,
+    "target_layers": [
+      28,
+      32,
+      36
+    ],
+    "routed_expert_precision": "MXFP4",
+    "dense_weight_precision": "BF16"
+  },
+  "workload": {
+    "hermes_commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+    "temperature": 0,
+    "top_p": 1,
+    "thinking": false,
+    "client_max_output_tokens": null,
+    "concurrency_values": [
+      1,
+      8
+    ],
+    "wave_counts_per_profile": {
+      "1": 2,
+      "8": 1
+    },
+    "first_request_cached_tokens": 0,
+    "first_turn_wrapper_tokens_added_on_dfly2": 3
+  },
+  "paired_fixture_checks": {
+    "1": {
+      "cases": 2,
+      "both_passed": 2,
+      "equal_final_text": 2,
+      "equal_tool_order": 2
+    },
+    "8": {
+      "cases": 8,
+      "both_passed": 8,
+      "equal_final_text": 8,
+      "equal_tool_order": 8
+    }
+  },
+  "short_greedy_checks": {
+    "comparison_exact_visible_responses": 4,
+    "comparison_total_responses_per_arm": 4,
+    "separate_c1_qualification": {
+      "dspark": {
+        "accepted": 80,
+        "verified": 94
+      },
+      "dfly2": {
+        "accepted": 82,
+        "verified": 84
+      }
+    }
+  }
+}
