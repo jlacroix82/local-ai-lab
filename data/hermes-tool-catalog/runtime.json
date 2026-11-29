@@ -1,0 +1,124 @@
+{
+  "measured_date_eastern": "2026-11-28",
+  "hardware": {
+    "platform": "NVIDIA GB10",
+    "cpu_cap_mhz": 2000,
+    "gpu_cap_mhz": 2000,
+    "available_memory_floor_gib": 8,
+    "gpu_cutoff_c": 80,
+    "acpi_cutoff_c": 90,
+    "linux_kernel": "7.0.0-1024-nvidia",
+    "host_page_bytes": 4096,
+    "driver": "580.178.04"
+  },
+  "qwen_tp4": {
+    "target": "Qwen/Qwen3.8-Flash-Next-FP8",
+    "model_revision": "236dfdf285828023ca3bcd3f37366c58a3469b13",
+    "runtime_image_id": "sha256:fc120ece0a388cc0aa1caad4a9f1cd92113484ab7ec2fd0efadd62585be05bf8",
+    "engine_version": "v0.1.dev20073+g8e685d198",
+    "max_model_len": 524288,
+    "serving_nodes": 4,
+    "tensor_parallel_size": 4,
+    "expert_parallel_size": 4,
+    "max_num_seqs": 8,
+    "max_num_batched_tokens": 8192,
+    "speculative_config": {
+      "method": "mtp",
+      "num_speculative_tokens": 3
+    },
+    "kv_cache_dtype_setting": "auto"
+  },
+  "inkling": {
+    "target": "thinkingmachines/Inkling-2-Mini",
+    "model_revision": "ed40e7da625f594fc9c4990f5f66be24873c22d7",
+    "request_context": 262144,
+    "vllm_image_id": "sha256:f95362fc89f98d28a429d7047caa9090ccab881e1c4ffd0385f643627211c6de",
+    "vllm_max_sequences": 16,
+    "vllm_kv_dtype_setting": "auto",
+    "tensorfold_image_id": "sha256:69200f64b446c40b4fc4f5c0674434e27d96e9456a54440ef2876fb5cbec813a",
+    "tensorfold_slots": 8,
+    "tensorfold_kv_dtype": "fp8",
+    "tensorfold_source": "https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold.git",
+    "tensorfold_recipe_commit": "3b210d1fc6a6a040f99add7119c0a7d78f82468c"
+  },
+  "atlas": {
+    "target": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
+    "model_revision": "b9ce18a6887e18c089fdea8509a33e63429a3300",
+    "image_tag": "ghcr.io/enntity/atlas-sparkqwen:1e6ee41b7ba7",
+    "engine_commit": "8a193a8667997274096cedd62b13de0d5334c079",
+    "engine_tree": "6b6125af5fb648f6d596b6febb551aec61ef349e",
+    "patch_sha256": "ce2770f6525624c34645ab6bedd718ebbfd5fc875d74a62be3a48a4edd7f2a38",
+    "binary_sha256": "2e13149c9a8ce9604471978f705e22668f77ee33037bb8821b49d1e4482b379a",
+    "context": 262144,
+    "slots": 8,
+    "gpu_memory_fraction": 0.7,
+    "grammar_tests_passed": 11,
+    "complete_streams": [
+      "auto",
+      "required"
+    ],
+    "hermes_fixtures_passed": 3,
+    "recovery_checks": [
+      {
+        "case": "recovery-1",
+        "argumentless_reads": 2,
+        "injected_errors": 1,
+        "successful_saves": 1,
+        "tool_results_matched_to_call_ids": 3
+      },
+      {
+        "case": "recovery-2",
+        "argumentless_reads": 2,
+        "injected_errors": 1,
+        "successful_saves": 1,
+        "tool_results_matched_to_call_ids": 3
+      }
+    ],
+    "roce_rails_verified": 2
+  },
+  "harness": {
+    "hermes_commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+    "pack_sha256": "3d48f39ca38e8fbbb6d91f2d57a3ff0900a679024c909f2b9b6fe26ae03ecbd7",
+    "unique_jobs": 40,
+    "code_jobs": 20,
+    "stateful_tool_jobs": 20,
+    "optional_lookup_jobs": 12,
+    "turn_limit": 20,
+    "task_wall_s": 180,
+    "temperature": 0,
+    "seed": 1234,
+    "reply_token_cap": null
+  },
+  "timed_resource_summary": {
+    "qwen_work": {
+      "min_available_gib": 13.466529846191406,
+      "max_gpu_c": 55,
+      "max_acpi_c": 58.7,
+      "max_gpu_mhz": 1989
+    },
+    "qwen_history_and_foreground": {
+      "min_available_gib": 14.513748168945312,
+      "max_gpu_c": 55,
+      "max_acpi_c": 58.8,
+      "max_gpu_mhz": 1989
+    },
+    "inkling_resident-vllm": {
+      "min_available_gib": 39.08147430419922,
+      "max_gpu_c": 51,
+      "max_acpi_c": 54.7,
+      "max_gpu_mhz": 1982
+    },
+    "inkling_dspark": {
+      "min_available_gib": 22.95653533935547,
+      "max_gpu_c": 52,
+      "max_acpi_c": 55.4,
+      "max_gpu_mhz": 1982
+    },
+    "inkling_dflash2": {
+      "min_available_gib": 25.628063201904297,
+      "max_gpu_c": 53,
+      "max_acpi_c": 57.7,
+      "max_gpu_mhz": 1982
+    }
+  }
+}

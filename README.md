@@ -4,6 +4,7 @@ I run local AI on hardware I can measure. I’m interested in how long it takes 
 
 ## Lab Notes
 
+- **[09 · What a smaller tool catalog changes for Hermes](notes/09-hermes-tool-catalog.md)** At C8 on four capped GB10s, Qwen reached the first usable tool in 14.25 seconds with discovery versus 24.62 seconds with the full catalog. The full catalog completed more correct jobs per hour.
 - **[08 · DFly2 and DSpark on Pico at 64K](notes/08-pico-dfly2-vs-dspark.md)** Both profiles passed all ten Hermes jobs on four capped GB10s. At C8, DSpark finished the eight jobs in 66.6 seconds and the DFly2 prototype took 99.3 seconds.
 - **[07 · Two Qwen replicas on four DGX Sparks](notes/07-qwen-flash-next-two-tp2.md)** Two NVFP4 TP2 replicas reached 248 code and 200 prose tok/s at C8 on the same four Sparks, with 2 GHz CPU and GPU caps.
 - **[06: What one long prompt does to seven active agents](notes/06-qwen-flash-next-prefill-under-load.md)** On Qwen TP4, a 2,048-token prefill limit cut the median longest decode pause from 5.47 to 1.06 seconds during a fresh 100K prompt.
