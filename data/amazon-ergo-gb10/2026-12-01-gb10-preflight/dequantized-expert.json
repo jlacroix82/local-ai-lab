@@ -1,0 +1,46 @@
+{
+  "source_revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+  "layer": 1,
+  "expert": 0,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "device": "NVIDIA GB10",
+  "sm": [
+    12,
+    1
+  ],
+  "starting_cuda_free_bytes": 32740130816,
+  "peak_torch_allocation_bytes": 168788480,
+  "scope": "One dequantized real expert with BF16 GPU matrix multiplications and a CPU FP32 reference",
+  "relative_rms_limit": 0.02,
+  "results": [
+    {
+      "input_rows": 1,
+      "relative_rms_error": 0.003198889652496604,
+      "bf16_gpu_expert_median_ms": 0.6260973215103149,
+      "samples_ms": [
+        0.6222826639811198,
+        0.6225200096766154,
+        0.6260973215103149,
+        0.6528653303782145,
+        0.6221106847127279,
+        0.6461106538772583,
+        0.6304359833399454
+      ]
+    },
+    {
+      "input_rows": 8,
+      "relative_rms_error": 0.0032362436295239132,
+      "bf16_gpu_expert_median_ms": 0.6451946496963501,
+      "samples_ms": [
+        0.6451946496963501,
+        0.6453306674957275,
+        0.6447759866714478,
+        0.6460426648457845,
+        0.6449626684188843,
+        0.6449013153711954,
+        0.6459879875183105
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+--- a/sglang/srt/arg_groups/model_overrides/ergo.py
++++ b/sglang/srt/arg_groups/model_overrides/ergo.py
+@@ -138,7 +138,18 @@
+             else "deep_gemm"
+         )
+     # DeepGEMM's packed-FP4 GEMM exists for Blackwell only.
+-    if quantization == "mxfp4" and not get_platform().is_sm100:
++    # One experimental path for GB10 using released, static packed weights.
++    gb10_packed_marlin = (
++        _device_capability() == (12, 1)
++        and checkpoint_quantization == "mxfp4"
++        and cfg.moe_runner_backend == "marlin"
++        and effective_a2a_backend == "none"
++    )
++    if (
++        quantization == "mxfp4"
++        and not get_platform().is_sm100
++        and not gb10_packed_marlin
++    ):
+         raise ValueError("Ergo with --quantization mxfp4 requires a Blackwell GPU.")
+     if cfg.moe_a2a_backend == "megamoe":
+         if not get_platform().is_sm100:

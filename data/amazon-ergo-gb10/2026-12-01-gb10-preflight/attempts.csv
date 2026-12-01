@@ -1,0 +1,14 @@
+engine,workload,variant,status,observation
+SGLang,startup,original CLI with automatic backend,failed,Image rejected the obsolete graph-disable flag
+SGLang,startup,original CLI with explicit FlashInfer MXFP4,failed,Image rejected the obsolete graph-disable flag
+SGLang,startup,corrected CLI with automatic backend,failed,Stock MXFP4 capability check rejected SM121 before weights loaded
+SGLang,startup,corrected CLI with explicit FlashInfer MXFP4,failed,Stock MXFP4 capability check rejected SM121 before weights loaded
+SGLang,one released expert,BF16 dequantized reference,passed,Numerical check at one and eight rows
+SGLang,two released experts,Marlin compile attempt,timeout,First kernel compilation exceeded 240 seconds
+SGLang,two released experts,Marlin retry with remote monitor,interrupted,Controller SSH telemetry missed the guard read
+SGLang,two released experts,Marlin cached with on-node guard,passed,All three shapes passed the 2 percent relative RMS gate
+SGLang,offline authored token streams,released tokenizer and parser,passed,All six checks passed
+vLLM,four-layer synthetic model,unmodified image with explicit Marlin,passed,Generated eight greedy tokens and passed preset p90 log-probability gate
+SGLang,four-layer synthetic model,GB10 override with cold compile,watchdog,Engine loaded the weights and hit the 300-second scheduler watchdog during prefill
+SGLang,four-layer synthetic model,GB10 override with retained cache and 600-second watchdog,evaluator_failed,Generation returned and the evaluator had a 54 vs 55 prompt-score alignment error
+SGLang,four-layer synthetic model,GB10 override with retained cache and aligned scores,passed,Generated eight greedy tokens and passed preset p90 log-probability gate
