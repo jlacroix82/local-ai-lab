@@ -1,0 +1,16 @@
+--- a/chat_template.jinja
++++ b/chat_template.jinja
+@@ -2,3 +2,6 @@
+ {%- set effective_reasoning_effort = reasoning_effort if reasoning_effort is defined and reasoning_effort in ['low', 'high'] else 'max' -%}
+-{%- if effective_reasoning_effort is not none -%}<|system|>Reasoning Effort: {{ effective_reasoning_effort | capitalize }}{%- endif -%}
++{%- set thinking_option = thinking | default(none) -%}
++{%- set enable_thinking_option = enable_thinking | default(none) -%}
++{%- set thinking_active = (thinking_option is none and enable_thinking_option is none) or thinking_option or enable_thinking_option -%}
++{%- if thinking_active and effective_reasoning_effort is not none -%}<|system|>Reasoning Effort: {{ effective_reasoning_effort | capitalize }}{%- endif -%}
+ {%- set clear_thinking = clear_thinking if clear_thinking is defined else false -%}
+@@ -255,3 +258,3 @@
+ {%- if add_generation_prompt -%}
+-    <|assistant|>{{- '<think>' -}}
+-{%- endif -%}
++    <|assistant|>{{- '<think>' if thinking_active else '<think></think>' -}}
++{%- endif -%}

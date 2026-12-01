@@ -1,0 +1,337 @@
+{
+  "run_id": "2026-11-30-tp4-2ghz",
+  "dates_local": [
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "hardware": {
+    "nodes": 4,
+    "accelerator": "NVIDIA GB10 (DGX Spark)",
+    "memory_gb_per_node": 128,
+    "tensor_parallel": 4,
+    "cpu_cap_mhz": 2000,
+    "gpu_cap_mhz": 2000,
+    "gpu_stop_c": 80,
+    "acpi_stop_c": 90,
+    "available_ram_floor_gib": 8,
+    "kernel_reserve_gib": 2,
+    "transport": "switched RoCE, two active rails per rank",
+    "separate_load_client": true
+  },
+  "revisions": {
+    "knapcio_recipe": "770d1153062aa916b06591411c61d5c593ea0f03",
+    "mia_recipe": "80be4d6882837d8e0840827ae2aab6124fd48da3",
+    "tensorfold_base": "f350cd3ea253a042e205746928271f9d8f71a82d",
+    "nvfp4_vllm_version": "v0.1.dev20051+g487ecf187",
+    "nvfp4_base_image": "ghcr.io/tonyd2wild/vllm-glm53-flash@sha256:4def0ef644cb2e9814136dcffd5e385e21bc594f48f3b292234051904abe85a6",
+    "tokenizer_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d"
+  },
+  "models": {
+    "exl3": {
+      "repo": "Mia-AiLab/GLM-5.3-Flash-EXL3-4bpw-TensorFold",
+      "revision": "76c0b5173166d2795dd48860f45d8224817f894c"
+    },
+    "nvfp4": {
+      "repo": "nvidia/GLM-5.3-Flash-NVFP4",
+      "revision": "09b04e5e74bca08ca8549fc736d4cdd8624bfde3"
+    },
+    "draft": {
+      "repo": "incoai/GLM-5.3-Flash-DFlash2",
+      "revision": "bf582e4eacc1810f76656d1811693ff6c6737d2a"
+    }
+  },
+  "images_and_platform_by_rank": {
+    "tensorfold-exl3": [
+      {
+        "rank": 0,
+        "local_image_id": "sha256:ba4fd59cbb435c4f75cedfdfb77cd7bc41622dfbad5f9e4aeef7f50a25f09938",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 1,
+        "local_image_id": "sha256:ba4fd59cbb435c4f75cedfdfb77cd7bc41622dfbad5f9e4aeef7f50a25f09938",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 2,
+        "local_image_id": "sha256:ba4fd59cbb435c4f75cedfdfb77cd7bc41622dfbad5f9e4aeef7f50a25f09938",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 3,
+        "local_image_id": "sha256:ba4fd59cbb435c4f75cedfdfb77cd7bc41622dfbad5f9e4aeef7f50a25f09938",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      }
+    ],
+    "nvfp4-6919": [
+      {
+        "rank": 0,
+        "local_image_id": "sha256:85973848ed556f0e5e9563211fd81b8fa4cad8b6dfe2a9da7bd7eca4b369d2b5",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 1,
+        "local_image_id": "sha256:903c2541079de46f89cf6692c0cbea10c0dc7fc9a16c408f7015c48bd420d244",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 2,
+        "local_image_id": "sha256:b58a24221a5c69f35c2810e9af3132a9ae17cd31aa0e77df8a8445c218faf214",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 3,
+        "local_image_id": "sha256:3ca30f5ec0ef1867955dc6d1b5584933d51bc5daabec0038bc12fb07a48150b2",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      }
+    ],
+    "nvfp4-4615": [
+      {
+        "rank": 0,
+        "local_image_id": "sha256:85973848ed556f0e5e9563211fd81b8fa4cad8b6dfe2a9da7bd7eca4b369d2b5",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 1,
+        "local_image_id": "sha256:903c2541079de46f89cf6692c0cbea10c0dc7fc9a16c408f7015c48bd420d244",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 2,
+        "local_image_id": "sha256:b58a24221a5c69f35c2810e9af3132a9ae17cd31aa0e77df8a8445c218faf214",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      },
+      {
+        "rank": 3,
+        "local_image_id": "sha256:3ca30f5ec0ef1867955dc6d1b5584933d51bc5daabec0038bc12fb07a48150b2",
+        "kernel": "7.0.0-1024-nvidia",
+        "page_size_bytes": 4096,
+        "driver": "580.178.04"
+      }
+    ]
+  },
+  "tensorfold_exl3": {
+    "version": "1.1.9",
+    "weight_bpw": 4,
+    "dense_bits": 8,
+    "head_bits": 8,
+    "slot_limit": 8,
+    "dflash2_draft_linear_bits": 4,
+    "prefix_cache_gib": 6,
+    "kv_dtype": "fp8",
+    "max_model_len": 262144,
+    "template_sha256": "6cab6fd8d664f750ace48e349ffe94fcc28f46c86b1ea3d27b0100228e62c2d8"
+  },
+  "nvfp4": {
+    "profile": "switched",
+    "target_layout": "NVFP4 experts with the recipe's lossless 8-bit dense layout",
+    "draft_layout": "FP8 conversion of the pinned DFlash2 checkpoint",
+    "utilization_target": 0.7,
+    "kv_cache_bytes_per_rank": 17179869184,
+    "kv_format": "fp8_e4m3",
+    "max_num_seqs": 32,
+    "max_model_len": 262144,
+    "max_num_batched_tokens": [
+      6919,
+      4615
+    ],
+    "long_prefill_token_threshold": 0,
+    "speculation": {
+      "method": "dflash",
+      "model": "incoai/GLM-5.3-Flash-DFlash2",
+      "num_speculative_tokens": 7,
+      "kv_cache_dtype": "auto",
+      "num_speculative_tokens_per_batch_size": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          3,
+          27,
+          3
+        ],
+        [
+          28,
+          28,
+          6
+        ],
+        [
+          29,
+          29,
+          4
+        ],
+        [
+          30,
+          30,
+          2
+        ],
+        [
+          31,
+          32,
+          1
+        ]
+      ],
+      "rejection_sample_method": "standard"
+    },
+    "graphs": {
+      "mode": 0,
+      "cudagraph_mode": "FULL_DECODE_ONLY",
+      "cudagraph_capture_sizes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        32,
+        33,
+        35,
+        36,
+        39,
+        40,
+        42,
+        44,
+        45,
+        48,
+        49,
+        50,
+        52,
+        54,
+        55,
+        56,
+        60,
+        63,
+        64,
+        65,
+        66,
+        70,
+        72,
+        75,
+        77,
+        78,
+        80,
+        84,
+        88,
+        90,
+        91,
+        96,
+        98,
+        104,
+        105,
+        112,
+        120,
+        128,
+        160,
+        192,
+        224,
+        256
+      ],
+      "max_cudagraph_capture_size": 256
+    },
+    "prefix_caching": true,
+    "chunked_prefill": true,
+    "thinking_off_template_sha256": "f8b639bb4b4089bccba81590830d312f0aa2051653876d069c1c4a1fa77c9c9d",
+    "remote_read_only_weight_loading_ranks": 1,
+    "launcher_host_compaction": false,
+    "observed_kv_pool_tokens": {
+      "6919": 1962921,
+      "4615": 2011388
+    }
+  },
+  "workloads": {
+    "sparkdash": {
+      "version": "1.8.8",
+      "source_revision": "754f40a7454fed1d26d47d1d68dd7bef930ce5ca",
+      "concurrency": [
+        1,
+        8
+      ],
+      "decode_repeats_per_cell": 3,
+      "temperature": 0,
+      "thinking": false,
+      "native_output_tokens_per_stream": 256
+    },
+    "hermes": {
+      "workers": 8,
+      "waves": 3,
+      "code_jobs": 10,
+      "tool_jobs": 14,
+      "reasoning_effort": "low",
+      "temperature": 0,
+      "turn_limit": 20,
+      "agent_budget_s": 180,
+      "reply_token_cap": null,
+      "fixture_pack_sha256": "3d48f39ca38e8fbbb6d91f2d57a3ff0900a679024c909f2b9b6fe26ae03ecbd7",
+      "harness_sha256": "eb3c7bddfd8f3f63bdaf10aaf5cc89bd44416635c5259e8c940585633b2f0fa3"
+    },
+    "foreground": {
+      "approximate_long_input_tokens": 53000,
+      "arrival_offset_seconds": 0.5,
+      "repeats_per_condition": 3,
+      "exl3_background": "low-effort Hermes prompt guide inherited",
+      "nvfp4_background": "explicit thinking-off marker request"
+    }
+  },
+  "comparability": {
+    "decode_waves_equal_prompts_and_native_input_counts": 12,
+    "exl3_to_nvfp4_initial_job_requests_equal": 8,
+    "exl3_to_nvfp4_initial_job_requests_equal_after_date_normalization": 24,
+    "nvfp4_budget_pair_initial_job_requests_equal": 24,
+    "offline_thinking_off_protocol_inputs_matched_to_tensorfold_after_patch": 33
+  },
+  "external_reference": {
+    "report_date": "2026-09-29",
+    "tested_stack_commit_prefix": "3edfbc9",
+    "gpu_cap_mhz": 2200,
+    "c8_waves_per_workload": 1,
+    "c8_prose_decode_tps": 231.1,
+    "c8_code_decode_tps": 267.5
+  }
+}

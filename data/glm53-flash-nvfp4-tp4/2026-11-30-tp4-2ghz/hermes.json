@@ -1,0 +1,800 @@
+{
+  "tensorfold-exl3": [
+    {
+      "wave": 1,
+      "workers": 8,
+      "elapsed_s": 60.71198458503932,
+      "peak_overlapping_outputs": 2,
+      "jobs": [
+        {
+          "case": "code-07",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 57.66622073203325,
+          "first_complete_tool_s": 9.35923197073862,
+          "tool_rounds": 8,
+          "native_output_tokens": 386
+        },
+        {
+          "case": "code-04",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 48.90648747282103,
+          "first_complete_tool_s": 13.084655412938446,
+          "tool_rounds": 4,
+          "native_output_tokens": 227
+        },
+        {
+          "case": "tool-08",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 40.54693248774856,
+          "first_complete_tool_s": 6.9932326609268785,
+          "tool_rounds": 5,
+          "native_output_tokens": 87
+        },
+        {
+          "case": "tool-11",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 37.567570914980024,
+          "first_complete_tool_s": 5.133023210335523,
+          "tool_rounds": 4,
+          "native_output_tokens": 82
+        },
+        {
+          "case": "code-06",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 51.17711131228134,
+          "first_complete_tool_s": 11.178416379261762,
+          "tool_rounds": 4,
+          "native_output_tokens": 239
+        },
+        {
+          "case": "tool-05",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 28.10434329509735,
+          "first_complete_tool_s": 8.436234817840159,
+          "tool_rounds": 4,
+          "native_output_tokens": 76
+        },
+        {
+          "case": "tool-03",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 25.867473538964987,
+          "first_complete_tool_s": 4.815147276967764,
+          "tool_rounds": 3,
+          "native_output_tokens": 69
+        },
+        {
+          "case": "tool-10",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 36.42126524215564,
+          "first_complete_tool_s": 3.5436835237778723,
+          "tool_rounds": 4,
+          "native_output_tokens": 81
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "workers": 8,
+      "elapsed_s": 74.4348639040254,
+      "peak_overlapping_outputs": 3,
+      "jobs": [
+        {
+          "case": "code-08",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 70.99218319589272,
+          "first_complete_tool_s": 11.770226385910064,
+          "tool_rounds": 7,
+          "native_output_tokens": 398
+        },
+        {
+          "case": "tool-14",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 28.131313126068562,
+          "first_complete_tool_s": 4.59668987011537,
+          "tool_rounds": 4,
+          "native_output_tokens": 80
+        },
+        {
+          "case": "code-01",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 50.541442721150815,
+          "first_complete_tool_s": 4.015417182352394,
+          "tool_rounds": 4,
+          "native_output_tokens": 270
+        },
+        {
+          "case": "code-10",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 68.069443104323,
+          "first_complete_tool_s": 7.843989967368543,
+          "tool_rounds": 6,
+          "native_output_tokens": 375
+        },
+        {
+          "case": "tool-01",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 22.24386108899489,
+          "first_complete_tool_s": 6.893851084169,
+          "tool_rounds": 4,
+          "native_output_tokens": 74
+        },
+        {
+          "case": "code-02",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 51.783122580032796,
+          "first_complete_tool_s": 9.074653686955571,
+          "tool_rounds": 4,
+          "native_output_tokens": 261
+        },
+        {
+          "case": "tool-13",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 33.706263926345855,
+          "first_complete_tool_s": 3.5000166301615536,
+          "tool_rounds": 4,
+          "native_output_tokens": 98
+        },
+        {
+          "case": "code-03",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 70.71573973912746,
+          "first_complete_tool_s": 9.934976536314934,
+          "tool_rounds": 7,
+          "native_output_tokens": 397
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "workers": 8,
+      "elapsed_s": 55.702464589849114,
+      "peak_overlapping_outputs": 2,
+      "jobs": [
+        {
+          "case": "tool-04",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 23.942229844164103,
+          "first_complete_tool_s": 3.783152734860778,
+          "tool_rounds": 3,
+          "native_output_tokens": 71
+        },
+        {
+          "case": "tool-12",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 39.063048595096916,
+          "first_complete_tool_s": 7.191060529090464,
+          "tool_rounds": 4,
+          "native_output_tokens": 98
+        },
+        {
+          "case": "tool-07",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 30.4518402190879,
+          "first_complete_tool_s": 5.277004868257791,
+          "tool_rounds": 4,
+          "native_output_tokens": 79
+        },
+        {
+          "case": "code-09",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 46.10254478408024,
+          "first_complete_tool_s": 13.016284772660583,
+          "tool_rounds": 4,
+          "native_output_tokens": 265
+        },
+        {
+          "case": "tool-06",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 37.699343778193,
+          "first_complete_tool_s": 3.6105509949848056,
+          "tool_rounds": 4,
+          "native_output_tokens": 97
+        },
+        {
+          "case": "tool-02",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 22.196945297997445,
+          "first_complete_tool_s": 5.398694274015725,
+          "tool_rounds": 3,
+          "native_output_tokens": 70
+        },
+        {
+          "case": "code-05",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 52.41025264840573,
+          "first_complete_tool_s": 10.032100407406688,
+          "tool_rounds": 5,
+          "native_output_tokens": 411
+        },
+        {
+          "case": "tool-09",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 40.2792622721754,
+          "first_complete_tool_s": 6.984135593287647,
+          "tool_rounds": 4,
+          "native_output_tokens": 100
+        }
+      ]
+    }
+  ],
+  "nvfp4-6919": [
+    {
+      "wave": 1,
+      "workers": 8,
+      "elapsed_s": 59.0158839346841,
+      "peak_overlapping_outputs": 8,
+      "jobs": [
+        {
+          "case": "code-07",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 54.95029498497024,
+          "first_complete_tool_s": 27.309787595178932,
+          "tool_rounds": 10,
+          "native_output_tokens": 389
+        },
+        {
+          "case": "code-04",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 48.67719513177872,
+          "first_complete_tool_s": 27.269274891819805,
+          "tool_rounds": 4,
+          "native_output_tokens": 237
+        },
+        {
+          "case": "tool-08",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 40.59972995193675,
+          "first_complete_tool_s": 27.68327724514529,
+          "tool_rounds": 5,
+          "native_output_tokens": 87
+        },
+        {
+          "case": "tool-11",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 37.77545567508787,
+          "first_complete_tool_s": 11.882332250941545,
+          "tool_rounds": 4,
+          "native_output_tokens": 82
+        },
+        {
+          "case": "code-06",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 48.48237275099382,
+          "first_complete_tool_s": 27.182757820002735,
+          "tool_rounds": 4,
+          "native_output_tokens": 251
+        },
+        {
+          "case": "tool-05",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 39.16345302388072,
+          "first_complete_tool_s": 27.22615821287036,
+          "tool_rounds": 4,
+          "native_output_tokens": 76
+        },
+        {
+          "case": "tool-03",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 35.82335979305208,
+          "first_complete_tool_s": 11.193951890803874,
+          "tool_rounds": 3,
+          "native_output_tokens": 68
+        },
+        {
+          "case": "tool-10",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 38.6279051550664,
+          "first_complete_tool_s": 10.98387846397236,
+          "tool_rounds": 4,
+          "native_output_tokens": 81
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "workers": 8,
+      "elapsed_s": 44.543987481854856,
+      "peak_overlapping_outputs": 8,
+      "jobs": [
+        {
+          "case": "code-08",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 40.035926850978285,
+          "first_complete_tool_s": 10.004874982871115,
+          "tool_rounds": 7,
+          "native_output_tokens": 409
+        },
+        {
+          "case": "tool-14",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 22.257537762168795,
+          "first_complete_tool_s": 6.748901803046465,
+          "tool_rounds": 4,
+          "native_output_tokens": 80
+        },
+        {
+          "case": "code-01",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 35.914329334162176,
+          "first_complete_tool_s": 9.325597805902362,
+          "tool_rounds": 4,
+          "native_output_tokens": 281
+        },
+        {
+          "case": "code-10",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 35.98161366721615,
+          "first_complete_tool_s": 9.919957340229303,
+          "tool_rounds": 4,
+          "native_output_tokens": 267
+        },
+        {
+          "case": "tool-01",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 23.206266512162983,
+          "first_complete_tool_s": 10.361684496048838,
+          "tool_rounds": 4,
+          "native_output_tokens": 74
+        },
+        {
+          "case": "code-02",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 35.322852867189795,
+          "first_complete_tool_s": 10.28945976216346,
+          "tool_rounds": 4,
+          "native_output_tokens": 253
+        },
+        {
+          "case": "tool-13",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 23.976932554971427,
+          "first_complete_tool_s": 6.904001676943153,
+          "tool_rounds": 4,
+          "native_output_tokens": 98
+        },
+        {
+          "case": "code-03",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 36.09455862501636,
+          "first_complete_tool_s": 10.079048987943679,
+          "tool_rounds": 4,
+          "native_output_tokens": 284
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "workers": 8,
+      "elapsed_s": 34.71285935584456,
+      "peak_overlapping_outputs": 7,
+      "jobs": [
+        {
+          "case": "tool-04",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 21.447496101725847,
+          "first_complete_tool_s": 6.740561835002154,
+          "tool_rounds": 3,
+          "native_output_tokens": 69
+        },
+        {
+          "case": "tool-12",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 24.133532609790564,
+          "first_complete_tool_s": 9.73715106677264,
+          "tool_rounds": 4,
+          "native_output_tokens": 98
+        },
+        {
+          "case": "tool-07",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 23.310058267321438,
+          "first_complete_tool_s": 9.725806003436446,
+          "tool_rounds": 4,
+          "native_output_tokens": 79
+        },
+        {
+          "case": "code-09",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 31.189818220213056,
+          "first_complete_tool_s": 13.400989403948188,
+          "tool_rounds": 4,
+          "native_output_tokens": 264
+        },
+        {
+          "case": "tool-06",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 24.761577112134546,
+          "first_complete_tool_s": 6.643462853040546,
+          "tool_rounds": 4,
+          "native_output_tokens": 97
+        },
+        {
+          "case": "tool-02",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 20.823065469041467,
+          "first_complete_tool_s": 9.75140414107591,
+          "tool_rounds": 3,
+          "native_output_tokens": 69
+        },
+        {
+          "case": "code-05",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 30.85549782635644,
+          "first_complete_tool_s": 12.69798473501578,
+          "tool_rounds": 4,
+          "native_output_tokens": 284
+        },
+        {
+          "case": "tool-09",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 24.767566476017237,
+          "first_complete_tool_s": 10.4245704007335,
+          "tool_rounds": 4,
+          "native_output_tokens": 100
+        }
+      ]
+    }
+  ],
+  "nvfp4-4615": [
+    {
+      "wave": 1,
+      "workers": 8,
+      "elapsed_s": 53.98435375513509,
+      "peak_overlapping_outputs": 7,
+      "jobs": [
+        {
+          "case": "code-07",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 50.17734757764265,
+          "first_complete_tool_s": 7.731558841653168,
+          "tool_rounds": 9,
+          "native_output_tokens": 411
+        },
+        {
+          "case": "code-04",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 41.52647097501904,
+          "first_complete_tool_s": 5.7792961820960045,
+          "tool_rounds": 4,
+          "native_output_tokens": 232
+        },
+        {
+          "case": "tool-08",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 30.629642349202186,
+          "first_complete_tool_s": 12.191534486133605,
+          "tool_rounds": 5,
+          "native_output_tokens": 87
+        },
+        {
+          "case": "tool-11",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 28.97010344825685,
+          "first_complete_tool_s": 9.38877365598455,
+          "tool_rounds": 4,
+          "native_output_tokens": 82
+        },
+        {
+          "case": "code-06",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 42.18877730285749,
+          "first_complete_tool_s": 8.509748575743288,
+          "tool_rounds": 4,
+          "native_output_tokens": 251
+        },
+        {
+          "case": "tool-05",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 29.04834032431245,
+          "first_complete_tool_s": 12.048771335277706,
+          "tool_rounds": 4,
+          "native_output_tokens": 76
+        },
+        {
+          "case": "tool-03",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 26.329273001290858,
+          "first_complete_tool_s": 9.552863305900246,
+          "tool_rounds": 3,
+          "native_output_tokens": 68
+        },
+        {
+          "case": "tool-10",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 29.1713664396666,
+          "first_complete_tool_s": 9.586702714674175,
+          "tool_rounds": 4,
+          "native_output_tokens": 81
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "workers": 8,
+      "elapsed_s": 66.32252766564488,
+      "peak_overlapping_outputs": 8,
+      "jobs": [
+        {
+          "case": "code-08",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 62.15621962584555,
+          "first_complete_tool_s": 14.522324168123305,
+          "tool_rounds": 7,
+          "native_output_tokens": 401
+        },
+        {
+          "case": "tool-14",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 34.8395859291777,
+          "first_complete_tool_s": 5.7272090767510235,
+          "tool_rounds": 4,
+          "native_output_tokens": 80
+        },
+        {
+          "case": "code-01",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 53.11458090832457,
+          "first_complete_tool_s": 13.865211825352162,
+          "tool_rounds": 4,
+          "native_output_tokens": 254
+        },
+        {
+          "case": "code-10",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 54.09006175817922,
+          "first_complete_tool_s": 14.40879661589861,
+          "tool_rounds": 4,
+          "native_output_tokens": 277
+        },
+        {
+          "case": "tool-01",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 34.53404500382021,
+          "first_complete_tool_s": 14.21511002164334,
+          "tool_rounds": 4,
+          "native_output_tokens": 74
+        },
+        {
+          "case": "code-02",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 53.925297195091844,
+          "first_complete_tool_s": 14.760271922219545,
+          "tool_rounds": 4,
+          "native_output_tokens": 253
+        },
+        {
+          "case": "tool-13",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 36.10207161400467,
+          "first_complete_tool_s": 5.674776524771005,
+          "tool_rounds": 4,
+          "native_output_tokens": 98
+        },
+        {
+          "case": "code-03",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 61.42093396373093,
+          "first_complete_tool_s": 13.82615465298295,
+          "tool_rounds": 7,
+          "native_output_tokens": 366
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "workers": 8,
+      "elapsed_s": 44.44480327889323,
+      "peak_overlapping_outputs": 8,
+      "jobs": [
+        {
+          "case": "tool-04",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 30.243557787965983,
+          "first_complete_tool_s": 10.950324384029955,
+          "tool_rounds": 3,
+          "native_output_tokens": 69
+        },
+        {
+          "case": "tool-12",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 32.81138796405867,
+          "first_complete_tool_s": 10.394769870210439,
+          "tool_rounds": 4,
+          "native_output_tokens": 98
+        },
+        {
+          "case": "tool-07",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 30.802789625246078,
+          "first_complete_tool_s": 10.683790585026145,
+          "tool_rounds": 4,
+          "native_output_tokens": 79
+        },
+        {
+          "case": "code-09",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 38.78478038078174,
+          "first_complete_tool_s": 20.48522950289771,
+          "tool_rounds": 4,
+          "native_output_tokens": 251
+        },
+        {
+          "case": "tool-06",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 33.03042215714231,
+          "first_complete_tool_s": 10.54655641503632,
+          "tool_rounds": 4,
+          "native_output_tokens": 97
+        },
+        {
+          "case": "tool-02",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 28.19042566185817,
+          "first_complete_tool_s": 10.74743857095018,
+          "tool_rounds": 3,
+          "native_output_tokens": 69
+        },
+        {
+          "case": "code-05",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 40.50016075884923,
+          "first_complete_tool_s": 22.1318004517816,
+          "tool_rounds": 5,
+          "native_output_tokens": 326
+        },
+        {
+          "case": "tool-09",
+          "passed": true,
+          "completed_conversation": true,
+          "evaluator_passed": true,
+          "elapsed_s": 31.48608571011573,
+          "first_complete_tool_s": 10.14879192598164,
+          "tool_rounds": 4,
+          "native_output_tokens": 100
+        }
+      ]
+    }
+  ]
+}
