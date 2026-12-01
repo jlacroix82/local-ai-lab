@@ -6,6 +6,7 @@ I run local AI on hardware I can measure. I’m interested in how long it takes 
 
 Use the [results handoff template](docs/results-handoff-template.md) to prepare new findings and evidence for the lab tracker.
 
+- **[11 · Amazon Ergo’s packed experts on GB10](notes/11-amazon-ergo-gb10.md)** Two released experts passed a packed FP4 numerical check at 2 GHz. A synthetic Ergo checkpoint also ran on vLLM with Marlin.
 - **[10 · GLM-5.3-Flash at eight workers](notes/10-glm53-flash-nvfp4-tp4.md)** On four Sparks capped at 2 GHz, NVFP4 raised checked Hermes throughput from 453 to 625 jobs/hour while TensorFold EXL3 reached the first tool sooner.
 - **[09 · What a smaller tool catalog changes for Hermes](notes/09-hermes-tool-catalog.md)** At C8 on four capped GB10s, Qwen reached the first usable tool in 14.25 seconds with discovery versus 24.62 seconds with the full catalog. The full catalog completed more correct jobs per hour.
 - **[08 · DFly2 and DSpark on Pico at 64K](notes/08-pico-dfly2-vs-dspark.md)** Both profiles passed all ten Hermes jobs on four capped GB10s. At C8, DSpark finished the eight jobs in 66.6 seconds and the DFly2 prototype took 99.3 seconds.
