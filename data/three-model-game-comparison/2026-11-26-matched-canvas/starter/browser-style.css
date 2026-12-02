@@ -1,0 +1,39 @@
+:root {
+    color-scheme: dark;
+    --back: #0d1720;
+    --panel: #172631;
+    --edge: #385263;
+    --text: #f5f5ea;
+    --dim: #b6c9cf;
+    --mint: #90ead0;
+    font: 16px/1.4 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--text); background: var(--back); }
+#shell { max-width: 940px; margin: 0 auto; padding: 18px 24px 20px; }
+header { margin-bottom: 12px; }
+h1 { font-size: clamp(1.35rem, 4vw, 2.15rem); line-height: 1.05; margin: 0; overflow-wrap: anywhere; }
+#pitch { color: var(--dim); margin: 5px 0 0; max-width: 75ch; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; background: var(--panel);
+    border: 1px solid var(--edge); border-radius: 11px; }
+.status { display: flex; flex-wrap: wrap; gap: 6px 15px; align-items: baseline; margin-top: 11px; padding: 8px 12px;
+    background: var(--panel); border: 1px solid var(--edge); border-radius: 8px; }
+#phase { color: var(--mint); font-weight: 700; }
+[data-phase=lost] #phase, [data-state=error] #phase { color: #ffb7a3; }
+#progress { color: #fff0c2; }
+#message { flex: 1 1 100%; color: var(--dim); }
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+#actions { display: flex; flex-wrap: wrap; gap: 8px; }
+button { border: 1px solid var(--edge); background: #213644; color: var(--text); min-height: 44px;
+    border-radius: 8px; padding: 6px 10px; font: inherit; touch-action: none; cursor: pointer; }
+button:hover { background: #2e4856; }
+button[data-pressed=true] { background: #316257; }
+button:focus-visible { outline: 2px solid #ffcf81; outline-offset: 2px; }
+kbd { display: inline-block; min-width: 1.4em; padding: 0 4px; margin-right: 7px; text-align: center;
+    color: var(--mint); background: #13242c; border-radius: 4px; font-weight: 650; }
+.embed #shell { padding: 8px; }
+.embed header { display: none; }
+@media(max-width: 490px) {
+    #shell { padding: 10px 10px 16px; }
+    #pitch, .status, button { font-size: 0.88rem; }
+}

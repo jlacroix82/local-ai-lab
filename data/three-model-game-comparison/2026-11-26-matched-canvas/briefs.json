@@ -1,0 +1,52 @@
+[
+  {
+    "id": "afterlight",
+    "title": "Light routing",
+    "direction": "A turn-based tide-station puzzle about redirecting a visible beam. A player turns numbered mirrors, traces the ray and restores a receiver before running out of turns. Use a grid, clearly different mirror orientations, an absorber and at least two necessary mirror choices. The beam should visibly change after each turn. Art direction: nocturnal blue-green glass with amber status lights. Use Digit1 through Digit4."
+  },
+  {
+    "id": "eddy-haul",
+    "title": "Tug salvage",
+    "direction": "A top-down arcade salvage run. Steer a small tug through visibly opposed current lanes, collect two floats and brake inside a dock. A reef strike or hull limit provides a real failure route. Give the tug acceleration and braking, and show cargo, danger and the dock. Art direction: sunset teal and coral with distinct current arrows. Use arrows and Space."
+  },
+  {
+    "id": "cloud-span",
+    "title": "Garden traversal",
+    "direction": "A side-view or projected 2.5D courier game. Collect a seed cell, jump a real gap between suspended gardens, land and activate a beacon. Walking into the gap must cause a fall and loss. Animate legs or body differently on the ground and in the air. Use readable launch and landing surfaces, with a generous jump window. Art direction: warm copper courier, lavender sky and moss islands. Use ArrowLeft, ArrowRight and Space."
+  },
+  {
+    "id": "quiet-vault",
+    "title": "Turn-based stealth",
+    "direction": "A one-room stealth heist. A guard patrol advances exactly one step when the player moves or waits. Show where guards can see. Steal an archive key, reach an exit without detection and let a reckless move fail. Include at least one meaningful wait or detour. Art direction: dark violet archive, gold key and rose danger lanes. Use arrows and Space to wait."
+  },
+  {
+    "id": "orchard-switch",
+    "title": "Crate logistics",
+    "direction": "A compact top-down orchard routing puzzle. Push two produce crates onto matching delivery marks. Push only one crate at a time, keep walls solid and let careless use of a small move budget or an irreversible corner fail. Make crate types and completed delivery marks readable by shape as well as color. Art direction: warm parchment, plum shadows and orchard green. Use arrows."
+  },
+  {
+    "id": "rail-watch",
+    "title": "Rail dispatch",
+    "direction": "A rail dispatch game where two trains advance toward a junction and must reach different marked destinations. The player sets the junction before each arrival. Show an oncoming train's destination and when its choice becomes locked. A wrong destination or collision must end the attempt. Art direction: a night control board with copper track and distinct destination icons. Use Digit1 and Digit2 as the switch choices, and Space if dispatch is manual."
+  },
+  {
+    "id": "first-frost",
+    "title": "Fragile-ice route",
+    "direction": "A turn-based ice crossing. Collect a heat cell and reach a hut. Each thin ice tile breaks after the courier leaves it. Provide at least one tempting dead-end or bad return route, and lose if stepping into water or becoming trapped. Show solid, weak and broken ice without relying on color alone. Art direction: slate water, luminous ice, cozy cabin light. Use arrows."
+  },
+  {
+    "id": "harbor-ward",
+    "title": "Harbor defense",
+    "direction": "An arcade defense game. Move a harbor shield or aim a lighthouse pulse to protect three approaching lanes. Intercept a visible wave of storm debris. Let a missed hit damage the harbor and enough misses lose. Require active play to clear the wave. Art direction: electric blue storm with gold protected structures and crimson debris. Use ArrowLeft, ArrowRight and Space."
+  },
+  {
+    "id": "orbital-yield",
+    "title": "Inertial recovery",
+    "direction": "A top-down space pickup run. Thrust and coast with inertia, recover two signal pods, then slow down inside the recovery ring. Require deliberate braking and show a comet or planet danger region. A collision or crossing a boundary loses. Keep the initial route testable, with clear velocity cues and enough stopping distance. Art direction: indigo sky, ivory craft and mint orbits. Use arrows and Space to brake."
+  },
+  {
+    "id": "tide-tempo",
+    "title": "Visual rhythm",
+    "direction": "A timing game with two visible lanes. Catch six signal beats using A or D when they cross a marked timing band. At least four good hits win and repeated misses lose. Show the difference between early, clean and missed taps. The experience should work with sound muted. Art direction: deep red and peach festival lanterns with an unmistakable hit line. Use KeyA and KeyD."
+  }
+]

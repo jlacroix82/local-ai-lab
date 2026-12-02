@@ -1,0 +1,3893 @@
+{
+  "run_id": "2026-11-26-matched-canvas",
+  "date_started": "2026-11-26",
+  "provenance": "Allowlisted fields from the stored per-attempt browser and generation receipts. Package and image hashes were rechecked from archived bytes.",
+  "generation_parameters": {
+    "temperature": 0.25,
+    "top_p": 0.95,
+    "max_tokens": 5600
+  },
+  "baseline_system_prompt_sha256": "eafd2d2419582c88cd149ba23ab4598b697f608b67311e9e4b8ff98e966316c8",
+  "starter_sha256": {
+    "browser-runtime.js": "748b2b12a0511b507ca5406ab7bda0bd205d1562971ea8e0a2ea1782c8ece47e",
+    "browser-style.css": "1b60534cdd5e7e94f89e835bcabd0b777dae5fd2777757772a075f739b0eb525"
+  },
+  "tests_and_delivery": {
+    "offline_packages_reopened": 30,
+    "matched_rows": 10,
+    "contact_sheet_sha256": "1dbd5043e5bb63654b97f7a4c13954257eade7a22546b6611c9cc58723e254d3",
+    "contact_sheet_size": [
+      1950,
+      6290
+    ]
+  },
+  "separate_inkling_probes": {
+    "default_mode_light_routing": {
+      "status": "generation-error",
+      "answer_bytes": 0,
+      "finish_reason": "length",
+      "output_tokens": 5600
+    },
+    "prefill_probe": {
+      "ok": true,
+      "finish_reason": "stop",
+      "output_tokens": 9
+    }
+  },
+  "summary": {
+    "deepseek": {
+      "requested": 10,
+      "responded": 10,
+      "first_booted": 9,
+      "first": 0,
+      "after_model": 2,
+      "code_unchanged_by_tester": 7,
+      "additional_model_recovery": 0,
+      "verified": 10,
+      "median_first_request_seconds": 24.9,
+      "final_stage_counts": {
+        "tester_code_edit": 3,
+        "tester_route": 5,
+        "model_repair": 2
+      },
+      "main_repair_requests": 10,
+      "earlier_transport_attempts": 0
+    },
+    "qwen": {
+      "requested": 10,
+      "responded": 10,
+      "first_booted": 6,
+      "first": 0,
+      "after_model": 0,
+      "code_unchanged_by_tester": 2,
+      "additional_model_recovery": 0,
+      "verified": 10,
+      "median_first_request_seconds": 63.3,
+      "final_stage_counts": {
+        "tester_code_edit": 8,
+        "tester_route": 2
+      },
+      "main_repair_requests": 10,
+      "earlier_transport_attempts": 10
+    },
+    "inkling": {
+      "requested": 10,
+      "responded": 9,
+      "first_booted": 4,
+      "first": 2,
+      "after_model": 3,
+      "code_unchanged_by_tester": 8,
+      "additional_model_recovery": 5,
+      "verified": 10,
+      "median_first_request_seconds": 138.9,
+      "final_stage_counts": {
+        "tester_route": 2,
+        "extra_model_code_prefill_with_tester_route": 3,
+        "first_response": 2,
+        "tester_code_edit": 2,
+        "model_repair": 1
+      },
+      "main_repair_requests": 8,
+      "earlier_transport_attempts": 0
+    }
+  },
+  "matches": [
+    {
+      "id": "afterlight",
+      "title": "Light routing",
+      "user_prompt_sha256": "4ce991ebf8abebc7b6f9d658facfab88ca30a686d0b1c9aff7338cf4d150254a",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Tide Station",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 23.08,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "f25ad649fec6bbae7fde816a1f566379e84b4a5f1eb4ec5362707cb3b3ce5781",
+          "final_screenshot_sha256": {
+            "start": "4eee6aa18238c5a63c9707786208bc10ef905c5f2943055ffa85fc5658441130",
+            "active": "1b0dc9b82b6e25f62c39baae582162f9c39ff4ef99617d239fb300c81ca1749f",
+            "won": "06784f7e80fc54390817106b30202f757a50949c301d19694693cf2fc8e80c26",
+            "lost": "ba0b4200672445576122cad1f7d6f821eacf4345e9a291f726cf65d3f51c715b"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 23.08,
+                "answer_bytes": 7199,
+                "finish_reason": "stop",
+                "output_tokens": 2703,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "7373d61065e8d8e8f9b4c62b43f55b2fcb57b8c5780429e99af2b3198b353bec",
+              "package_sha256": "752e1ecda9d08eaee9accea0d1aad946e06dff715f90b02fe71f2ee6bc44fa48",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "initial_phase_not_play"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 18.9,
+                "answer_bytes": 6948,
+                "finish_reason": "stop",
+                "output_tokens": 2647,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "5768631372b03908aa4f7652de5aef78186742195299b7e22dd4ce68286c547e",
+              "package_sha256": "ecbdff4738afc9ee6a5ae15913e7833391f91dd3dbcd39b821d0420fcc48e752",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "initial_phase_not_play"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "964e0348c4bfc57b9a128248e0e40a8f9d0fa3804da3d2690288483c92732b31",
+              "package_sha256": "f25ad649fec6bbae7fde816a1f566379e84b4a5f1eb4ec5362707cb3b3ce5781",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Tide Station",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 54.2,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "7dc809e3191629a794e7f59b2cbd8503e44dc1f5a4b2de54ead90f133ad72428",
+          "final_screenshot_sha256": {
+            "start": "a9c1992304e09972ad02b61a348ff12c12180ff130b2833da9cdce300ce086de",
+            "active": "5ae2b88ea64bc62f855f66a4b687f3d5fb2a7cfa3cd38ea1d3774252f211aaac",
+            "won": "b83fdbec5ec704af2540d5eb51291f1904a5b2e1aecfcc556a2f09304bdc77ac",
+            "lost": "d1d962185f085b26bfbb1f029097e5d5a81b7595e376ff04b25b30481413c8c8"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 54.2,
+                "answer_bytes": 7551,
+                "finish_reason": "stop",
+                "output_tokens": 2958,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 111.73,
+                "answer_bytes": 13504,
+                "finish_reason": "stop",
+                "output_tokens": 5402,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "eb03732fcdeac339838a456d0b1cd504c59f39c9ffc3178b4e175f91046f3e96",
+              "package_sha256": "7dc809e3191629a794e7f59b2cbd8503e44dc1f5a4b2de54ead90f133ad72428",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Tide Station",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 88.37,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "18de7848695abd119067c9a2ba160ee748fd114d34f2b81047912ace20d5b61e",
+          "final_screenshot_sha256": {
+            "start": "398912303f4070076b46d6a77f46fd805e23199997ea8c330c3cf87b8ea7a3ca",
+            "active": "9795c0a5791e3d86100fd1f759122cfbc78eba0853fac5c1a6011bfe1ab2e883",
+            "won": "035389bc7eddacdef37035c590b4f75f9cd7a84f4c0a08bab0f2f092390eabe3",
+            "lost": "f146c29b5e33873f910468b4594cb28464b5dfab4be1bd429e114c025228d013"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 88.37,
+                "answer_bytes": 5813,
+                "finish_reason": "stop",
+                "output_tokens": 5037,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 1,
+                "streamed": true
+              },
+              "source_sha256": "7378f2e9d84575bab9b5d88fa88d6efa73cc07ee818ba74056e5544d446db0a0",
+              "package_sha256": "18de7848695abd119067c9a2ba160ee748fd114d34f2b81047912ace20d5b61e",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": "model author",
+              "failure_categories": [
+                "invalid_route_segment"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 119.37,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": null,
+              "source_sha256": "7378f2e9d84575bab9b5d88fa88d6efa73cc07ee818ba74056e5544d446db0a0",
+              "package_sha256": "18de7848695abd119067c9a2ba160ee748fd114d34f2b81047912ace20d5b61e",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eddy-haul",
+      "title": "Tug salvage",
+      "user_prompt_sha256": "b20f9c881695ef68c003364b91a7c8a9842a056e0099ffe4cbf52f9e0b510cca",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Sunset Salvage",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 40.69,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "0ad7c25837ea991311994623b44f3ae3bcad67fd9eeb00cc7f876824b9b29467",
+          "final_screenshot_sha256": {
+            "start": "fb499349ca31583d75bbd23a5a412685136ed772802d252c0b844ebdec367486",
+            "active": "430fd8fb03eaf3f5497825f4ec45a7a286484798c938c92034ed22ce84a5d164",
+            "won": "4fc43d40f4b323b16e9e328cf61f3a63c9da25cdf10f741ab31f60751d9d9aa4",
+            "lost": "395e52806c08acbed66e3bcbb6d64025fefb25c14ea37f256ffff97a4636d871"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 40.69,
+                "answer_bytes": 15947,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 38.93,
+                "answer_bytes": 15917,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "3da4532e8b9201fc4f519ffcba2bd65240108d209aca13f8c3f34ac541c03a75",
+              "package_sha256": "0ad7c25837ea991311994623b44f3ae3bcad67fd9eeb00cc7f876824b9b29467",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Tidewrack Salvage",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 58.55,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "978d3cc4b79d0b1bbd14f1f7c97715ed3e2324abd506b6fc1449442053a90562",
+          "final_screenshot_sha256": {
+            "start": "518454a8a0e7f1bf72b22cc44b6f020907d09e78b016c74008aa987557bbdfcf",
+            "active": "ebba019f27d650bf0c9ed7c3e80c7bfe9029afe293ead7e0015fabe912bb5673",
+            "won": "9a1926ab72d65915ce62a8f54b77ed4166fcdf86fb5cce3b82b8adea385b7bd9",
+            "lost": "f6648ff1400913536ff1ed7f5c077abee64af52a4bca4e3add0a5af45a905336"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 58.55,
+                "answer_bytes": 5707,
+                "finish_reason": "stop",
+                "output_tokens": 2284,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "6c23f0269342fde8bffae3f71d04f7e819f73010d93a5437c2ae3aa1f59a4829",
+              "package_sha256": "5f34674081df87121c3632db0b3505c93027fbdeec3b7e334e9ac3cc541ca1a5",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "restart_state_mismatch",
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 48.11,
+                "answer_bytes": 5695,
+                "finish_reason": "stop",
+                "output_tokens": 2277,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "2e61e6560262a73a7822e26a0e85295d37c940a35a65d3e1f673c0a7aea2b28e",
+              "package_sha256": "978d3cc4b79d0b1bbd14f1f7c97715ed3e2324abd506b6fc1449442053a90562",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "2e61e6560262a73a7822e26a0e85295d37c940a35a65d3e1f673c0a7aea2b28e",
+              "package_sha256": "978d3cc4b79d0b1bbd14f1f7c97715ed3e2324abd506b6fc1449442053a90562",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Eddy Haul",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 167.82,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 1,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 6,
+          "final_acceptance_stage": "extra_model_code_prefill_with_tester_route",
+          "final_play_html_sha256": "fd0db3be6030ef86aa7fafb71fdcb6cc09bc926eddfd52586dbdd46603266076",
+          "final_screenshot_sha256": {
+            "start": "1cf774e27e664a9cbbfa4824b0e89a9e4e737e72afc8cb0c7f2912d6220b2bd9",
+            "active": "dfb3389b4af111ad461f9f54e44d08c8d0968ce014f990589b4c48bbae448bca",
+            "won": "8fecc16d2b8186d9acf32a13bbeb1532f535ad0713bb4b6608d20755631b7f2e",
+            "lost": "cf2f78621325a85498fe0f03877e2c98970a49251600e944e3385596d00a4865"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 167.82,
+                "answer_bytes": 2115,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 160.33,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 5,
+              "stage": "extra_model_code_prefill",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": {
+                "seconds": 67.09,
+                "answer_bytes": 6732,
+                "finish_reason": "stop",
+                "output_tokens": 3101,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 1,
+                "streamed": true
+              },
+              "source_sha256": "ab73b2764d3b84975384a1f1bede036b4f53ae0fa3b548ee3ee2cf060b17fa6a",
+              "package_sha256": "fd0db3be6030ef86aa7fafb71fdcb6cc09bc926eddfd52586dbdd46603266076",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 6,
+              "stage": "extra_model_code_prefill_with_tester_route",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": null,
+              "source_sha256": "ab73b2764d3b84975384a1f1bede036b4f53ae0fa3b548ee3ee2cf060b17fa6a",
+              "package_sha256": "fd0db3be6030ef86aa7fafb71fdcb6cc09bc926eddfd52586dbdd46603266076",
+              "parent_attempt": 5,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud-span",
+      "title": "Garden traversal",
+      "user_prompt_sha256": "305b100671a9fffe3770b1dfc30ac094281f93c4971914580319a4d27ca48e4c",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Copper Courier",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 23.49,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "bba287ac467b307a9696b26c2123e0c9118738e1707a640520fae47675106be2",
+          "final_screenshot_sha256": {
+            "start": "b217ddf297077a0834e74f50cf1e4a1e5a439d0e5a4781e86e8d046b3940a6f2",
+            "active": "62675bc540d389a4911afb01c0f081c6273b86264b5dfa6b04a4d139315f8119",
+            "won": "7b5fe73dee7ea02660485e1e20a1b96619127f323f354a60598fad8853163843",
+            "lost": "0dd21684bff7c9ca7ecdb28b79c2907647721fed85c50f346733a5cf97baf2fb"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 23.49,
+                "answer_bytes": 8423,
+                "finish_reason": "stop",
+                "output_tokens": 3017,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "202ccd3f28fdd599eb9f7d08c814fd8d5e8305e62ab0d66f2fd1683c2ddcf579",
+              "package_sha256": "bba287ac467b307a9696b26c2123e0c9118738e1707a640520fae47675106be2",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "lost",
+              "route_origin": null,
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 38.96,
+                "answer_bytes": 16479,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "202ccd3f28fdd599eb9f7d08c814fd8d5e8305e62ab0d66f2fd1683c2ddcf579",
+              "package_sha256": "bba287ac467b307a9696b26c2123e0c9118738e1707a640520fae47675106be2",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Garden Courier",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 73.61,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "95d4299d058cfc10521196ca6e900dbf981083014a2b728952af05dd14a7192f",
+          "final_screenshot_sha256": {
+            "start": "a725ddeff1b7713874daaef2467f8a3900afafe8bb8f0270eef491cd4b5fb3f4",
+            "active": "f4721df86ab5dfa0fc3bb366ae3a297b6167dd6e5f7cc1532ca1321cae03f54e",
+            "won": "7955622ed4fb8ed07e88d392f09e185e3775c45bac30d43fdc11aed15af2ba04",
+            "lost": "69eb3fa36019a869812ce9fd6797728c8c5a1d5d4eb852c840ecac39aaf9e44d"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 73.61,
+                "answer_bytes": 7874,
+                "finish_reason": "stop",
+                "output_tokens": 3082,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "2d25291e6470eab1a1f1ae907be72b2816e31c937d759d3e8f21d0bdcc1fc12e",
+              "package_sha256": "28343bcd06ef51e0aaeb476f7333838260437082e8b783a25074487f7d56ab2e",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 58.94,
+                "answer_bytes": 7347,
+                "finish_reason": "stop",
+                "output_tokens": 2948,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "1db33478dd7e5637658a8f408a0ee66dfbf618fc7cb4d8def633d1e777a53d68",
+              "package_sha256": "ea29fb30952cd4b14a4fe0a4ac8f5b7012a1df769251fa57dd65b5475d058b94",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "e8971c044577bb2422766f57fc5be2880c88e89b03fb936d350b395d2e2260df",
+              "package_sha256": "95d4299d058cfc10521196ca6e900dbf981083014a2b728952af05dd14a7192f",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Seed Courier",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 110.98,
+          "first_passed": true,
+          "passed_within_two_responses": true,
+          "model_repair_requests": 0,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 1,
+          "final_acceptance_stage": "first_response",
+          "final_play_html_sha256": "0ff79209bd32a648f9e4fbff1b10e105f13fda6d15333552b8d0b0553ebebef0",
+          "final_screenshot_sha256": {
+            "start": "b70d6d665483742b513ec428dbd98c32b8cbd9f49434accacd1b29e545340814",
+            "active": "a012bdd0dff5e7d4907ba75d5b29a9c481701e1b67375e3c3b42c128364cbaa3",
+            "won": "4938af16f863d579dc081db72ddb51364b6bab52d328d0581281389f1472c232",
+            "lost": "b4ce51ccf8922ea83639b142c5bbe737d31ec4a2d265cba828da93048a3c71de"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 110.98,
+                "answer_bytes": 6664,
+                "finish_reason": "stop",
+                "output_tokens": 4628,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "afad68dda0e799437f89be874a6efee4c2a1b88ba2b51d2f4af6edea543a4879",
+              "package_sha256": "0ff79209bd32a648f9e4fbff1b10e105f13fda6d15333552b8d0b0553ebebef0",
+              "parent_attempt": null,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quiet-vault",
+      "title": "Turn-based stealth",
+      "user_prompt_sha256": "cdf2d200a877cef96257eb6eaa4eec54a9e76c1cb37237dc754ba5b229455dac",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Violet Archive Heist",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 26.02,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "c2ff9d2661a93e60d30a72a936e5cb936bf115663f56b2f8b8e40ea0d4339cac",
+          "final_screenshot_sha256": {
+            "start": "8804e4e87c202793f950b1cdb5a5efd110020ad5fd9d09d3f8138a0cecd4653c",
+            "active": "ba726a60d648c4034204d7a1c4f9ba4bcde63e437765f43c388db2d5cfee0db9",
+            "won": "e3990ea484c94123b37e5064ea4ff632645caae00f80ab5e8420591b4ee667a5",
+            "lost": "2cac31dadff553bc5c1a6f4a9089a75a9750bde54dc390e3ca52ca917150f482"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 26.02,
+                "answer_bytes": 9669,
+                "finish_reason": "stop",
+                "output_tokens": 3489,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "1f0059fbca461cfc7eca399f8e9edd9c2bf62116d8fd1df56cc640bebf8b5efb",
+              "package_sha256": "b96c07c74a52c4b30891ed70978026117c15e48f7104ef503b014995b962a84f",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "invalid_route_shape"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 23.5,
+                "answer_bytes": 9429,
+                "finish_reason": "stop",
+                "output_tokens": 3429,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "6bc5c369dd5784f5464ed8cc2e518d7fc4f4e60e70ec8c7cfbc14c9f7b6061ea",
+              "package_sha256": "c2ff9d2661a93e60d30a72a936e5cb936bf115663f56b2f8b8e40ea0d4339cac",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": "model author",
+              "failure_categories": [
+                "invalid_route_shape"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "6bc5c369dd5784f5464ed8cc2e518d7fc4f4e60e70ec8c7cfbc14c9f7b6061ea",
+              "package_sha256": "c2ff9d2661a93e60d30a72a936e5cb936bf115663f56b2f8b8e40ea0d4339cac",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Archive Lanes",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 64.63,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "a3f2f755bb3d0bb90c0083858cbb02812bb75a03a6c45686cff3bb51fb1eca5f",
+          "final_screenshot_sha256": {
+            "start": "dae099ae9d37fa288bbb7075c68b259b78e366d1526753e112fce06d8e4b63fc",
+            "active": "59242ee2abbe903eafeae1ca9b6a6a78e0e44503be1eaa935cf3f167334e982a",
+            "won": "b45aa43fb4ce244ec815727c4a7b656b374856c343629fc2d4b83ea7dfa7a374",
+            "lost": "3273b007ddd0ce473d2d084dfbd806c9d4156e3a05eefecaca0b689419aa4079"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 64.63,
+                "answer_bytes": 6888,
+                "finish_reason": "stop",
+                "output_tokens": 2899,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "0c48912623fd824950cf2fd544a9e075f73cd9285c52a8f3918251d5c08d990f",
+              "package_sha256": "cf59378063d4cb63616d7d6304ab98a4a3856b61186fe4755229376257689381",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "fail",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "boot_error"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 60.99,
+                "answer_bytes": 7028,
+                "finish_reason": "stop",
+                "output_tokens": 2959,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "6a6755e84cf728b6f90fd69dd64278783f32b9b747f979ce8e5edab454e11695",
+              "package_sha256": "9437716df1967769fd080da0dcb23227d3ab45f4254b684ea714c176777d8620",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "fail",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "boot_error"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "e1f9e2892fecb60e53f69e6e64bd5f7d652a7a4fd2ee70963755d02e7439dfbe",
+              "package_sha256": "a3f2f755bb3d0bb90c0083858cbb02812bb75a03a6c45686cff3bb51fb1eca5f",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Quiet Vault",
+          "first_answer_had_text": false,
+          "first_launch_ready": false,
+          "first_request_seconds": 160.03,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 1,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "2997990eb3f755281605eea1e087a0d9214d28bac9f9abf8e06a2aa1236716e3",
+          "final_screenshot_sha256": {
+            "start": "f542ec0e47955e841bfdad17083acb6cc216e57e800c6f9c5462fce517373cc0",
+            "active": "7b12df3aec3fb6d599ca68bb1fd79dcd93d467b3c277dad4a6a97815ec08341e",
+            "won": "4c2fad46f1ff80b803f84530b516b3e519681a69994acf8675edb7b79ee5cd81",
+            "lost": "3d63a4952a725f70360facb50519ed1e7e43275d457533de432623984a2e7955"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 160.03,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 160.4,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": null,
+              "source_sha256": "df5381a0cc6e998044354a25167e2e8b7a69974bc8145eb65486e19428649870",
+              "package_sha256": "2997990eb3f755281605eea1e087a0d9214d28bac9f9abf8e06a2aa1236716e3",
+              "parent_attempt": 5,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            },
+            {
+              "attempt": 5,
+              "stage": "extra_model_code_prefill",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": {
+                "seconds": 112.18,
+                "answer_bytes": 11975,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 1,
+                "streamed": true
+              },
+              "source_sha256": "abf47037980c0c7bafca7b33dd2957d7eabea8abf11cc0fd30c3e8a3241d725c",
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "javascript_syntax"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orchard-switch",
+      "title": "Crate logistics",
+      "user_prompt_sha256": "c8fe256828a1ce5a947797934026b4c2ac9fcc09ebcfcd0101c8dcadecaeacec",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Orchard Crates",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 23.68,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "fab9ceed0b4cb5fad20ca38187680821ccc50a88948cb3a6c70cd8fccf977236",
+          "final_screenshot_sha256": {
+            "start": "1b0726fb4ad044bb2cb934050a7fcdd1ea7995886093b77789f29e07862c376a",
+            "active": "b7ded70fe15cc2a0dbb4b24f5a3c4afb543265b4d8d54d9b8099afe916e147e1",
+            "won": "8c3ccb51d08bc5e09c768fd15d57b3701680de6ed28ffd03daa151e9ff235c8b",
+            "lost": "1eb199df869691f0003a92845ee9964d87c1c5a4161f05312a99495a4840caa3"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 23.68,
+                "answer_bytes": 8635,
+                "finish_reason": "stop",
+                "output_tokens": 3125,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "a93fc73a7e37725a7116cf4faab8ed616dda7833f41748dcd44fe2e2cfeaad34",
+              "package_sha256": "eb44eb85072add65fd6bcd2513b478f8b534c73f9e9dae5b12a7ee6b51fbe371",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": null,
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 22.09,
+                "answer_bytes": 8322,
+                "finish_reason": "stop",
+                "output_tokens": 3031,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "374a0422a15566b4c9e3b838d94e6007a1059bc3b856611cf721a1d51c777793",
+              "package_sha256": "c1d5ce4f5aae509627ed3c1ae8249b62ec5192e1a1cc5864eccbd4d4aea5872b",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "2b15cc493dccfdedfb300e3e9726c560801efc38c4c7f12bcc0de80d6426eefb",
+              "package_sha256": "fab9ceed0b4cb5fad20ca38187680821ccc50a88948cb3a6c70cd8fccf977236",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Orchard Delivery",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 68.3,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "ad0bc3b8b66f1946c2e6fb208a55ecb48257c20ad4c3d44519d54593825c7178",
+          "final_screenshot_sha256": {
+            "start": "775ea52ee30fb3a7e1aa9f5d67ecfb0d5c46d83b51fedae59a2b03e60a173b30",
+            "active": "062206b6c83eb762adf0bff36ce6fc2d06f1cbb13042ebc1a4e7e69dd2694acc",
+            "won": "c2d42ded159544b3a12f2f9e8ad3392312c32f58f243c931e610198ae06affec",
+            "lost": "f333a50c22eaa63aadfe3bad4625fad9d385f59a58278626d7c67cb589df99eb"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 68.3,
+                "answer_bytes": 8684,
+                "finish_reason": "stop",
+                "output_tokens": 3317,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 66.27,
+                "answer_bytes": 8447,
+                "finish_reason": "stop",
+                "output_tokens": 3239,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "dc2adeed48168a71206000b664ff36a410757e213bc9bebd4d7eee980424192d",
+              "package_sha256": "ad0bc3b8b66f1946c2e6fb208a55ecb48257c20ad4c3d44519d54593825c7178",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Orchard Switch",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 141.78,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 1,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "2bd9860e58144fea3bfd517909b76f4149eb626daff114eefbbade12539ae3ca",
+          "final_screenshot_sha256": {
+            "start": "d9ba3a136727594f83a7cc7adc1540ad6cd30be42fcdc6d81a8dfe0d36fa3959",
+            "active": "52416cb2a1439a38eadc00b14e258092867ccdd0e962098f9208672e980384ca",
+            "won": "696ce6b6670d229e9a8d9977c0b2af86fb1ecc8aea15827e32275c73207645c3",
+            "lost": "924afbd50415f0b6cddf6c5d5315fecbd13ea227da85f66cea203ec566dd1e99"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 141.78,
+                "answer_bytes": 323,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 135.51,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": null,
+              "source_sha256": "098ce5b00faa719f6d540581a42df1e4f9b87de4f5de7606fd5c0ee55fe437f4",
+              "package_sha256": "2bd9860e58144fea3bfd517909b76f4149eb626daff114eefbbade12539ae3ca",
+              "parent_attempt": 5,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            },
+            {
+              "attempt": 5,
+              "stage": "extra_model_code_prefill",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": {
+                "seconds": 105.58,
+                "answer_bytes": 7554,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 1,
+                "streamed": true
+              },
+              "source_sha256": "e632a006a97ce383bc78abed5c34307fc38468adca169cd7fcd599d99e5266d1",
+              "package_sha256": "ff141fdaa694ba7af7540d90893f50449981504db4d5af4a0198297dcc53aa83",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rail-watch",
+      "title": "Rail dispatch",
+      "user_prompt_sha256": "78209a34c24e77e4947b60aafdb6a786d1cbcefa5ca293fc31375bb3096d6770",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Night Junction",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 19.34,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "4dfc0cd9f4e6cda7bf4f108bf41272e56999cc5100c6f483e27f7de0dc87f55f",
+          "final_screenshot_sha256": {
+            "start": "ff98e40a9d3c2c2ea61d9663c881bbbb63dcc1f8b37f1fba19ad2305767c6384",
+            "active": "42b35702e3370e0147cca1fa49d221851a6f2751637d0865cd691d68547bbadb",
+            "won": "0069dce16df6ce0358319cd9a1d00d3f939114431ce1c03d13a2e22dd960767d",
+            "lost": "53b8eafa3fd1be1561d25c2a1176bdc7359a0d65f8f28aa34b985a2acccaa23a"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 19.34,
+                "answer_bytes": 7349,
+                "finish_reason": "stop",
+                "output_tokens": 2568,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "c3aed054f9d8db51867f58eec99ef52a853f18727964b3b0f2b105da311047d7",
+              "package_sha256": "4dfc0cd9f4e6cda7bf4f108bf41272e56999cc5100c6f483e27f7de0dc87f55f",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "route_budget_exceeded"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 17.15,
+                "answer_bytes": 6432,
+                "finish_reason": "stop",
+                "output_tokens": 2232,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "c2736a2eec36a287987f9cb44222db43162644571f463acef92b504ece54bcfa",
+              "package_sha256": "d55bba36924b3d6dbf101c7489650a648ae405de04fe940df7ff20123a1010b8",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "c3aed054f9d8db51867f58eec99ef52a853f18727964b3b0f2b105da311047d7",
+              "package_sha256": "4dfc0cd9f4e6cda7bf4f108bf41272e56999cc5100c6f483e27f7de0dc87f55f",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Night Dispatch",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 72.81,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "c5baf3eb0ea60412352630f33d90219999fd4d63bfa6dc9d72bc7715b2b7f78b",
+          "final_screenshot_sha256": {
+            "start": "36cbf154a9acebd331647e33afa200952fbd8ba40dc0314d95e5f3739fc75499",
+            "active": "2f0759da0fa343328c768a608f793ac02926b32c38f262b37444c6f5ae036c6b",
+            "won": "ce440d824291bdaac09bfa2484f3279eb997c3ceb17604e478fab687f6eca67d",
+            "lost": "8de9023df3c4ab705968cfe2eae11044f523b448bced1e44658d7db471b9fb28"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 72.81,
+                "answer_bytes": 8387,
+                "finish_reason": "stop",
+                "output_tokens": 3250,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "f67dc4c6de85c4a4b254d60304885342489a4cfee7ca57f75fc20026a7291496",
+              "package_sha256": "942078a5d7d2cc8f5ecf80cdc81666448a314234277b3a08f1d65099dbdb468f",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 70.22,
+                "answer_bytes": 8129,
+                "finish_reason": "stop",
+                "output_tokens": 3177,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "a77970f9098ae072312d52cf0c845037bb9c02cffa5882b0f30e931a0c0d93bd",
+              "package_sha256": "f652ea378d79abb15e64fba5112fb2d7916bf3f19a195c2b65ba21262f3ac5e7",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "1ec09b7af1061831662c1b8254deefe678fa1831df5a420a910490b849a46b42",
+              "package_sha256": "c5baf3eb0ea60412352630f33d90219999fd4d63bfa6dc9d72bc7715b2b7f78b",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Junction Dispatch",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 88.86,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "224770a349afc1933e4bc79f0377190b02f96877bc6bf5bf847655e99327bbe5",
+          "final_screenshot_sha256": {
+            "start": "a9a11cda82b7a4ecdd331d43f0eb8d6239731767347dde264c127406504775b6",
+            "active": "e096cdff8b8cd213bdbad8e59e155868e6ac1df8bdb3a2af677dfa21bd6d16bb",
+            "won": "665a33482de8207d49aaac64b858b4c9931185a4bfc8316aa24f62349f99cb02",
+            "lost": "b1a8fdd3de95a38aa2cc8b229e4f69d17575704ff31169f37cd2815c26a88331"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 88.86,
+                "answer_bytes": 5990,
+                "finish_reason": "stop",
+                "output_tokens": 3635,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "43ab64927c9d3eea75bfbd26f75552d5579630f3a47d9c781bd31d651bba9497",
+              "package_sha256": "224770a349afc1933e4bc79f0377190b02f96877bc6bf5bf847655e99327bbe5",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 149.49,
+                "answer_bytes": 4200,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": null,
+              "source_sha256": "43ab64927c9d3eea75bfbd26f75552d5579630f3a47d9c781bd31d651bba9497",
+              "package_sha256": "224770a349afc1933e4bc79f0377190b02f96877bc6bf5bf847655e99327bbe5",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-frost",
+      "title": "Fragile-ice route",
+      "user_prompt_sha256": "0edd9eba05b87682950cb2f6b05b0507ba71a08567dda14c503e5b9379a015ee",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Thin Ice Courier",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 29.45,
+          "first_passed": false,
+          "passed_within_two_responses": true,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 2,
+          "final_acceptance_stage": "model_repair",
+          "final_play_html_sha256": "7b73c6f7649e699669f7eca50be62b4188e787e69d94a81f1aacf27072367459",
+          "final_screenshot_sha256": {
+            "start": "69fe523e4f6dccf90056ec2aebcfe68fd5986e9e6d64e955105f8c1129bbaab9",
+            "active": "abdf887ddc53bcec72c134bb388c7bdf04545553765e473e04956f4c858c2c10",
+            "won": "579853828014f0c50b8a0a6b3a65a3520994fd0f82639e9a54f63343ecfe4675",
+            "lost": "156398ad0c6523219fb3763db588b9a3290070cff91a116cc672c1ec91214805"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 29.45,
+                "answer_bytes": 10284,
+                "finish_reason": "stop",
+                "output_tokens": 3876,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "a3d61277593d4f939d41dc34b58de176639d40fc3fae5fdedd922eb8ea31f430",
+              "package_sha256": "43de4b4c0e700e486a8e902ec6eabc91b5b961d379984e8d5f80089a870c3009",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "invalid_route_shape"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 22.49,
+                "answer_bytes": 8420,
+                "finish_reason": "stop",
+                "output_tokens": 3167,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "9fd3c436120ac865d1ddf8edaa383c146858065ec10661bc236caf347919bf77",
+              "package_sha256": "7b73c6f7649e699669f7eca50be62b4188e787e69d94a81f1aacf27072367459",
+              "parent_attempt": null,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Thin Ice Courier",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 62.81,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "e82c88d27d17595e0d2f92c24d23ff15ec259d60f5f78871b6d98ad00c5178d9",
+          "final_screenshot_sha256": {
+            "start": "928fe8fc4cd08569cfa266431f53f40fa7283545b59e8c6b4856e476718b69de",
+            "active": "b6cdc226fe03c0e71157f693863f5c6c49e901d2a2ff938e787d4f3a06f283af",
+            "won": "12d07e025ffe1515d6bb34a60eb5b79b179f82ac99499e6e33dc3430c92c906a",
+            "lost": "6b6701a1f18626359f22e0ca069c55f7025d1945771827fa1ee6f867847f68cd"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 62.81,
+                "answer_bytes": 7487,
+                "finish_reason": "stop",
+                "output_tokens": 2973,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 112.01,
+                "answer_bytes": 15010,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "374e7f92f28948af325446f1c0397867ffb5eb86f49dd4f7a7592af9cd526a9b",
+              "package_sha256": "e82c88d27d17595e0d2f92c24d23ff15ec259d60f5f78871b6d98ad00c5178d9",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Ice Crossing",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 146.1,
+          "first_passed": false,
+          "passed_within_two_responses": true,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 2,
+          "final_acceptance_stage": "model_repair",
+          "final_play_html_sha256": "743deeb06ccaad2cf42e246ee184d3144140e06bba5c22e3eb8248a2088a19d0",
+          "final_screenshot_sha256": {
+            "start": "875a5ac6d798cea2892d7797a5069fbd9354d9854ba8647e28ff17226cedd719",
+            "active": "fadbb112a2feafe61c58f7dcf8ff7e61b6252ea813c4b9bcb4e790f448ff5d76",
+            "won": "cbfadd5752f82141777b8473bb45ddaf80becbbe6f49957e8b931f0f01af0665",
+            "lost": "3218c41668061265a77e5aa2a3bba8114614aa8023bcd45cb431a0e98ae0ca28"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 146.1,
+                "answer_bytes": 6104,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 90.61,
+                "answer_bytes": 6387,
+                "finish_reason": "stop",
+                "output_tokens": 4432,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "2f4c82c9baa50bd784d60ae9dabb2d61abae511c9edfa9a9d1417e37f03369bb",
+              "package_sha256": "743deeb06ccaad2cf42e246ee184d3144140e06bba5c22e3eb8248a2088a19d0",
+              "parent_attempt": null,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": []
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": null,
+              "source_sha256": "f630d68b8c5f048dfa711dd9b399c5213f8f11e8da887b38812d068d31db8631",
+              "package_sha256": "f729c90874fc4d271011cfb6fcf4251c4bde4665020ef9f9b80da18805b0d847",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harbor-ward",
+      "title": "Harbor defense",
+      "user_prompt_sha256": "73ad2b2e4c44648e2545ae74ecb3ebfff45cecb9e1258cae684e6bf770f32158",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Storm Harbor",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 26.36,
+          "first_passed": false,
+          "passed_within_two_responses": true,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 2,
+          "final_acceptance_stage": "model_repair",
+          "final_play_html_sha256": "527179bad1db8ab0ccd04e5c98fa722c5720272d930b0316f845c63c0bc52c48",
+          "final_screenshot_sha256": {
+            "start": "4f5f444215a2487f4c0aaaf9b9df5fea4c3491ebb8db566adc798853a9b84f4b",
+            "active": "83f97f60e6c18feed0859d296c70236b69f3aab59007ac0b13dac44c10876678",
+            "won": "3e6769ac2a163c595d6b958d9e0685a57d3bad1489a6e08c37ab45fd43a55dab",
+            "lost": "5788dfea5190fd9dcd5db2e24dc0f2817d00c8297caa9533b712e19578a806b2"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 26.36,
+                "answer_bytes": 9948,
+                "finish_reason": "stop",
+                "output_tokens": 3395,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "f11117d542ef0a93b63a73aa3141d7f396d44a44cbca6dc9e35969c0b36a0765",
+              "package_sha256": "213f710e117373e48da9eab41e11e13519c05692f24486621c4830d16d22dbe0",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "lost",
+              "route_origin": null,
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 27.09,
+                "answer_bytes": 10654,
+                "finish_reason": "stop",
+                "output_tokens": 3639,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "c525e4eb7245644c8eb3be891d6c68525d87b8abbe84f8c021ff92ecea35f349",
+              "package_sha256": "527179bad1db8ab0ccd04e5c98fa722c5720272d930b0316f845c63c0bc52c48",
+              "parent_attempt": null,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Storm Harbor Watch",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 63.85,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "15790d04f9d25412afa826108d405cd3324e861cafb9903474ab2f63e2e54d0c",
+          "final_screenshot_sha256": {
+            "start": "5ea25671cdd6af8b2cedff979c5f4503a917241b8c53f93a3b61c5b79b4a3651",
+            "active": "f298448a543d67c156c07ce3d8896bf414b1a76d13fe086f30fb45691b163488",
+            "won": "dcddc22cac017cebab466c2973e41b80c20194ea2aea380b85af869a96582803",
+            "lost": "8f07b9e4ab8ad17f0a7af4653ba30d4763381c8f374b3eee32a3f7bd9b965de3"
+          },
+          "harbor_idle_regression": {
+            "prior_attempt": 3,
+            "prior_idle_phase": "won",
+            "delivered_idle_phase": "lost",
+            "delivered_active_phase": "won"
+          },
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 63.85,
+                "answer_bytes": 7595,
+                "finish_reason": "stop",
+                "output_tokens": 2933,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "2874d8855e1340ee621987c42d159af76947f110b56e6b2269e68ea7fd030b9c",
+              "package_sha256": "9e3fa35f46eb3666e78f318a14ce8348f2938b6104503b20a5f4042651345b6a",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 115.0,
+                "answer_bytes": 13458,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "2874d8855e1340ee621987c42d159af76947f110b56e6b2269e68ea7fd030b9c",
+              "package_sha256": "9e3fa35f46eb3666e78f318a14ce8348f2938b6104503b20a5f4042651345b6a",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "7bed4adec535b6173d543eec3a7c7c4bd0cc9328b8da063f396cc293ec9fe9b1",
+              "package_sha256": "15790d04f9d25412afa826108d405cd3324e861cafb9903474ab2f63e2e54d0c",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Harbor Ward",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 138.5,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 1,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 6,
+          "final_acceptance_stage": "extra_model_code_prefill_with_tester_route",
+          "final_play_html_sha256": "e7750bec5cb85e7f90fc499689d09911ade509e6342693a1234945ae6f1afcb7",
+          "final_screenshot_sha256": {
+            "start": "1eef2ea32cdb3b7a3677ba8589ffbf17b206ada9e69ca15fa2d79f0246db0882",
+            "active": "e8c37966bcd15a20b22f8ca04a1ec4a35e5543602bb966649ce2f4d9177bce4e",
+            "won": "e980472f43da54702fabf23fc83774b1705ffc544a18cd97c8400b4249b8ee7b",
+            "lost": "d13ea30b38cbdea9add7fff72b5598c4624aa000c23506ecf0008030384dec39"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 138.5,
+                "answer_bytes": 910,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 156.22,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 5,
+              "stage": "extra_model_code_prefill",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": {
+                "seconds": 51.26,
+                "answer_bytes": 6542,
+                "finish_reason": "stop",
+                "output_tokens": 3047,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "5db65c75940d3bf25bdecb1f348915897d1a53a2e16a6675238c24cf96fa7cbe",
+              "package_sha256": "e7750bec5cb85e7f90fc499689d09911ade509e6342693a1234945ae6f1afcb7",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 6,
+              "stage": "extra_model_code_prefill_with_tester_route",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": null,
+              "source_sha256": "5db65c75940d3bf25bdecb1f348915897d1a53a2e16a6675238c24cf96fa7cbe",
+              "package_sha256": "e7750bec5cb85e7f90fc499689d09911ade509e6342693a1234945ae6f1afcb7",
+              "parent_attempt": 5,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orbital-yield",
+      "title": "Inertial recovery",
+      "user_prompt_sha256": "91816332a2221d1f92c3d1134da898b662a72914a57fe30e66dd010695f511d2",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Signal Run",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 18.95,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "898e73e7b83348412775a7d0fe3e1f24f16d842700d7e1a600d2e5f96b06a39e",
+          "final_screenshot_sha256": {
+            "start": "90c6cbfe8a5a008ce2e974468ccae96489d5773b5f62eacb3fe4737af9018865",
+            "active": "8a1e86d4cb9d012a21e07f86e9850bb1e84506cb28dfb628d1d33746a3b4e527",
+            "won": "3f034b2eaab82e5c2aaa93f890c428a89f42a266a72f04adfe609870e27d840a",
+            "lost": "f6b83bb83e3d5572bb86905bb41fe06557d58b74f1db5e91d6cf9c8a7d590449"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 18.95,
+                "answer_bytes": 6446,
+                "finish_reason": "stop",
+                "output_tokens": 2399,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "9d03887aababdc1c07c105e4ac1cf663d5b1ad4eab1f68efe70ea44110919743",
+              "package_sha256": "eabd8ef7ba204504b0dfd444e0147032dd970964399b887b19f9b3d60030d017",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "lost",
+              "route_origin": null,
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 16.79,
+                "answer_bytes": 6286,
+                "finish_reason": "stop",
+                "output_tokens": 2372,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "33405a4e953b291b8c5300889be399a10cd11ba036b5cced5ca72cc1d1ede432",
+              "package_sha256": "898e73e7b83348412775a7d0fe3e1f24f16d842700d7e1a600d2e5f96b06a39e",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "33405a4e953b291b8c5300889be399a10cd11ba036b5cced5ca72cc1d1ede432",
+              "package_sha256": "898e73e7b83348412775a7d0fe3e1f24f16d842700d7e1a600d2e5f96b06a39e",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Signal Drift",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 46.21,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "2dae3b5a1366ef28a965e5436622b91a6999f0cd4a34af4639a218a69c43c6e9",
+          "final_screenshot_sha256": {
+            "start": "f90b2b650b5e729e85b7e48d88315711a27dc991dec567081ed26d26957f1f2c",
+            "active": "6578f799727b85924e787129df7b9a30a91525040ce521b5e086ae9e79cdd700",
+            "won": "4f267fc761f77def0640fadb4fbb977e8982819aa20961e12c43242b51e619ef",
+            "lost": "de265c710ef0dacda276f1b5348e1e1077891242a1c2e98c0d8b63d76e857531"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 46.21,
+                "answer_bytes": 5730,
+                "finish_reason": "stop",
+                "output_tokens": 2180,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "59f7fc5f097ad395d8d9b4c59edc0e5daa7145ed8849c9d392fcf04371233a4d",
+              "package_sha256": "d14c92ec88fb7bf46cd4f082f2abd8855b811f41e99bc857d7c09f028cead778",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "play",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 43.0,
+                "answer_bytes": 5563,
+                "finish_reason": "stop",
+                "output_tokens": 2111,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "c3379860419f3359208a8d8b2560a3d0ebba73e98b4765d9c68f2d5e35280981",
+              "package_sha256": "2dae3b5a1366ef28a965e5436622b91a6999f0cd4a34af4639a218a69c43c6e9",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "c3379860419f3359208a8d8b2560a3d0ebba73e98b4765d9c68f2d5e35280981",
+              "package_sha256": "2dae3b5a1366ef28a965e5436622b91a6999f0cd4a34af4639a218a69c43c6e9",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Orbital Yield",
+          "first_answer_had_text": true,
+          "first_launch_ready": false,
+          "first_request_seconds": 139.34,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 1,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 6,
+          "final_acceptance_stage": "extra_model_code_prefill_with_tester_route",
+          "final_play_html_sha256": "777aef7b5e3c8e6b622e9635f3fc2de7c24815eaa328543f00502200855a6556",
+          "final_screenshot_sha256": {
+            "start": "e8375d30aa81052f531121d1edd57b7293392d485a0631e3da8899e912dc8243",
+            "active": "efa44ed5fe0491bad9888758a4561bda69e28456a532d95a0e26b3afb0d090f6",
+            "won": "dadf979c6583f96f0127daaf6eccdbbdc03605def2b4c44118e8d7e4d98ee3e2",
+            "lost": "1d956bbbaa55e18a40ecec046732096fbda744d676d69b31e5d3fef0edddb6dd"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "generation-error",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 139.34,
+                "answer_bytes": 2678,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "truncated_code_block"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "generation-error",
+              "response_mode": "none-reasoning",
+              "model_request": {
+                "seconds": 124.32,
+                "answer_bytes": 0,
+                "finish_reason": "length",
+                "output_tokens": 5600,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": null,
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": [
+                "missing_game_function"
+              ]
+            },
+            {
+              "attempt": 5,
+              "stage": "extra_model_code_prefill",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": {
+                "seconds": 39.01,
+                "answer_bytes": 5060,
+                "finish_reason": "stop",
+                "output_tokens": 2308,
+                "reasoning_effort_requested": "none",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "bb2a5cb6dc5246c563305ef0f472515ce96b5f35aca902703cc4730ac1bcfbb5",
+              "package_sha256": "777aef7b5e3c8e6b622e9635f3fc2de7c24815eaa328543f00502200855a6556",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "play",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": [
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 6,
+              "stage": "extra_model_code_prefill_with_tester_route",
+              "generation_status": "authored",
+              "response_mode": "code-prefill",
+              "model_request": null,
+              "source_sha256": "bb2a5cb6dc5246c563305ef0f472515ce96b5f35aca902703cc4730ac1bcfbb5",
+              "package_sha256": "777aef7b5e3c8e6b622e9635f3fc2de7c24815eaa328543f00502200855a6556",
+              "parent_attempt": 5,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tide-tempo",
+      "title": "Visual rhythm",
+      "user_prompt_sha256": "a6f34ebe42fe9e79e80338e9c67bb18f292af01b886288b44a98dd5aaf9debb7",
+      "variants": [
+        {
+          "track": "deepseek",
+          "served_model_id": "deepseek-v4.1-flash",
+          "title": "Lantern Beat",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 27.83,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 3,
+          "final_acceptance_stage": "tester_route",
+          "final_play_html_sha256": "0a001e4791e5eae10afde249583aea3c5003528990e9aaaf9fa6aeeb51d027bb",
+          "final_screenshot_sha256": {
+            "start": "884f88506ecb25f3b3508e0a8fb48d28159c2766b747c29cb151c9e0693282e3",
+            "active": "978aae756167f00cd8ce53efc45d6eecc1db3e0f308d4a230d69d87d5a2589ea",
+            "won": "eedb7373c934493f64ff7b4b9a5b3e59002a5de66ff7d47eab4be2b25ffb0abd",
+            "lost": "748de3ceb268670da539fdca8730422c207a0db901c273893c6cb8a9880d8896"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 27.83,
+                "answer_bytes": 10628,
+                "finish_reason": "stop",
+                "output_tokens": 3707,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": null
+              },
+              "source_sha256": "6e489496cd18447ad14455d3f20c55c28b4a99f28c791b97ed5815ec0332d572",
+              "package_sha256": "0a001e4791e5eae10afde249583aea3c5003528990e9aaaf9fa6aeeb51d027bb",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "fail",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "lost",
+              "loss_route_ended_in": "play",
+              "route_origin": null,
+              "failure_categories": [
+                "wrong_loss_outcome",
+                "wrong_win_outcome"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": {
+                "seconds": 24.76,
+                "answer_bytes": 9699,
+                "finish_reason": "stop",
+                "output_tokens": 3492,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": null,
+                "streamed": false
+              },
+              "source_sha256": "ef363ae2ab7fb2dccbe2c990824e4ec8075cbe6d4d86cfaa24f305cd88b2ed49",
+              "package_sha256": null,
+              "parent_attempt": null,
+              "browser_result": "not_tested",
+              "checks": {
+                "launch": "not_tested",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": null,
+              "failure_categories": []
+            },
+            {
+              "attempt": 3,
+              "stage": "tester_route",
+              "generation_status": "authored",
+              "response_mode": "provider-default",
+              "model_request": null,
+              "source_sha256": "6e489496cd18447ad14455d3f20c55c28b4a99f28c791b97ed5815ec0332d572",
+              "package_sha256": "0a001e4791e5eae10afde249583aea3c5003528990e9aaaf9fa6aeeb51d027bb",
+              "parent_attempt": 1,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "qwen",
+          "served_model_id": "qwen3.8-flash-next",
+          "title": "Lantern Signal",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 44.69,
+          "first_passed": false,
+          "passed_within_two_responses": false,
+          "model_repair_requests": 1,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": "generation-error",
+          "final_attempt": 4,
+          "final_acceptance_stage": "tester_code_edit",
+          "final_play_html_sha256": "6732d4a4e6b7379c0261d7ef997c4865305a8ac51dd8374f0aa838ba41abe18b",
+          "final_screenshot_sha256": {
+            "start": "7446aaef339364a256d1c288e6a4af2f4ed267d83dea6431c0ae897ad6da0781",
+            "active": "de1b1198df901164f43018f72581bed0754827dd097103352152c3f18c8e6ab7",
+            "won": "ffb044fe067747d411bfafb5670862ff015397728d99d3dcd1c9a936d66d609a",
+            "lost": "612f45bacb82dbb5b5a86dd5d58a5f4a8eda8097efbf70b2986df08265f110f8"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 44.69,
+                "answer_bytes": 5978,
+                "finish_reason": "stop",
+                "output_tokens": 2399,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "06e6abc930fe5a941db0db1087002f73749406a9e7b925ef42f602bbca3b3fdb",
+              "package_sha256": "ffef237a0428e3f94e9ab6261feed7716ade418d58d1084fc36d10e0d351c733",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": "model author",
+              "failure_categories": [
+                "invalid_route_segment"
+              ]
+            },
+            {
+              "attempt": 2,
+              "stage": "model_repair",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": {
+                "seconds": 43.68,
+                "answer_bytes": 5915,
+                "finish_reason": "stop",
+                "output_tokens": 2377,
+                "reasoning_effort_requested": null,
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "e00c5f043875dbbe87e1d683b1028b7f3e8240253a89e8a3d5cabc05a0cbe04b",
+              "package_sha256": "6981f187a7164791407c4f7e0ad2a28e637e0a845c5cfd1b53556ad18e3aba38",
+              "parent_attempt": null,
+              "browser_result": "fail",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "not_tested",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "not_tested",
+                "restart": "not_tested",
+                "on_screen_hold_and_release": "not_tested",
+                "fits_390_by_844": "not_tested",
+                "ordinary_clock_entrypoint": "not_tested"
+              },
+              "win_route_ended_in": null,
+              "loss_route_ended_in": null,
+              "route_origin": "model author",
+              "failure_categories": [
+                "invalid_route_segment"
+              ]
+            },
+            {
+              "attempt": 4,
+              "stage": "tester_code_edit",
+              "generation_status": "authored",
+              "response_mode": "direct-answer",
+              "model_request": null,
+              "source_sha256": "396de69d4d9e7833e401a2d62d28423c201f5a247ffd2d9a4ac9de55a204b41b",
+              "package_sha256": "6732d4a4e6b7379c0261d7ef997c4865305a8ac51dd8374f0aa838ba41abe18b",
+              "parent_attempt": 2,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "independent tester",
+              "failure_categories": []
+            }
+          ]
+        },
+        {
+          "track": "inkling",
+          "served_model_id": "inkling-2-mini-native",
+          "title": "Lantern Beat",
+          "first_answer_had_text": true,
+          "first_launch_ready": true,
+          "first_request_seconds": 111.94,
+          "first_passed": true,
+          "passed_within_two_responses": true,
+          "model_repair_requests": 0,
+          "extra_model_prefill_requests": 0,
+          "earlier_transport_attempt_status": null,
+          "final_attempt": 1,
+          "final_acceptance_stage": "first_response",
+          "final_play_html_sha256": "d01d0da57cd84203fc0a9a10be5a4a90c849a862ebb55f1ee55415e00f14719f",
+          "final_screenshot_sha256": {
+            "start": "8c57e53b118c5b9b0baf9f2486cc05b8ad05d01fd45d0879e3d8563123b12e0c",
+            "active": "b5f4be25d89040e07ee74bff02dad9c1cddeda15db2236072b82603141d8c0bb",
+            "won": "77f9541e10d2031bea27b693e80a9445b21383ae43231a5625a66ec536cebe0f",
+            "lost": "57e3243d0c1118bca6df362e11fd0318c3140b56f7a8325f68365bf2b42cd420"
+          },
+          "harbor_idle_regression": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "stage": "first_response",
+              "generation_status": "authored",
+              "response_mode": "low-reasoning",
+              "model_request": {
+                "seconds": 111.94,
+                "answer_bytes": 5442,
+                "finish_reason": "stop",
+                "output_tokens": 4984,
+                "reasoning_effort_requested": "low",
+                "in_flight_limit": 2,
+                "streamed": true
+              },
+              "source_sha256": "c47f3ad0e5c7cd5d17de8f03168faef3a86018b5cffbb127750a5c99cfaf48ac",
+              "package_sha256": "d01d0da57cd84203fc0a9a10be5a4a90c849a862ebb55f1ee55415e00f14719f",
+              "parent_attempt": null,
+              "browser_result": "pass",
+              "checks": {
+                "launch": "pass",
+                "input_progress": "pass",
+                "movement_as_separate_mechanic": "not_tested",
+                "numeric_scoring": "not_tested",
+                "round_end": "pass",
+                "restart": "pass",
+                "on_screen_hold_and_release": "pass",
+                "fits_390_by_844": "pass",
+                "ordinary_clock_entrypoint": "pass"
+              },
+              "win_route_ended_in": "won",
+              "loss_route_ended_in": "lost",
+              "route_origin": "model author",
+              "failure_categories": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
