@@ -1,0 +1,73 @@
+{
+  "run": "ergo-lab-tp8-190153",
+  "status": "swap_guard_during_load",
+  "rank_receipts": [
+    {
+      "rank": 0,
+      "status": "stopped",
+      "error": null,
+      "minimum_ram_gib": 28.225688934326172,
+      "swapout_mib": 0.0,
+      "swapin_mib": 3.265625
+    },
+    {
+      "rank": 1,
+      "status": "stopped",
+      "error": null,
+      "minimum_ram_gib": 26.636905670166016,
+      "swapout_mib": 0.0,
+      "swapin_mib": 0.69921875
+    },
+    {
+      "rank": 2,
+      "status": "stopped",
+      "error": null,
+      "minimum_ram_gib": 25.714244842529297,
+      "swapout_mib": 0.0,
+      "swapin_mib": 0.00390625
+    },
+    {
+      "rank": 3,
+      "status": "failed_guard_or_runtime",
+      "error": "Swap-out grew by more than 32 MiB",
+      "minimum_ram_gib": 25.801395416259766,
+      "swapout_mib": 58.98046875,
+      "swapin_mib": 0.15625
+    },
+    {
+      "rank": 4,
+      "status": "stopped",
+      "error": null,
+      "minimum_ram_gib": 16.668136596679688,
+      "swapout_mib": 25.0625,
+      "swapin_mib": 2.5703125
+    },
+    {
+      "rank": 5,
+      "status": "stopped",
+      "error": null,
+      "minimum_ram_gib": 17.113540649414062,
+      "swapout_mib": 0.82421875,
+      "swapin_mib": 0.03515625
+    },
+    {
+      "rank": 6,
+      "status": "stopped",
+      "error": null,
+      "minimum_ram_gib": 17.053966522216797,
+      "swapout_mib": 0.0,
+      "swapin_mib": 0.00390625
+    },
+    {
+      "rank": 7,
+      "status": "failed_guard_or_runtime",
+      "error": "Swap-out grew by more than 32 MiB",
+      "minimum_ram_gib": 18.246753692626953,
+      "swapout_mib": 33.0625,
+      "swapin_mib": 0.29296875
+    }
+  ],
+  "timed_waves": 0,
+  "first_route_restored": true,
+  "second_route_restored": true
+}

@@ -1,0 +1,230 @@
+--- a/vllm/model_executor/layers/fused_moe/experts/marlin_moe.py
++++ b/vllm/model_executor/layers/fused_moe/experts/marlin_moe.py
+@@ -4,6 +4,8 @@
+ 
+ import math
+ from collections.abc import Callable
++
++import os
+ 
+ import torch
+ 
+@@ -728,6 +730,26 @@
+         expert_tokens_meta: mk.ExpertTokensMetadata | None,
+         apply_router_weight_on_input: bool,
+     ):
++        disk_params = getattr(self, "_lab_ergo_disk_params", ())
++        if disk_params:
++            if torch.cuda.is_current_stream_capturing():
++                raise RuntimeError("Disk expert reads require eager execution")
++            ids = sorted({idx for idx in topk_ids.flatten().tolist() if idx >= 0})
++            if expert_map is not None:
++                local_map = expert_map.tolist()
++                ids = sorted({local_map[idx] for idx in ids if local_map[idx] >= 0})
++            runs = []
++            for idx in ids:
++                if runs and runs[-1][1] == idx:
++                    runs[-1] = (runs[-1][0], idx + 1)
++                else:
++                    runs.append((idx, idx + 1))
++            if os.environ.get("LAB_ERGO_PREFETCH_ROWS") == "1":
++                for disk_param in disk_params:
++                    disk_param.prefetch_rows(runs)
++            for disk_param in disk_params:
++                disk_param.copy_rows(runs)
++
+         assert self.w1_scale is not None
+         assert self.w2_scale is not None
+ 
+--- a/vllm/model_executor/model_loader/utils.py
++++ b/vllm/model_executor/model_loader/utils.py
+@@ -250,9 +250,13 @@
+         # Restore the CPU-resident parameters, ignoring new parameters.
+         for name, p in module.named_parameters():
+             if name in cpu_params:
+-                p.data = torch.empty_like(
+-                    p.data, device="cpu", pin_memory=use_pin_memory
+-                ).copy_(p.data)
++                disk_param = getattr(module, "_lab_ergo_disk_params", {}).get(name)
++                if disk_param is not None:
++                    disk_param.restore_after_repack(p)
++                else:
++                    p.data = torch.empty_like(
++                        p.data, device="cpu", pin_memory=use_pin_memory
++                    ).copy_(p.data)
+ 
+             # parameter is UVA offloaded, but was replaced with a new device tensor
+             # re-offload it to CPU using UVA
+--- a/vllm/model_executor/offloader/prefetch.py
++++ b/vllm/model_executor/offloader/prefetch.py
+@@ -12,6 +12,9 @@
+ from abc import ABC, abstractmethod
+ from collections.abc import Generator
+ from dataclasses import dataclass
++import os
++from pathlib import Path
++import tempfile
+ from typing import Any
+ 
+ import torch
+@@ -223,8 +226,9 @@
+                     )
+                 )
+ 
+-        for index, module in enumerate(offload_modules):
+-            self._hook_module_forward(index, module)
++        if not os.environ.get("LAB_ERGO_DISK_EXPERTS"):
++            for index, module in enumerate(offload_modules):
++                self._hook_module_forward(index, module)
+ 
+         return all_modules
+ 
+@@ -445,6 +449,14 @@
+             name: _BaseParamOffloader.create(mode, module=module, param_name=name)
+             for name in whitelist_param_names
+         }
++        self._disk_experts = bool(os.environ.get("LAB_ERGO_DISK_EXPERTS"))
++        if self._disk_experts:
++            expected = {
++                "feed_forward.experts.routed_experts." + leaf
++                for leaf in ("w13_weight", "w2_weight", "w13_weight_scale", "w2_weight_scale")
++            }
++            if set(self._param_offloaders) != expected:
++                raise ValueError("Only the four routed-expert Marlin tensors can use disk offload")
+ 
+     def post_init(self):
+         """Collect total offloaded bytes (offloading already done in __init__)."""
+@@ -526,6 +538,11 @@
+             )
+             offloader.assign_static_buffer(buffer)
+ 
++        if self._disk_experts:
++            routed = self.module.feed_forward.experts.routed_experts
++            experts = routed.quant_method.moe_kernel.fused_experts
++            experts._lab_ergo_disk_params = tuple(self._param_offloaders.values())
++
+     def start_onload_to_static(self):
+         """Start async copy from CPU storage to GPU buffer.
+ 
+@@ -538,6 +555,9 @@
+         being read.
+         """
+         assert self._buffer_pool is not None, "Buffer pool not assigned"
++        if self._disk_experts:
++            # The Marlin apply path reads only the selected local experts.
++            return
+ 
+         # Track if this prefetch is being captured (for _wait_for_layer logic)
+         self._prefetch_in_capture = torch.cuda.is_current_stream_capturing()
+@@ -581,6 +601,9 @@
+     def create(mode: str, **kwargs) -> "_BaseParamOffloader":
+         """Factory method to create appropriate offloader for mode."""
+         if mode == "cpu":
++            directory = os.environ.get("LAB_ERGO_DISK_EXPERTS")
++            if directory:
++                return _DiskParamOffloader(directory=Path(directory), **kwargs)
+             return _CpuParamOffloader(**kwargs)
+         else:
+             raise ValueError(f"Unknown offload mode: {mode}")
+@@ -766,3 +789,57 @@
+     def post_init(self):
+         """No-op: offloading done in offload_to_cpu/assign_static_buffer."""
+         pass
++
++
++class _DiskParamOffloader(_CpuParamOffloader):
++    """Use a file mapping on local NVMe for an eager Marlin parameter."""
++
++    def __init__(self, module: nn.Module, param_name: str, directory: Path):
++        self._directory = directory
++        self._disk_path: Path | None = None
++        super().__init__(module, param_name)
++
++    def _new_storage(self, data: torch.Tensor) -> tuple[Path, torch.Tensor]:
++        fd, filename = tempfile.mkstemp(prefix="ergo-", dir=self._directory)
++        os.close(fd)
++        length = 1 + sum((n - 1) * stride for n, stride in zip(data.shape, data.stride(), strict=True))
++        storage = torch.from_file(filename, shared=True, size=length, dtype=data.dtype, device="cpu")
++        return Path(filename), storage.as_strided(data.shape, data.stride())
++
++    def _offload_to_cpu_internal(self):
++        # Every element is populated by the verified static packed checkpoint.
++        self._disk_path, self._cpu_storage = self._new_storage(self._param.data)
++        self._param.data = self._cpu_storage
++        prefix, _, leaf = self._param_name.rpartition(".")
++        parent = self._module.get_submodule(prefix)
++        if not hasattr(parent, "_lab_ergo_disk_params"):
++            parent._lab_ergo_disk_params = {}
++        parent._lab_ergo_disk_params[leaf] = self
++
++    def restore_after_repack(self, parameter: nn.Parameter):
++        path, storage = self._new_storage(parameter.data)
++        storage.copy_(parameter.data)
++        with path.open("rb") as backing:
++            os.fsync(backing.fileno())
++            os.posix_fadvise(backing.fileno(), 0, 0, os.POSIX_FADV_DONTNEED)
++        if self._disk_path is not None:
++            self._disk_path.unlink()
++        self._disk_path, self._cpu_storage = path, storage
++        self.offloaded_bytes = storage.numel() * storage.element_size()
++        parameter.data = storage
++
++    def _update_cpu_storage_from_param(self):
++        if self._param.data_ptr() != self._cpu_storage.data_ptr():
++            self.restore_after_repack(self._param)
++
++    def copy_rows(self, runs: list[tuple[int, int]]) -> None:
++        for lo, hi in runs:
++            self._gpu_buffer[lo:hi].copy_(self._cpu_storage[lo:hi])
++
++    def prefetch_rows(self, runs: list[tuple[int, int]]) -> None:
++        if self._disk_path is None or not runs:
++            return
++        row_bytes = self._cpu_storage.stride(0) * self._cpu_storage.element_size()
++        with self._disk_path.open("rb") as file:
++            for lo, hi in runs:
++                os.posix_fadvise(file.fileno(), lo * row_bytes, (hi - lo) * row_bytes, os.POSIX_FADV_WILLNEED)
+--- a/vllm/models/ergo/model.py
++++ b/vllm/models/ergo/model.py
+@@ -14,6 +14,7 @@
+ from collections import defaultdict
+ from collections.abc import Iterable, Iterator
+ from contextlib import contextmanager
++import os
+ 
+ import regex as re
+ import torch
+@@ -866,7 +867,7 @@
+         fuse_reduce_scatter = init_reduce_scatter_fusion(
+             vllm_config, config.hidden_size
+         )
+-        self.layers = nn.ModuleList(
++        layers = (
+             ErgoBlock(
+                 vllm_config,
+                 layer_id,
+@@ -876,6 +877,24 @@
+             )
+             for layer_id in range(config.num_hidden_layers)
+         )
++        disk_experts = os.environ.get("LAB_ERGO_DISK_EXPERTS")
++        if disk_experts:
++            from vllm.model_executor.offloader import get_offloader
++            from vllm.model_executor.offloader.prefetch import PrefetchOffloader
++
++            offloader = get_offloader()
++            if not (
++                isinstance(offloader, PrefetchOffloader)
++                and vllm_config.model_config.enforce_eager
++                and vllm_config.kernel_config.moe_backend == "marlin"
++                and isinstance(vllm_config.quant_config, Mxfp4Config)
++                and not vllm_config.parallel_config.enable_eplb
++                and vllm_config.parallel_config.pipeline_parallel_size == 1
++            ):
++                raise ValueError("Disk experts require static MXFP4 Ergo with eager Marlin and prefetch offload")
++            self.layers = nn.ModuleList(offloader.wrap_modules(layers))
++        else:
++            self.layers = nn.ModuleList(layers)
+         self.norm = ErgoRMSNorm(config.hidden_size, config.rms_norm_eps)
+ 
+     def embed_input_ids(self, input_ids: torch.Tensor) -> torch.Tensor:

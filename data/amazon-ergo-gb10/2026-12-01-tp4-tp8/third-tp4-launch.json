@@ -1,0 +1,18 @@
+{
+  "run": "ergo-lab-tp4-210132",
+  "status": "startup_swap_rule_trip",
+  "ssd_backed_layers": 42,
+  "timed_waves": 0,
+  "head_shards_read": 45,
+  "guard": {
+    "rank": 0,
+    "approximate_window_s": 15,
+    "swap_in_mib": 52.12,
+    "swap_out_mib": 34.43,
+    "full_stall_pct_avg10": 2.51,
+    "available_ram_gib": 45.78,
+    "gpu_c": 43,
+    "acpi_c": 45.7
+  },
+  "decision": "Require concurrent host full stalls and sustained interval for the swap-pressure guard."
+}

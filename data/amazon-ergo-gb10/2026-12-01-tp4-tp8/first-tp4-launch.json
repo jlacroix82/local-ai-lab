@@ -1,0 +1,65 @@
+{
+  "run": "ergo-lab-tp4-194459",
+  "status": "swap_guard_during_load",
+  "timed_waves": 0,
+  "rank_receipts": [
+    {
+      "rank": 0,
+      "status": "failed_guard_or_runtime",
+      "error": "Startup swap-out grew to 260.2 MiB (limit 256 MiB)",
+      "samples": 185,
+      "minimum_ram_gib": 18.655826568603516,
+      "last_available_gib": 18.655826568603516,
+      "swapout_mib": 260.171875,
+      "swapin_mib": 221.1328125
+    },
+    {
+      "rank": 1,
+      "status": "stopped",
+      "error": null,
+      "samples": 194,
+      "minimum_ram_gib": 16.501224517822266,
+      "last_available_gib": 18.565425872802734,
+      "swapout_mib": 151.49609375,
+      "swapin_mib": 133.71875
+    },
+    {
+      "rank": 2,
+      "status": "failed_guard_or_runtime",
+      "error": "Startup swap-out grew to 259.5 MiB (limit 256 MiB)",
+      "samples": 186,
+      "minimum_ram_gib": 19.956268310546875,
+      "last_available_gib": 21.634071350097656,
+      "swapout_mib": 259.4765625,
+      "swapin_mib": 138.7265625
+    },
+    {
+      "rank": 3,
+      "status": "stopped",
+      "error": null,
+      "samples": 194,
+      "minimum_ram_gib": 19.169517517089844,
+      "last_available_gib": 24.08145523071289,
+      "swapout_mib": 157.66796875,
+      "swapin_mib": 164.609375
+    }
+  ],
+  "samples_while_loading": {
+    "ranks": [
+      0,
+      2
+    ],
+    "container_swap_current_bytes": [
+      0,
+      0
+    ],
+    "container_swap_limit_bytes": [
+      0,
+      0
+    ],
+    "host_full_memory_stall_pct_avg10": [
+      0.57,
+      0.69
+    ]
+  }
+}

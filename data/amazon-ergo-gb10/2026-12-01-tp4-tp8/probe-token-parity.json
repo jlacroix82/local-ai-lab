@@ -1,0 +1,16 @@
+[
+  {
+    "input_tokens": 128,
+    "output_tokens": 8,
+    "concurrency": 1,
+    "slot": 0,
+    "identical": true
+  },
+  {
+    "input_tokens": 1024,
+    "output_tokens": 8,
+    "concurrency": 1,
+    "slot": 0,
+    "identical": true
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "run": "ergo-lab-tp8-184449",
+  "status": "startup_check_failed",
+  "rank_failures": [
+    {
+      "rank": 4,
+      "device_free_gib": 96.12,
+      "device_total_gib": 121.69,
+      "threshold_gib": 97.35,
+      "requested_utilization": 0.8
+    },
+    {
+      "rank": 5,
+      "device_free_gib": 93.03,
+      "device_total_gib": 121.69,
+      "threshold_gib": 97.35,
+      "requested_utilization": 0.8
+    },
+    {
+      "rank": 6,
+      "device_free_gib": 95.2,
+      "device_total_gib": 121.69,
+      "threshold_gib": 97.35,
+      "requested_utilization": 0.8
+    },
+    {
+      "rank": 7,
+      "device_free_gib": 95.8,
+      "device_total_gib": 121.69,
+      "threshold_gib": 97.35,
+      "requested_utilization": 0.8
+    }
+  ],
+  "timed_waves": 0,
+  "all_candidate_ranks_have_terminal_receipts": true,
+  "recovered": true,
+  "first_route_recovery": {
+    "verified": true
+  },
+  "second_route_recovery": {
+    "verified": true
+  }
+}
