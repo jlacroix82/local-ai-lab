@@ -1,0 +1,115 @@
+{
+  "run": "ergo-lab-tp4-212233",
+  "phase": "warmup",
+  "concurrency": 4,
+  "input_tokens_per_request": 1024,
+  "requested_output_tokens_per_request": 8,
+  "elapsed_seconds": 300.04946330934763,
+  "requests_completed": 0,
+  "engine_error": "TimeoutError: RPC call to sample_tokens timed out.",
+  "completed_64_output_waves": 0,
+  "clock_limit_ghz": 2,
+  "requests": [
+    {
+      "slot": 0,
+      "client_stream_status": "ReadTimeout",
+      "http_status": 200,
+      "received_native_tokens": 0,
+      "elapsed_seconds": 240.15243819588795,
+      "generated_ttft_s": null
+    },
+    {
+      "slot": 1,
+      "client_stream_status": "ReadTimeout",
+      "http_status": 200,
+      "received_native_tokens": 0,
+      "elapsed_seconds": 240.15449340408668,
+      "generated_ttft_s": null
+    },
+    {
+      "slot": 2,
+      "client_stream_status": "ReadTimeout",
+      "http_status": 200,
+      "received_native_tokens": 0,
+      "elapsed_seconds": 240.15645616222173,
+      "generated_ttft_s": null
+    },
+    {
+      "slot": 3,
+      "client_stream_status": "ok",
+      "http_status": 200,
+      "received_native_tokens": 1,
+      "elapsed_seconds": 300.04946330934763,
+      "generated_ttft_s": 208.74445884814486
+    }
+  ],
+  "roce_selection": [
+    {
+      "rank": 0,
+      "roce_devices_selected": [
+        "rocep1s0f0",
+        "roceP2p1s0f0"
+      ]
+    },
+    {
+      "rank": 1,
+      "roce_devices_selected": [
+        "rocep1s0f0",
+        "roceP2p1s0f0"
+      ]
+    },
+    {
+      "rank": 2,
+      "roce_devices_selected": [
+        "rocep1s0f0",
+        "roceP2p1s0f0"
+      ]
+    },
+    {
+      "rank": 3,
+      "roce_devices_selected": [
+        "rocep1s0f0",
+        "roceP2p1s0f0"
+      ]
+    }
+  ],
+  "post_eval_port_counters_captured": false,
+  "rank_safety": {
+    "0": {
+      "samples": 1892,
+      "min_ram_gib": 36.72514343261719,
+      "peak_gpu_c": 47,
+      "peak_acpi_c": 52.4,
+      "startup_swapout_mib": 121.06640625,
+      "serving_swapout_mib": 965.90625,
+      "peak_full_memory_stall_pct_avg10": 10.24
+    },
+    "1": {
+      "samples": 1892,
+      "min_ram_gib": 37.737850189208984,
+      "peak_gpu_c": 45,
+      "peak_acpi_c": 50.4,
+      "startup_swapout_mib": 80.65625,
+      "serving_swapout_mib": 289.71484375,
+      "peak_full_memory_stall_pct_avg10": 11.09
+    },
+    "2": {
+      "samples": 1892,
+      "min_ram_gib": 37.746028900146484,
+      "peak_gpu_c": 51,
+      "peak_acpi_c": 58.4,
+      "startup_swapout_mib": 81.03125,
+      "serving_swapout_mib": 102.81640625,
+      "peak_full_memory_stall_pct_avg10": 8.73
+    },
+    "3": {
+      "samples": 1891,
+      "min_ram_gib": 38.30009460449219,
+      "peak_gpu_c": 49,
+      "peak_acpi_c": 56.3,
+      "startup_swapout_mib": 102.53515625,
+      "serving_swapout_mib": 98.65625,
+      "peak_full_memory_stall_pct_avg10": 12.11
+    }
+  }
+}

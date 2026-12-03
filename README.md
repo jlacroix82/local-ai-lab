@@ -6,6 +6,7 @@ I run local AI on hardware I can measure. I’m interested in how long it takes 
 
 Use the [results handoff template](docs/results-handoff-template.md) to prepare new findings and evidence for the lab tracker.
 
+- **[12 · Amazon Ergo from one to eight GB10s](notes/12-amazon-ergo-gb10.md)** Resident TP8 reached 19.04 aggregate code tok/s at C16 and passed a coding task with 522,625 input tokens.
 - **[11 · Thirty browser games from ten matched briefs](notes/11-three-model-game-comparison.md)** Two of 30 first attempts passed the full browser check, and all 30 delivered variants passed after model repairs, tester routes, or tester code edits.
 - **[10 · GLM-5.3-Flash at eight workers](notes/10-glm53-flash-nvfp4-tp4.md)** On four Sparks capped at 2 GHz, NVFP4 raised checked Hermes throughput from 453 to 625 jobs/hour while TensorFold EXL3 reached the first tool sooner.
 - **[09 · What a smaller tool catalog changes for Hermes](notes/09-hermes-tool-catalog.md)** At C8 on four capped GB10s, Qwen reached the first usable tool in 14.25 seconds with discovery versus 24.62 seconds with the full catalog. The full catalog completed more correct jobs per hour.

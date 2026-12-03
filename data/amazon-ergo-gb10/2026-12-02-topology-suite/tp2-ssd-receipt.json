@@ -1,0 +1,96 @@
+{
+  "api_ready_s": 6935.767522854265,
+  "startup_limit_s": 8550,
+  "offload_group_size": 9,
+  "offloaded_layers_per_group": 8,
+  "post_test_recovered": true,
+  "ranks": [
+    {
+      "rank": 0,
+      "checkpoint_read_s": 617.77,
+      "model_load_through_repack_s": 6756.234319,
+      "offloaded_modules": 56,
+      "logged_memory_saved_gb": 255.5506,
+      "logged_static_buffer_pool_gb": 4.5634,
+      "loaded_model_gib": 54.14,
+      "status": "stopped",
+      "elapsed_s": 7467.0860005640425,
+      "exit_code": null,
+      "start_available_gib": 111.76862716674805,
+      "start_disk_free_gib": 285.51409912109375,
+      "min_available_gib": 34.541324615478516,
+      "min_disk_free_gib": 45.48959732055664,
+      "scratch_released": {
+        "files": 224,
+        "bytes": 255550554112
+      }
+    },
+    {
+      "rank": 1,
+      "checkpoint_read_s": 450.47,
+      "model_load_through_repack_s": 6632.615366,
+      "offloaded_modules": 56,
+      "logged_memory_saved_gb": 255.5506,
+      "logged_static_buffer_pool_gb": 4.5634,
+      "loaded_model_gib": 54.14,
+      "status": "stopped",
+      "elapsed_s": 7475.097024722956,
+      "exit_code": null,
+      "start_available_gib": 106.89902877807617,
+      "start_disk_free_gib": 334.76402282714844,
+      "min_available_gib": 36.530784606933594,
+      "min_disk_free_gib": 94.74084854125977,
+      "scratch_released": {
+        "files": 224,
+        "bytes": 255550554112
+      }
+    }
+  ],
+  "probes": [
+    {
+      "probe": 1,
+      "offered_c": 1,
+      "slot": 0,
+      "input_target": 16,
+      "output_target": 8,
+      "status": "ok",
+      "finish_reason": "length",
+      "received_ids": 8,
+      "usage_output_tokens": 8,
+      "usage_input_tokens": 16,
+      "delivered_requested_ids": true,
+      "output_ids_sha256": "1845d1bcdec7926e451035dc8da62da76875a9c3a458524612f58d33bf7c29d8",
+      "ttft_s": 105.64910582080483,
+      "seconds": 219.6847088309005
+    },
+    {
+      "probe": 2,
+      "offered_c": 1,
+      "slot": 0,
+      "input_target": 128,
+      "output_target": 8,
+      "status": "deadline",
+      "finish_reason": null,
+      "received_ids": 4,
+      "usage_output_tokens": null,
+      "usage_input_tokens": null,
+      "delivered_requested_ids": false,
+      "output_ids_sha256": "a86f29785a2ff9310a6ec59f9420d39203da0fb6bd37a921be7c3c40b5004ff5",
+      "ttft_s": 230.87673674104735,
+      "seconds": 306.06759558804333
+    }
+  ],
+  "paired_complete_probes_with_tp4": [
+    {
+      "input_tokens": 16,
+      "c": 1,
+      "output_tokens": 8,
+      "matched_complete_id_sequences": 1,
+      "compared_streams": 1,
+      "tp2_e2e_seconds": 219.6847088309005,
+      "tp4_e2e_seconds": 99.37741852505133,
+      "tp2_decode_tok_s": 0.06138447841996485,
+      "tp4_decode_tok_s": 0.1750076912961745
+    }
+  ]
+}

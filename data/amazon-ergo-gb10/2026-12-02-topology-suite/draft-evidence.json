@@ -1,0 +1,109 @@
+{
+  "counters": {
+    "completed_speed_waves": 12,
+    "num_drafts_total": 607.0,
+    "num_draft_tokens_total": 4856.0,
+    "num_accepted_tokens_total": 1424.0,
+    "num_verified_tokens_total": 4856.0
+  },
+  "native_token_agreement": {
+    "historical_8k_control": [
+      {
+        "c": 1,
+        "kind": "code",
+        "identical": 2,
+        "compared": 3
+      },
+      {
+        "c": 1,
+        "kind": "prose",
+        "identical": 2,
+        "compared": 3
+      },
+      {
+        "c": 4,
+        "kind": "code",
+        "identical": 5,
+        "compared": 12
+      },
+      {
+        "c": 4,
+        "kind": "prose",
+        "identical": 6,
+        "compared": 12
+      }
+    ],
+    "direct_256k_control": [
+      {
+        "c": 1,
+        "kind": "code",
+        "identical": 3,
+        "compared": 3
+      },
+      {
+        "c": 1,
+        "kind": "prose",
+        "identical": 2,
+        "compared": 3
+      },
+      {
+        "c": 4,
+        "kind": "code",
+        "identical": 5,
+        "compared": 12
+      },
+      {
+        "c": 4,
+        "kind": "prose",
+        "identical": 7,
+        "compared": 12
+      }
+    ]
+  },
+  "draft_off_native_id_agreement": [
+    {
+      "c": 1,
+      "kind": "code",
+      "identical": 2,
+      "compared": 3
+    },
+    {
+      "c": 1,
+      "kind": "prose",
+      "identical": 3,
+      "compared": 3
+    },
+    {
+      "c": 4,
+      "kind": "code",
+      "identical": 5,
+      "compared": 12
+    },
+    {
+      "c": 4,
+      "kind": "prose",
+      "identical": 7,
+      "compared": 12
+    }
+  ],
+  "visible_checked_code_agreement": [
+    {
+      "case": "chunks",
+      "base_sha256": "a4520cbaa0879681569e507e37df284dcacfb229156f6e891e64a9190538c817",
+      "draft_sha256": "a4520cbaa0879681569e507e37df284dcacfb229156f6e891e64a9190538c817",
+      "identical": true
+    },
+    {
+      "case": "dedupe",
+      "base_sha256": "c8d98bd2f9fc2c80a1a9a5399c89938e33cc308f1d814305987e26e99eddba0c",
+      "draft_sha256": "c8d98bd2f9fc2c80a1a9a5399c89938e33cc308f1d814305987e26e99eddba0c",
+      "identical": true
+    },
+    {
+      "case": "intervals",
+      "base_sha256": "c5844f701583c7f859c511967dce0db8b45efb546d7426698b19af9ffbddfd0c",
+      "draft_sha256": "c5844f701583c7f859c511967dce0db8b45efb546d7426698b19af9ffbddfd0c",
+      "identical": true
+    }
+  ]
+}

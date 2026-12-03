@@ -1,0 +1,56 @@
+{
+  "qualification": {
+    "api_ready": false,
+    "ranks": [
+      {
+        "rank": 0,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 1,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 2,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 3,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 4,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 5,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 6,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      },
+      {
+        "rank": 7,
+        "status": "exited",
+        "exit_code": 1,
+        "requires_full_expert_output_before_reduction": true
+      }
+    ]
+  },
+  "native_id_agreement": []
+}

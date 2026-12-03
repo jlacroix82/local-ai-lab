@@ -1,0 +1,9 @@
+tp,kind,case,passed,seconds,first_finish,final_finish,tool_calls,fixture_saves,said_saved_without_call,error_type
+8,tool,café,False,1.9885366968810558,stop,,0,0,True,
+8,tool,north,False,1.4518283340148628,stop,,0,0,True,
+8,code,intervals,True,27.478404817637056,stop,,0,,False,
+8,code,chunks,True,14.347906320821494,stop,,0,,False,
+4,tool,café,False,218.50588339706883,stop,,0,0,True,
+4,tool,north,False,225.1915666447021,stop,,0,0,True,
+4,code,intervals,False,240.10049094399437,,,0,,False,ReadTimeout
+4,code,chunks,False,240.10081272013485,,,0,,False,ReadTimeout

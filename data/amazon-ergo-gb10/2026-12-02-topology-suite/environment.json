@@ -1,0 +1,1371 @@
+{
+  "system": "NVIDIA GB10",
+  "cpu_cap_mhz": 2000,
+  "gpu_cap_mhz": 2000,
+  "kernel_reserve_gib": 2,
+  "guard_available_gib": 8,
+  "guard_gpu_c": 80,
+  "guard_acpi_c": 90,
+  "capacity": [
+    {
+      "tp": 1,
+      "weight_gib": 583.0655512884259,
+      "min_weight_gib_per_rank": 583.0655512884259,
+      "physical_gib_per_rank": 121.62414932250977,
+      "guard_gib_per_rank": 8,
+      "weight_excess_over_physical_gib": 461.44140196591616,
+      "ideal_weight_excess_with_memory_floor_gib": 469.44140196591616,
+      "raw_weights_fit_aggregate_ram": false
+    },
+    {
+      "tp": 2,
+      "weight_gib": 583.0655512884259,
+      "min_weight_gib_per_rank": 291.53277564421296,
+      "physical_gib_per_rank": 121.62414932250977,
+      "guard_gib_per_rank": 8,
+      "weight_excess_over_physical_gib": 339.8163180425763,
+      "ideal_weight_excess_with_memory_floor_gib": 355.8163180425763,
+      "raw_weights_fit_aggregate_ram": false
+    },
+    {
+      "tp": 4,
+      "weight_gib": 583.0655512884259,
+      "min_weight_gib_per_rank": 145.76638782210648,
+      "physical_gib_per_rank": 121.62414932250977,
+      "guard_gib_per_rank": 8,
+      "weight_excess_over_physical_gib": 96.56616163998842,
+      "ideal_weight_excess_with_memory_floor_gib": 128.56616163998842,
+      "raw_weights_fit_aggregate_ram": false
+    },
+    {
+      "tp": 8,
+      "weight_gib": 583.0655512884259,
+      "min_weight_gib_per_rank": 72.88319391105324,
+      "physical_gib_per_rank": 121.62414932250977,
+      "guard_gib_per_rank": 8,
+      "weight_excess_over_physical_gib": 0,
+      "ideal_weight_excess_with_memory_floor_gib": 0,
+      "raw_weights_fit_aggregate_ram": true
+    }
+  ],
+  "platform": [
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127533136,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127533140,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127533144,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127532164,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127598680,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127597704,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127597704,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    },
+    {
+      "kernel": "7.0.0-1024-nvidia",
+      "page_bytes": 4096,
+      "total_kib": 127598680,
+      "reserve_kib": 2097152,
+      "cpu_caps_khz": [
+        2000000
+      ]
+    }
+  ],
+  "per_profile": {
+    "tp1-prefix": {
+      "startup_s": 48.96262572519481,
+      "min_available_gib": 64.02956008911133,
+      "min_available_serving_gib": 64.02956008911133,
+      "peak_gpu_c": 55,
+      "peak_acpi_c": 57.7,
+      "peak_sampled_gpu_mhz": 1969,
+      "ranks": [
+        {
+          "minimum_available_gib": 64.02956008911133,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 66841,
+          "logged_weight_gib": 40.91,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp2-prefix": {
+      "startup_s": 81.26439799088985,
+      "min_available_gib": 80.2408561706543,
+      "min_available_serving_gib": 80.2408561706543,
+      "peak_gpu_c": 52,
+      "peak_acpi_c": 56.6,
+      "peak_sampled_gpu_mhz": 1982,
+      "ranks": [
+        {
+          "minimum_available_gib": 80.2408561706543,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 133682,
+          "logged_weight_gib": 20.71,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 80.7784423828125,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 20.71,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp4-prefix": {
+      "startup_s": 191.56136383395642,
+      "min_available_gib": 84.85855865478516,
+      "min_available_serving_gib": 84.85855865478516,
+      "peak_gpu_c": 49,
+      "peak_acpi_c": 52.5,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 84.85855865478516,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 267365,
+          "logged_weight_gib": 10.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 88.41118240356445,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 10.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 88.64146041870117,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 10.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 88.81722259521484,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 10.61,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp8-draft": {
+      "startup_s": 293.35790064698085,
+      "min_available_gib": 13.205322265625,
+      "min_available_serving_gib": 13.205322265625,
+      "peak_gpu_c": 55,
+      "peak_acpi_c": 60.9,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 21.788291931152344,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 88301,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 22.038055419921875,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 21.202579498291016,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 16.044326782226562,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 13.205322265625,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 16.5684814453125,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 15.534255981445312,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 17.195507049560547,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 75.68,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp8-full": {
+      "startup_s": 281.1172119160183,
+      "min_available_gib": 13.307373046875,
+      "min_available_serving_gib": 13.307373046875,
+      "peak_gpu_c": 64,
+      "peak_acpi_c": 66.6,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 19.956058502197266,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 509002,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 21.431373596191406,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 20.996658325195312,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 15.711585998535156,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 15.135623931884766,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 13.307373046875,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 13.715110778808594,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 15.40700912475586,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp8-prefix": {
+      "startup_s": 68.03970690723509,
+      "min_available_gib": 84.8915901184082,
+      "min_available_serving_gib": 84.8915901184082,
+      "peak_gpu_c": 47,
+      "peak_acpi_c": 50.9,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 90.03422164916992,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 534731,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 93.71760940551758,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 93.72245407104492,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 89.7648696899414,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 84.8915901184082,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 85.2857894897461,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 85.42898559570312,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 87.0955696105957,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 5.56,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp8-checked": {
+      "startup_s": 337.2798391021788,
+      "min_available_gib": 13.101127624511719,
+      "min_available_serving_gib": 13.101127624511719,
+      "peak_gpu_c": 62,
+      "peak_acpi_c": 63.2,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 21.365398406982422,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 509002,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 22.38608169555664,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 21.03403091430664,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 17.014015197753906,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 14.08487319946289,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 16.500564575195312,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 13.101127624511719,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 14.612545013427734,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp2-ssd": {
+      "startup_s": 6935.767522854265,
+      "min_available_gib": 34.541324615478516,
+      "min_available_serving_gib": 40.187007904052734,
+      "peak_gpu_c": 48,
+      "peak_acpi_c": 51.6,
+      "peak_sampled_gpu_mhz": 1982,
+      "ranks": [
+        {
+          "minimum_available_gib": 34.541324615478516,
+          "minimum_disk_free_gib": 45.48959732055664,
+          "kv_tokens": 33420,
+          "logged_weight_gib": 54.14,
+          "nvme_delta": {
+            "nvme0n1": {
+              "read_sectors": 936791640,
+              "written_sectors": 4451477088,
+              "io_ms": 990574
+            }
+          }
+        },
+        {
+          "minimum_available_gib": 36.530784606933594,
+          "minimum_disk_free_gib": 94.74084854125977,
+          "kv_tokens": null,
+          "logged_weight_gib": 54.14,
+          "nvme_delta": {
+            "nvme0n1": {
+              "read_sectors": 2180140344,
+              "written_sectors": 4440481864,
+              "io_ms": 1225539
+            }
+          }
+        }
+      ]
+    },
+    "tp8-context-max": {
+      "startup_s": 273.05777743598446,
+      "min_available_gib": 10.878875732421875,
+      "min_available_serving_gib": 10.878875732421875,
+      "peak_gpu_c": 72,
+      "peak_acpi_c": 75.5,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 18.304664611816406,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 1073286,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 18.346275329589844,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 18.645801544189453,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 15.637889862060547,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 10.878875732421875,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 12.286308288574219,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 12.555217742919922,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 13.837837219238281,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp8-ep-off": {
+      "startup_s": null,
+      "min_available_gib": 93.74061584472656,
+      "min_available_serving_gib": null,
+      "peak_gpu_c": 44,
+      "peak_acpi_c": 47.7,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 101.87130737304688,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 100.86822509765625,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 102.40784072875977,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 102.63507080078125,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 93.79025268554688,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 93.74061584472656,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 93.89863204956055,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 96.91790771484375,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": null,
+          "nvme_delta": null
+        }
+      ]
+    },
+    "tp2-prefix-cache": {
+      "startup_s": 219.73663919232786,
+      "min_available_gib": 80.3430061340332,
+      "min_available_serving_gib": 80.3430061340332,
+      "peak_gpu_c": 53,
+      "peak_acpi_c": 55.9,
+      "peak_sampled_gpu_mhz": 1982,
+      "ranks": [
+        {
+          "minimum_available_gib": 80.3430061340332,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 133682,
+          "logged_weight_gib": 20.71,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 80.539306640625,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 20.71,
+          "nvme_delta": null
+        }
+      ]
+    }
+  },
+  "identity": {
+    "tp1-prefix": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "28f8bee5e491bf483edb809661bee5c9d103263996636704011e8ec8f55bb9a9",
+        "topology-20261202/topology_rank.py": "843fd51e11c0309f8c14ef645f84827aaa9f7427a8d5cf9cf55fd4c857ea31e1",
+        "topology-20261202/expanded.py": "7950f9f28c9d9f7f80ec6c77ab5e2c6eee9cb7793f94eebfa0d1c94ff72f3d46",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 1,
+      "prefix_slice_layers": 4,
+      "expert_parallel": false,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 536870912
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp2-prefix": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "28f8bee5e491bf483edb809661bee5c9d103263996636704011e8ec8f55bb9a9",
+        "topology-20261202/topology_rank.py": "843fd51e11c0309f8c14ef645f84827aaa9f7427a8d5cf9cf55fd4c857ea31e1",
+        "topology-20261202/expanded.py": "7950f9f28c9d9f7f80ec6c77ab5e2c6eee9cb7793f94eebfa0d1c94ff72f3d46",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 2,
+      "prefix_slice_layers": 4,
+      "expert_parallel": true,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 536870912
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp4-prefix": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "b03d642a245e4577018dda557f66bdad1e8b5b861d0fcadb25347227bfba493b",
+        "topology-20261202/topology_rank.py": "947dbb9055fab495d6aebb6acde8fd85b69a4ba0bc0f3377822a364a2696f6da",
+        "topology-20261202/expanded.py": "37dbedb56c6bd93b18e14439c3c095168df0d1d6089b6bcd7839c6ea9a2febe5",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 4,
+      "prefix_slice_layers": 4,
+      "expert_parallel": true,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 536870912
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp8-draft": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "b03d642a245e4577018dda557f66bdad1e8b5b861d0fcadb25347227bfba493b",
+        "topology-20261202/topology_rank.py": "a8a09b520b78b86cadb47208d2189bc3981e4ff9c944c637dad3a875148715e3",
+        "topology-20261202/expanded.py": "37dbedb56c6bd93b18e14439c3c095168df0d1d6089b6bcd7839c6ea9a2febe5",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": null,
+      "expert_parallel": true,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 2147483648
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": true,
+      "draft": {
+        "repo": "Amazon-FMR/Ergo-dspark",
+        "revision": "dd6ea892381880c614a3b6167efb37ebd6dc781f",
+        "metadata": {
+          "parameters": {
+            "BF16": 3238110721
+          },
+          "total": 3238110721
+        },
+        "license": "amazon-ergo-open-weight-license",
+        "weight_shards": [
+          {
+            "name": "model.safetensors",
+            "bytes": 6476228114,
+            "sha256": "810d1b73e35a941ed39f85b8531ece1ba4e3dc279b6c1328a52e760e87efae84"
+          }
+        ],
+        "files_sha256": {
+          "model.safetensors": "810d1b73e35a941ed39f85b8531ece1ba4e3dc279b6c1328a52e760e87efae84",
+          "config.json": "38942926d974e23d70d97892c3dfe293933fd0e74dbf83cade0ac8252110c5c7"
+        }
+      }
+    },
+    "tp8-full": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "b03d642a245e4577018dda557f66bdad1e8b5b861d0fcadb25347227bfba493b",
+        "topology-20261202/topology_rank.py": "947dbb9055fab495d6aebb6acde8fd85b69a4ba0bc0f3377822a364a2696f6da",
+        "topology-20261202/expanded.py": "37dbedb56c6bd93b18e14439c3c095168df0d1d6089b6bcd7839c6ea9a2febe5",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": null,
+      "expert_parallel": true,
+      "prefix_cache": true,
+      "limits": {
+        "--max-model-len": 262144,
+        "--kv-cache-memory-bytes": 4294967296
+      },
+      "max_seqs": 16,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp8-prefix": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "b03d642a245e4577018dda557f66bdad1e8b5b861d0fcadb25347227bfba493b",
+        "topology-20261202/topology_rank.py": "947dbb9055fab495d6aebb6acde8fd85b69a4ba0bc0f3377822a364a2696f6da",
+        "topology-20261202/expanded.py": "37dbedb56c6bd93b18e14439c3c095168df0d1d6089b6bcd7839c6ea9a2febe5",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": 4,
+      "expert_parallel": true,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 536870912
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp8-checked": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "e52ac931e9cdc077055e3b354f23f1c24f47fa2a001559778c410b46dfbcc192",
+        "topology-20261202/topology_rank.py": "a8a09b520b78b86cadb47208d2189bc3981e4ff9c944c637dad3a875148715e3",
+        "topology-20261202/expanded.py": "869d25963f7c9888f2196837a583ce83ca3c0ce11fe3d81612a963a9dd0ced80",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "topology-20261202/natural_context.py": "20884f4a47794b4601efe16b1ec4ef73b6ce2d27fe8901a762a7cb36aa720cdf",
+        "topology-20261202/public_tool_math.py": "3dbbb89d0d640c4d523ba7f125697d3ed4b752c45fec7f341b1eaad1e776207a",
+        "topology-20261202/tool_protocol.py": "9e3ffdd58f3e9793ff29f6c7cd78bba14450446b6e091d5f6a2cc91fbfe6bf7c",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": null,
+      "expert_parallel": true,
+      "prefix_cache": true,
+      "limits": {
+        "--max-model-len": 262144,
+        "--kv-cache-memory-bytes": 4294967296
+      },
+      "max_seqs": 16,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp2-ssd": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "e52ac931e9cdc077055e3b354f23f1c24f47fa2a001559778c410b46dfbcc192",
+        "topology-20261202/topology_rank.py": "a8a09b520b78b86cadb47208d2189bc3981e4ff9c944c637dad3a875148715e3",
+        "topology-20261202/expanded.py": "869d25963f7c9888f2196837a583ce83ca3c0ce11fe3d81612a963a9dd0ced80",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e",
+        "disk-overlay/model_executor/layers/fused_moe/experts/marlin_moe.py": "3e3a1ce7b56fed2a27e88221c63150276e2d9656948d6ca3a1e15290f0b8242f",
+        "disk-overlay/model_executor/model_loader/utils.py": "ec3c321dfb539be7e6a525939eaa127ddefb06b89a2f602b23cec3727bfa7f56",
+        "disk-overlay/model_executor/offloader/prefetch.py": "ad39287e71e4e6de2eb8e1a297938acaabd637b3cb9fe16c62f4d222c32356d0",
+        "disk-overlay/models/ergo/model.py": "5824f51e1fac872f0edba93340c77e641814890d6651f4a5f01abef9b399128b"
+      },
+      "tp": 2,
+      "prefix_slice_layers": null,
+      "expert_parallel": true,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 2147483648
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp8-context-max": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "28b7c23a7c2fae713b9f51c8af25ef3a0b5cda2cfb0ba60a96196117919c9a0d",
+        "topology-20261202/topology_rank.py": "6030e09513ba3aea53cab17a4783916864cc64c6685f441c95ab2ee3452db0b5",
+        "topology-20261202/expanded.py": "869d25963f7c9888f2196837a583ce83ca3c0ce11fe3d81612a963a9dd0ced80",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "topology-20261202/natural_context.py": "1796f002749523be5fbb90b1357a49402aff9fd3dbdc6ad4480dc7d0c39ac495",
+        "topology-20261202/long_context.py": "262003486556080b0d52c08c69acd0853fbaa42508c123cc6bf6930b65c806da",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": null,
+      "expert_parallel": true,
+      "prefix_cache": true,
+      "limits": {
+        "--max-model-len": 1048576,
+        "--kv-cache-memory-bytes": 8858370048
+      },
+      "max_seqs": 1,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp8-ep-off": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "28b7c23a7c2fae713b9f51c8af25ef3a0b5cda2cfb0ba60a96196117919c9a0d",
+        "topology-20261202/topology_rank.py": "6030e09513ba3aea53cab17a4783916864cc64c6685f441c95ab2ee3452db0b5",
+        "topology-20261202/expanded.py": "869d25963f7c9888f2196837a583ce83ca3c0ce11fe3d81612a963a9dd0ced80",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": null,
+      "expert_parallel": false,
+      "prefix_cache": false,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 2147483648
+      },
+      "max_seqs": 4,
+      "initial_speculation_enabled": false,
+      "draft": null
+    },
+    "tp2-prefix-cache": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "1d1c230275e6e9760e9a655780ba90b8deb6786b6d5260f2b47b054ffd8da7b9",
+        "topology-20261202/topology_rank.py": "6030e09513ba3aea53cab17a4783916864cc64c6685f441c95ab2ee3452db0b5",
+        "topology-20261202/expanded.py": "869d25963f7c9888f2196837a583ce83ca3c0ce11fe3d81612a963a9dd0ced80",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "topology-20261202/natural_context.py": "1796f002749523be5fbb90b1357a49402aff9fd3dbdc6ad4480dc7d0c39ac495",
+        "topology-20261202/long_context.py": "262003486556080b0d52c08c69acd0853fbaa42508c123cc6bf6930b65c806da",
+        "topology-20261202/cache_followup_control.py": "3f8dc8a5c9466173dd022b0d22b3d4c19a0a20e35453355cfc617b04c36fb364",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 2,
+      "prefix_slice_layers": 4,
+      "expert_parallel": true,
+      "prefix_cache": true,
+      "limits": {
+        "--max-model-len": 8192,
+        "--kv-cache-memory-bytes": 536870912
+      },
+      "max_seqs": 1,
+      "initial_speculation_enabled": false,
+      "draft": null
+    }
+  },
+  "windows": [
+    {
+      "recovered": true,
+      "qwen_stopped_for_window": false,
+      "both_qwen_routes_checked_after_restore": null
+    },
+    {
+      "recovered": true,
+      "qwen_stopped_for_window": true,
+      "both_qwen_routes_checked_after_restore": true
+    },
+    {
+      "recovered": true,
+      "qwen_stopped_for_window": true,
+      "both_qwen_routes_checked_after_restore": true
+    },
+    {
+      "recovered": true,
+      "qwen_stopped_for_window": false,
+      "both_qwen_routes_checked_after_restore": null
+    },
+    {
+      "recovered": true,
+      "qwen_stopped_for_window": true,
+      "both_qwen_routes_checked_after_restore": true
+    },
+    {
+      "recovered": true,
+      "qwen_stopped_for_window": false,
+      "both_qwen_routes_checked_after_restore": null
+    }
+  ]
+}

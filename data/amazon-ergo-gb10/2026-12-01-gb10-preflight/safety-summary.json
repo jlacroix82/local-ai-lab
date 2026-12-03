@@ -1,0 +1,117 @@
+{
+  "cpu_gpu_ceiling_mhz": 2000,
+  "kernel_reserve_gib": 2,
+  "available_memory_floor_gib": 8,
+  "gpu_stop_c": 80,
+  "acpi_stop_c": 90,
+  "observations": [
+    {
+      "scope": "SGLang reference and original CLI attempts",
+      "samples": 7,
+      "min_available_gib": 30.678119659423828,
+      "peak_gpu_c": 39,
+      "peak_acpi_c": 41.7,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang corrected stock startup attempts",
+      "samples": 10,
+      "min_available_gib": 30.110816955566406,
+      "peak_gpu_c": 39,
+      "peak_acpi_c": 41.6,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang packed Marlin first compile",
+      "samples": 69,
+      "min_available_gib": 26.56680679321289,
+      "peak_gpu_c": 39,
+      "peak_acpi_c": 43.0,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang packed Marlin retry with remote telemetry",
+      "samples": 4,
+      "min_available_gib": 29.866294860839844,
+      "peak_gpu_c": 39,
+      "peak_acpi_c": 41.4,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang packed Marlin with local telemetry",
+      "samples": 146,
+      "min_available_gib": 26.66769790649414,
+      "peak_gpu_c": 41,
+      "peak_acpi_c": 42.5,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "vLLM synthetic model",
+      "samples": 20,
+      "min_available_gib": 26.655353546142578,
+      "peak_gpu_c": 41,
+      "peak_acpi_c": 43.1,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang synthetic with GB10 override, cold compile",
+      "samples": 182,
+      "min_available_gib": 25.060897827148438,
+      "peak_gpu_c": 40,
+      "peak_acpi_c": 42.4,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang synthetic with GB10 override, compile cache retry",
+      "samples": 120,
+      "min_available_gib": 24.89781951904297,
+      "peak_gpu_c": 39,
+      "peak_acpi_c": 41.7,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    },
+    {
+      "scope": "SGLang synthetic with GB10 override, aligned scoring",
+      "samples": 11,
+      "min_available_gib": 27.34252166748047,
+      "peak_gpu_c": 39,
+      "peak_acpi_c": 41.8,
+      "peak_observed_gpu_mhz": 1982,
+      "swapout_pages_delta": 0,
+      "cpu_ceiling_khz": [
+        2000000
+      ]
+    }
+  ]
+}

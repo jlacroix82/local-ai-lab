@@ -1,0 +1,33 @@
+--- a/vllm/model_executor/model_loader/weight_utils.py
++++ b/vllm/model_executor/model_loader/weight_utils.py
+@@ -1138,6 +1138,7 @@
+     if shuffle_safetensors_files:
+         sorted_files = _shuffle_files(sorted_files)
+ 
++    previous_file = None
+     leftover_state_dict: dict[str, torch.Tensor] = {}
+     for st_file in tqdm(
+         sorted_files,
+@@ -1188,6 +1189,22 @@
+                         continue
+                     param = f.get_tensor(name)
+                     yield name, param
++                    if previous_file is not None:
++                        _lab_release_checkpoint_pages(previous_file)
++                        previous_file = None
++            previous_file = st_file
++
++    if previous_file is not None:
++        _lab_release_checkpoint_pages(previous_file)
++
++
++def _lab_release_checkpoint_pages(path: str):
++    # These read-only files belong to the test snapshot. No global cache is flushed.
++    try:
++        with open(path, "rb") as file:
++            os.posix_fadvise(file.fileno(), 0, 0, os.POSIX_FADV_DONTNEED)
++    except OSError as exc:
++        logger.warning_once("Checkpoint cache advice failed: %s", exc)
+ 
+ 
+ def multi_thread_safetensors_weights_iterator(

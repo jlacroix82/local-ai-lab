@@ -1,0 +1,61 @@
+{
+  "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+  "layer": 1,
+  "expert": 0,
+  "slices": {
+    "up_proj": {
+      "shard": "model-00003-of-00065.safetensors",
+      "offset": 5147527176,
+      "shape": [
+        4096,
+        4096
+      ],
+      "dtype": "U8",
+      "bytes": 16777216,
+      "sha256": "9e6b4256b211b8d38a5a645046c9ed2b8f9695a4213b90714f366259ea61780c"
+    },
+    "down_proj": {
+      "shard": "model-00003-of-00065.safetensors",
+      "offset": 303072264,
+      "shape": [
+        8192,
+        2048
+      ],
+      "dtype": "U8",
+      "bytes": 16777216,
+      "sha256": "493324829628b6d2236f8b733f53dae91ab1283ef8e9c60b95002c25ddea1311"
+    },
+    "up_proj_scale": {
+      "shard": "model-00003-of-00065.safetensors",
+      "offset": 9442494472,
+      "shape": [
+        4096,
+        256
+      ],
+      "dtype": "U8",
+      "bytes": 1048576,
+      "sha256": "1adf39b5e921404721fa93de25b25b8a91a8a23f3c7f040800aa327565ef6bfb"
+    },
+    "down_proj_scale": {
+      "shard": "model-00003-of-00065.safetensors",
+      "offset": 4598039560,
+      "shape": [
+        8192,
+        128
+      ],
+      "dtype": "U8",
+      "bytes": 1048576,
+      "sha256": "5ac8677f54ffd1d97140852a7323318c5e6dfb26452a7c57f6b407b24cc18752"
+    },
+    "expert_output_norm.scale": {
+      "shard": "model-00003-of-00065.safetensors",
+      "offset": 4866475016,
+      "shape": [
+        8192
+      ],
+      "dtype": "F32",
+      "bytes": 32768,
+      "sha256": "1b6294a94f47846c1ae5f2aa394754925cb2b88d472567db5ec1d98c088990f8"
+    }
+  }
+}

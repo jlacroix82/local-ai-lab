@@ -1,0 +1,15 @@
+{
+  "tokenizer_sha256": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+  "tokenizer_vocab": 262144,
+  "fixture_token_count": 78,
+  "checks": {
+    "literal_markers_in_user_text_and_thinking_off": "pass",
+    "two_unicode_calls_exactly_once_chunk_1": "pass",
+    "two_unicode_calls_exactly_once_chunk_3": "pass",
+    "two_unicode_calls_exactly_once_chunk_78": "pass",
+    "interrupted_reasoning_stays_separate": "pass",
+    "no_tool_visible_output": "pass"
+  },
+  "elapsed_seconds": 0.2756982068531215,
+  "scope": "Offline parser and fixture replay with authored token IDs"
+}

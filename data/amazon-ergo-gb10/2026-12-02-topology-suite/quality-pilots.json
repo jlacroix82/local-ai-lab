@@ -1,0 +1,723 @@
+{
+  "local": {
+    "tp1-prefix": {},
+    "tp2-prefix": {},
+    "tp4-prefix": {},
+    "tp8-draft": {
+      "code": {
+        "passed": 3,
+        "attempted": 3,
+        "elapsed_s": 10.285343050491065,
+        "native_completion_tokens": 190,
+        "checked_jobs_per_hour": 1050.0378982968743,
+        "cases": [
+          {
+            "case": "intervals",
+            "passed": true,
+            "seconds": 5.483971825800836,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "chunks",
+            "passed": true,
+            "seconds": 2.991501764860004,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "dedupe",
+            "passed": true,
+            "seconds": 1.8098694598302245,
+            "error": null,
+            "saves": null
+          }
+        ]
+      },
+      "tool": {
+        "passed": 0,
+        "attempted": 3,
+        "elapsed_s": 5.217523277271539,
+        "native_completion_tokens": 9,
+        "checked_jobs_per_hour": 0.0,
+        "cases": [
+          {
+            "case": "café",
+            "passed": false,
+            "seconds": 1.9765942469239235,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "north",
+            "passed": false,
+            "seconds": 1.6615622811950743,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "cerulean",
+            "passed": false,
+            "seconds": 1.5793667491525412,
+            "error": null,
+            "saves": null
+          }
+        ]
+      }
+    },
+    "tp8-full": {
+      "code": {
+        "passed": 3,
+        "attempted": 3,
+        "elapsed_s": 50.74333290243521,
+        "native_completion_tokens": 190,
+        "checked_jobs_per_hour": 212.8358423118419,
+        "cases": [
+          {
+            "case": "intervals",
+            "passed": true,
+            "seconds": 28.872125131078064,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "chunks",
+            "passed": true,
+            "seconds": 15.243241074029356,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "dedupe",
+            "passed": true,
+            "seconds": 6.627966697327793,
+            "error": null,
+            "saves": null
+          }
+        ]
+      },
+      "tool": {
+        "passed": 0,
+        "attempted": 3,
+        "elapsed_s": 4.2714469861239195,
+        "native_completion_tokens": 9,
+        "checked_jobs_per_hour": 0.0,
+        "cases": [
+          {
+            "case": "café",
+            "passed": false,
+            "seconds": 1.784835860133171,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "north",
+            "passed": false,
+            "seconds": 1.2364818640053272,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "cerulean",
+            "passed": false,
+            "seconds": 1.2501292619854212,
+            "error": null,
+            "saves": null
+          }
+        ]
+      }
+    },
+    "tp8-prefix": {},
+    "tp8-checked": {},
+    "tp2-ssd": {},
+    "tp8-context-max": {},
+    "tp8-ep-off": {},
+    "tp2-prefix-cache": {}
+  },
+  "public": {
+    "humaneval": {
+      "attempts": 6,
+      "graded": 6,
+      "strict_correct": 6,
+      "natural_stops": 6,
+      "case_ids": [
+        "HumanEval-0",
+        "HumanEval-1",
+        "HumanEval-2",
+        "HumanEval-3",
+        "HumanEval-4",
+        "HumanEval-5"
+      ],
+      "identity": {
+        "manifest_sha256": "e18878ff67f9f35f57f840d30286f0056a0569cc5a862b4bcc01c2bc9197f510",
+        "sources": {
+          "ifeval.jsonl": {
+            "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl",
+            "bytes": 207111,
+            "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2"
+          },
+          "instruction_following_eval/instructions.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions.py",
+            "bytes": 55162,
+            "sha256": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf"
+          },
+          "instruction_following_eval/instructions_registry.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions_registry.py",
+            "bytes": 7240,
+            "sha256": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc"
+          },
+          "instruction_following_eval/instructions_util.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions_util.py",
+            "bytes": 19538,
+            "sha256": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b"
+          },
+          "instruction_following_eval/evaluation_main.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/evaluation_main.py",
+            "bytes": 2449,
+            "sha256": "e6df07a04d25a0e7134933ba2400c26e0129a243e449c88df55043e583fc4b4a"
+          },
+          "HumanEval.jsonl.gz": {
+            "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+            "bytes": 44877,
+            "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef"
+          }
+        },
+        "scorer_sha256": "2e5c633ae7487e49cc945dd0c76a5feea7c2a264298c1534a750505a7747ef83",
+        "max_completion_tokens": null,
+        "attempts_per_case": 1
+      },
+      "cases": [
+        {
+          "id": "HumanEval-0",
+          "status": null,
+          "seconds": 49.416615596972406,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 183
+        },
+        {
+          "id": "HumanEval-1",
+          "status": null,
+          "seconds": 64.51872099004686,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 241
+        },
+        {
+          "id": "HumanEval-2",
+          "status": null,
+          "seconds": 27.460367563646287,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 98
+        },
+        {
+          "id": "HumanEval-3",
+          "status": null,
+          "seconds": 44.14332787692547,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 162
+        },
+        {
+          "id": "HumanEval-4",
+          "status": null,
+          "seconds": 41.31931509124115,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 158
+        },
+        {
+          "id": "HumanEval-5",
+          "status": null,
+          "seconds": 41.26553294528276,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 161
+        }
+      ]
+    },
+    "ifeval": {
+      "attempts": 8,
+      "graded": 8,
+      "strict_correct": 6,
+      "natural_stops": 8,
+      "case_ids": [
+        "1001",
+        "1005",
+        "1012",
+        "1019",
+        "102",
+        "1021",
+        "1040",
+        "1051"
+      ],
+      "identity": {
+        "manifest_sha256": "836299b14331c2a4a6dfd1d28d72312b54e6d256bf5c8088098bbb8430dffbeb",
+        "sources": {
+          "ifeval.jsonl": {
+            "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl",
+            "bytes": 207111,
+            "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2"
+          },
+          "instruction_following_eval/instructions.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions.py",
+            "bytes": 55162,
+            "sha256": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf"
+          },
+          "instruction_following_eval/instructions_registry.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions_registry.py",
+            "bytes": 7240,
+            "sha256": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc"
+          },
+          "instruction_following_eval/instructions_util.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions_util.py",
+            "bytes": 19538,
+            "sha256": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b"
+          },
+          "instruction_following_eval/evaluation_main.py": {
+            "url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/evaluation_main.py",
+            "bytes": 2449,
+            "sha256": "e6df07a04d25a0e7134933ba2400c26e0129a243e449c88df55043e583fc4b4a"
+          },
+          "HumanEval.jsonl.gz": {
+            "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+            "bytes": 44877,
+            "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef"
+          }
+        },
+        "scorer_sha256": "2e5c633ae7487e49cc945dd0c76a5feea7c2a264298c1534a750505a7747ef83",
+        "max_completion_tokens": null,
+        "attempts_per_case": 1
+      },
+      "cases": [
+        {
+          "id": "1001",
+          "status": null,
+          "seconds": 99.97676750877872,
+          "finish_reason": "stop",
+          "correct": false,
+          "generated_tokens": 382
+        },
+        {
+          "id": "1005",
+          "status": null,
+          "seconds": 105.26818793592975,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 401
+        },
+        {
+          "id": "1012",
+          "status": null,
+          "seconds": 45.48399386787787,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 167
+        },
+        {
+          "id": "1019",
+          "status": null,
+          "seconds": 5.83275977615267,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 14
+        },
+        {
+          "id": "102",
+          "status": null,
+          "seconds": 33.99257006822154,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 130
+        },
+        {
+          "id": "1021",
+          "status": null,
+          "seconds": 62.66627359110862,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 242
+        },
+        {
+          "id": "1040",
+          "status": null,
+          "seconds": 53.209827945102006,
+          "finish_reason": "stop",
+          "correct": false,
+          "generated_tokens": 207
+        },
+        {
+          "id": "1051",
+          "status": null,
+          "seconds": 23.472519163042307,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 91
+        }
+      ],
+      "loose_correct": 7,
+      "strict_instructions": 10,
+      "loose_instructions": 11,
+      "instructions": 12
+    },
+    "bfcl": {
+      "attempts": 24,
+      "graded": 24,
+      "strict_correct": 20,
+      "natural_stops": 4,
+      "case_ids": [
+        "simple_python_0",
+        "simple_python_1",
+        "simple_python_2",
+        "simple_python_3",
+        "simple_python_4",
+        "simple_python_5",
+        "simple_python_6",
+        "simple_python_7",
+        "simple_python_8",
+        "simple_python_9",
+        "simple_python_10",
+        "simple_python_11",
+        "simple_python_12",
+        "simple_python_13",
+        "simple_python_14",
+        "simple_python_15",
+        "simple_python_16",
+        "simple_python_17",
+        "simple_python_18",
+        "simple_python_19",
+        "simple_python_20",
+        "simple_python_21",
+        "simple_python_22",
+        "simple_python_23"
+      ],
+      "identity": {
+        "manifest_sha256": "5faf6f58fe2e589ae7d0aa6111f8e965b49da4c936ee5de173836933427f6d84",
+        "sources": {
+          "math500.jsonl": {
+            "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be/test.jsonl",
+            "bytes": 446564,
+            "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132"
+          },
+          "bfcl-simple.jsonl": {
+            "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard/bfcl_eval/data/BFCL_v4_simple_python.json",
+            "bytes": 283274,
+            "sha256": "82dd63ba502eb2520c6b5d1d9a5c4b590e03ff261565175561f6228a367d1991"
+          },
+          "bfcl-answers.jsonl": {
+            "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard/bfcl_eval/data/possible_answer/BFCL_v4_simple_python.json",
+            "bytes": 63627,
+            "sha256": "90cd5bc653690ee8e459b5b3f3fc9458606f7f3fcbf795bb51b7dc581f8c86dc"
+          }
+        },
+        "reply_token_cap": null
+      },
+      "cases": [
+        {
+          "id": "simple_python_0",
+          "status": "ok",
+          "seconds": 14.088399104773998,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 48
+        },
+        {
+          "id": "simple_python_1",
+          "status": "ok",
+          "seconds": 8.210659630596638,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 28
+        },
+        {
+          "id": "simple_python_2",
+          "status": "ok",
+          "seconds": 26.357368458993733,
+          "finish_reason": "stop",
+          "correct": false,
+          "generated_tokens": 89
+        },
+        {
+          "id": "simple_python_3",
+          "status": "ok",
+          "seconds": 14.587471878621727,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 50
+        },
+        {
+          "id": "simple_python_4",
+          "status": "ok",
+          "seconds": 13.222527564037591,
+          "finish_reason": "stop",
+          "correct": false,
+          "generated_tokens": 42
+        },
+        {
+          "id": "simple_python_5",
+          "status": "ok",
+          "seconds": 18.326858256943524,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 56
+        },
+        {
+          "id": "simple_python_6",
+          "status": "ok",
+          "seconds": 15.398357229772955,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 48
+        },
+        {
+          "id": "simple_python_7",
+          "status": "ok",
+          "seconds": 13.505327397026122,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 38
+        },
+        {
+          "id": "simple_python_8",
+          "status": "ok",
+          "seconds": 12.971254413947463,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 36
+        },
+        {
+          "id": "simple_python_9",
+          "status": "ok",
+          "seconds": 31.681129852309823,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 103
+        },
+        {
+          "id": "simple_python_10",
+          "status": "ok",
+          "seconds": 15.969642486423254,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 52
+        },
+        {
+          "id": "simple_python_11",
+          "status": "ok",
+          "seconds": 13.688983725849539,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 47
+        },
+        {
+          "id": "simple_python_12",
+          "status": "ok",
+          "seconds": 9.055918142199516,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 31
+        },
+        {
+          "id": "simple_python_13",
+          "status": "ok",
+          "seconds": 24.534982742741704,
+          "finish_reason": "stop",
+          "correct": false,
+          "generated_tokens": 80
+        },
+        {
+          "id": "simple_python_14",
+          "status": "ok",
+          "seconds": 15.057196035981178,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 47
+        },
+        {
+          "id": "simple_python_15",
+          "status": "ok",
+          "seconds": 19.694544795434922,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 63
+        },
+        {
+          "id": "simple_python_16",
+          "status": "ok",
+          "seconds": 15.848467054776847,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 47
+        },
+        {
+          "id": "simple_python_17",
+          "status": "ok",
+          "seconds": 12.185405276250094,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 39
+        },
+        {
+          "id": "simple_python_18",
+          "status": "ok",
+          "seconds": 13.97212436189875,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 41
+        },
+        {
+          "id": "simple_python_19",
+          "status": "ok",
+          "seconds": 13.860700437333435,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 40
+        },
+        {
+          "id": "simple_python_20",
+          "status": "ok",
+          "seconds": 14.385673960205168,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 42
+        },
+        {
+          "id": "simple_python_21",
+          "status": "ok",
+          "seconds": 35.80987078975886,
+          "finish_reason": "stop",
+          "correct": false,
+          "generated_tokens": 131
+        },
+        {
+          "id": "simple_python_22",
+          "status": "ok",
+          "seconds": 13.780240828171372,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 47
+        },
+        {
+          "id": "simple_python_23",
+          "status": "ok",
+          "seconds": 10.804651218932122,
+          "finish_reason": "tool_calls",
+          "correct": true,
+          "generated_tokens": 38
+        }
+      ]
+    },
+    "math500": {
+      "attempts": 5,
+      "graded": 5,
+      "strict_correct": 4,
+      "natural_stops": 4,
+      "case_ids": [
+        "test-algebra-567.json",
+        "test-prealgebra-1114.json",
+        "test-algebra-769.json",
+        "test-intermediate_algebra-190.json",
+        "test-number_theory-631.json"
+      ],
+      "identity": {
+        "manifest_sha256": "80480aa4d22a1efcd1b83bb76b378813c261828cfcef41d7e8407478a4a46af2",
+        "sources": {
+          "math500.jsonl": {
+            "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be/test.jsonl",
+            "bytes": 446564,
+            "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132"
+          },
+          "bfcl-simple.jsonl": {
+            "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard/bfcl_eval/data/BFCL_v4_simple_python.json",
+            "bytes": 283274,
+            "sha256": "82dd63ba502eb2520c6b5d1d9a5c4b590e03ff261565175561f6228a367d1991"
+          },
+          "bfcl-answers.jsonl": {
+            "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard/bfcl_eval/data/possible_answer/BFCL_v4_simple_python.json",
+            "bytes": 63627,
+            "sha256": "90cd5bc653690ee8e459b5b3f3fc9458606f7f3fcbf795bb51b7dc581f8c86dc"
+          }
+        },
+        "reply_token_cap": null
+      },
+      "cases": [
+        {
+          "id": "test-algebra-567.json",
+          "status": "ok",
+          "seconds": 60.9706259528175,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 233
+        },
+        {
+          "id": "test-prealgebra-1114.json",
+          "status": "ok",
+          "seconds": 14.282081219833344,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 52
+        },
+        {
+          "id": "test-algebra-769.json",
+          "status": "ok",
+          "seconds": 16.10271842032671,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 57
+        },
+        {
+          "id": "test-intermediate_algebra-190.json",
+          "status": "ReadTimeout",
+          "seconds": 240.09750645793974,
+          "finish_reason": null,
+          "correct": false,
+          "generated_tokens": null
+        },
+        {
+          "id": "test-number_theory-631.json",
+          "status": "ok",
+          "seconds": 60.98367141513154,
+          "finish_reason": "stop",
+          "correct": true,
+          "generated_tokens": 235
+        }
+      ]
+    }
+  },
+  "tool_protocol": [
+    {
+      "case": "auto-thinking-off",
+      "passed": true,
+      "saves": 1,
+      "first_status": "ok",
+      "first_finish": "tool_calls",
+      "first_returned_calls": 1,
+      "valid_argument_calls": 1,
+      "first_executable_tool_s": 13.510625476017594,
+      "final_finish": "stop"
+    },
+    {
+      "case": "auto-thinking-on",
+      "passed": true,
+      "saves": 1,
+      "first_status": "ok",
+      "first_finish": "tool_calls",
+      "first_returned_calls": 1,
+      "valid_argument_calls": 1,
+      "first_executable_tool_s": 26.33224568935111,
+      "final_finish": "stop"
+    },
+    {
+      "case": "forced-thinking-off",
+      "passed": false,
+      "saves": 0,
+      "first_status": "ok",
+      "first_finish": "stop",
+      "first_returned_calls": 1,
+      "valid_argument_calls": 1,
+      "first_executable_tool_s": null,
+      "final_finish": null
+    }
+  ]
+}

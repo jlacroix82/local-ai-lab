@@ -1,0 +1,26 @@
+{
+  "run": "ergo-lab-tp4-200526",
+  "status": "active_swap_guard_during_warmup",
+  "api_ready_seconds": 2522.2365176677704,
+  "ssd_backed_layers": 32,
+  "timed_waves": 0,
+  "warmup": {
+    "input_tokens": 128,
+    "requested_output_tokens": 8,
+    "observed_generated_tokens": 1,
+    "generated_ttft_s": 70.27788715902716,
+    "end_to_disconnect_s": 84.54719281103462,
+    "terminal_status": "RemoteProtocolError"
+  },
+  "guard": {
+    "rank": 0,
+    "approximate_window_s": 15,
+    "swap_in_mib": 79.2734375,
+    "swap_out_mib": 53.57421875,
+    "full_stall_pct_avg10": 2.69,
+    "available_ram_gib": 18.719467163085938,
+    "gpu_c": 44,
+    "acpi_c": 47.2
+  },
+  "initial_wait_extended_within_existing_hard_window": true
+}

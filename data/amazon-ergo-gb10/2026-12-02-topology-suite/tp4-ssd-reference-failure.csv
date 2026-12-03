@@ -1,0 +1,5 @@
+profile,slot,input_tokens,requested_tokens,status,returned_ids,met_requested_tokens
+tp4-exact-ssd-reference,0,1024,8,ReadTimeout,0,False
+tp4-exact-ssd-reference,1,1024,8,ReadTimeout,0,False
+tp4-exact-ssd-reference,2,1024,8,ReadTimeout,0,False
+tp4-exact-ssd-reference,3,1024,8,ok,1,False
