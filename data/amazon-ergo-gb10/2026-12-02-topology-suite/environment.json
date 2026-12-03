@@ -325,6 +325,72 @@
           "nvme_delta": null
         }
       ]
+    },
+    "tp8-checked": {
+      "startup_s": 337.2798391021788,
+      "min_available_gib": 13.101127624511719,
+      "min_available_serving_gib": 13.101127624511719,
+      "peak_gpu_c": 62,
+      "peak_acpi_c": 63.2,
+      "peak_sampled_gpu_mhz": 1989,
+      "ranks": [
+        {
+          "minimum_available_gib": 21.365398406982422,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": 509002,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 22.38608169555664,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 21.03403091430664,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 17.014015197753906,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 14.08487319946289,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 16.500564575195312,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 13.101127624511719,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        },
+        {
+          "minimum_available_gib": 14.612545013427734,
+          "minimum_disk_free_gib": null,
+          "kv_tokens": null,
+          "logged_weight_gib": 73.61,
+          "nvme_delta": null
+        }
+      ]
     }
   },
   "identity": {
@@ -691,12 +757,79 @@
       "max_seqs": 4,
       "initial_speculation_enabled": false,
       "draft": null
+    },
+    "tp8-checked": {
+      "checkpoint": {
+        "repo": "Amazon-FMR/Ergo",
+        "revision": "5700ec7df58ec686f71aff5705e640c03aa530f9",
+        "verified_shards": 65,
+        "bytes": 626061868552,
+        "metadata_sha256": {
+          "chat_template.jinja": "e97f1384e4a5379843a16a329a5eb049e1ee51d4018525bd96685cfe389e871a",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282",
+          "tokenizer.model": "8146667a1240dd1078cb744fed064230b0d86fdfeda5321d749cb9109a9e5431",
+          "tokenizer_config.json": "de4a4da1aa15630d853359abaae977b0dc5c1566b97b0925eacdc03942e2b627",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "generation_config.json": "b769a629ffad9bd136f50c70322ab3fa97c965d7d24712db7abc784e56db6356",
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba"
+        }
+      },
+      "runtime": {
+        "source": "vllm/vllm-openai@sha256:76fa1e0c83d260a2c2590af53b7a699037bc1f7c2bbcc34f12a6707aabad16bc",
+        "tag": "ergo-lab/vllm-arm64:7fd7b0f-sm121-triton",
+        "image": "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "export_bytes": 7322629120,
+        "retained_tar_payload_bytes": 15198557970,
+        "omitted_tar_payload_bytes": 11621434147,
+        "sha256": "736d3ac75f3c868d8fb683a7810672d5c1d27f9806c835d8721b1d0a5b2a7b71"
+      },
+      "rank_images": [
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:e45f1a800fdc573ff00c85363090e578dab1fbe460271e2ef0f241f8bcbe55e0",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8",
+        "sha256:d68ad637afd4cc67e8ba0ffdaa9c063407f207a7eec622e68f4913b0ddb8a3b8"
+      ],
+      "harness_sha256": {
+        "topology-20261202/orchestrate.py": "e52ac931e9cdc077055e3b354f23f1c24f47fa2a001559778c410b46dfbcc192",
+        "topology-20261202/topology_rank.py": "a8a09b520b78b86cadb47208d2189bc3981e4ff9c944c637dad3a875148715e3",
+        "topology-20261202/expanded.py": "869d25963f7c9888f2196837a583ce83ca3c0ce11fe3d81612a963a9dd0ced80",
+        "topology-20261202/public_quality.py": "144fcd24179a022d5d8e687523c77bb1ac8f232ef9fdb05c04a7a6d60e947e5e",
+        "topology-20261202/sparkdash-prompts.json": "cc5c3cbbaea3d139af30ce6954652d5dab44e0dd03310845b4e96a6c0f608850",
+        "topology-20261202/natural_context.py": "20884f4a47794b4601efe16b1ec4ef73b6ce2d27fe8901a762a7cb36aa720cdf",
+        "topology-20261202/public_tool_math.py": "3dbbb89d0d640c4d523ba7f125697d3ed4b752c45fec7f341b1eaad1e776207a",
+        "topology-20261202/tool_protocol.py": "9e3ffdd58f3e9793ff29f6c7cd78bba14450446b6e091d5f6a2cc91fbfe6bf7c",
+        "cluster_rank.py": "d829543f46939a262959671e96fc8af1152279362e8aaf2dd2fe95bfec096511",
+        "controller.py": "d3b77cb5f6d98e8ccd899dad89c1929d360b13f161f121132dad9e89cb1f012c",
+        "measure.py": "f66d316503c71e101ace84be0956815cef97963da233346afc0ba27af87188f2",
+        "transport.py": "38ca6c67fb17982443a53e7db15ba1db81852cba1736f16417e4a9bc25a64e0a",
+        "synth/guard.py": "d60eca2b0e9185000a28b34a33653b775a9d0451b7b6b6f1fc1a0b50e8b824e2",
+        "frozen-prompts.json": "1e9bfd9ed614dde048623fae99c204f7a8a363ec705c61fa68785cb89ead54a8",
+        "load-overlay/model_executor/model_loader/weight_utils.py": "886c9d7aeb6eee2147610e37560753d216e958435e716196fc086bf86fd31c6e"
+      },
+      "tp": 8,
+      "prefix_slice_layers": null,
+      "prefix_cache": true,
+      "limits": {
+        "--max-model-len": 262144,
+        "--kv-cache-memory-bytes": 4294967296
+      },
+      "max_seqs": 16,
+      "initial_speculation_enabled": false,
+      "draft": null
     }
   },
   "windows": [
     {
       "recovered": true,
       "both_qwen_routes_checked": false
+    },
+    {
+      "recovered": true,
+      "both_qwen_routes_checked": true
     },
     {
       "recovered": true,
