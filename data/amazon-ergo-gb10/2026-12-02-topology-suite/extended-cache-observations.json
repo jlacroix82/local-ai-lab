@@ -1,0 +1,110 @@
+{
+  "live_counters": [
+    {
+      "epoch": 1796271713.0888295,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.07244746966558158,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    },
+    {
+      "epoch": 1796272473.642458,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.26753477360165734,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    },
+    {
+      "epoch": 1796272937.2097578,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.36223734832790766,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    },
+    {
+      "epoch": 1796273611.9152617,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.4919798757028707,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    },
+    {
+      "epoch": 1796274173.1027372,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.5970997336490086,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    },
+    {
+      "epoch": 1796274735.3958054,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.6984314886060965,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    },
+    {
+      "epoch": 1796275103.462129,
+      "profile": "tp8-context-max",
+      "phase": "extend-prefix-active",
+      "num_requests_running": 1.0,
+      "kv_cache_usage_perc": 0.7571470849363717,
+      "prefix_cache_queries_total": 2092291.0,
+      "prefix_cache_hits_total": 522624.0,
+      "request_prefill_kv_computed_tokens_sum": 522754.0,
+      "generation_tokens_total": 220.0,
+      "prefix_queries_increase_over_completed_requests": 1046913.0,
+      "prefix_hits_increase_over_completed_requests": 0.0,
+      "shared_input_token_ids": 522490
+    }
+  ],
+  "append_only_tokenizer_preflight": {
+    "first_prompt_tokens": 522625,
+    "followup_tokens": 1046914,
+    "full_first_prompt_is_prefix": true,
+    "first_prompt_and_previous_visible_native_ids_shared": 522731,
+    "first_reply_visible_native_ids": 106,
+    "status": "offline-tokenizer-only"
+  }
+}

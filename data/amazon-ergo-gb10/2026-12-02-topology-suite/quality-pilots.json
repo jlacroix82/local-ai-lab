@@ -129,7 +129,10 @@
     },
     "tp8-prefix": {},
     "tp8-checked": {},
-    "tp2-ssd": {}
+    "tp2-ssd": {},
+    "tp8-context-max": {},
+    "tp8-ep-off": {},
+    "tp2-prefix-cache": {}
   },
   "public": {
     "humaneval": {

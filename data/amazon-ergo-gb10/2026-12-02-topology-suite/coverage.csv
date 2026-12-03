@@ -16,12 +16,14 @@ Long-context checked code,TP8 full resident without draft,measured-with-failures
 Foreground interference,TP8 full resident without draft,measured,foreground.csv,Three idle and three loaded waves with real queue and first-token times
 Offered load,TP8 full resident without draft,measured,offered-load.csv,Three short fixed arrival traces with actual completion timing and engine queue observations
 Draft speed and token fidelity,TP8 official DSpark,measured,draft-evidence.json,C1 and C4 run at 8K with archived and fresh draft-off comparisons and separate acceptance counters
-Expert parallel ablation,TP8 full resident at 8K,pending,speed-cells.csv,Same model and 2 GiB KV and four request slots as saved EP-on reference
+Expert parallel ablation,TP8 full resident at 8K,unsupported,ep-off-evidence.json,All ranks rejected the EP-off configuration because this runtime requires full expert outputs before per-expert RMS normalization
 Normal coding and stateful tool effects,TP8 full resident,measured-with-failures,quality-pilots.json,Three local tests passed in both base and draft modes and the corrected tool fixture passed automatic selection in both thinking modes on the base
 Public quality slices,TP8 full resident without draft,measured-with-failures,quality-pilots.json,HumanEval and IFEval and BFCL and MATH-500 pilots with actual denominators and failures
 Complete GPQA or dashboard leaderboard,Externally reported profiles,external-only,METHOD.md,Exact third-party quality splits and gates remain separate from the local pilots
 Quantization fidelity and loop adapters,Externally reported profiles,external-only,METHOD.md,Exact reference logit or matched adapter tests need their dedicated artifacts
-Extended context,TP8 full resident at C1,pending,checked-context.csv,Stock model declares 1048576 positions and the larger KV allocation gets a 512K gate before the near-1M request
+512K checked context,TP8 full resident at C1,measured,checked-context.csv,522625 native input tokens with separately checked cold and cached coding completions
+Near-1M checked context,TP8 full resident at C1,timed-out,checked-context.csv,1046913 submitted tokens produced zero prefix-cache hits and the client read deadline elapsed at 3700.24 seconds during prefill
+Append versus tail rewrite,TP2 first four layers,measured,prefix-followup-control.csv,Three repeats per shape measured 4096 cached tokens on exact append and zero hits when the old tail was rewritten
 Mixed-work deployment soak,Ergo serving profiles,unmeasured,METHOD.md,Bounded foreground and rate screens measure short traces and task pilots measure individual checked completion
 Energy per accepted job,Ergo serving profiles,unmeasured,METHOD.md,Compare only with synchronized measured device or wall power and a declared power boundary
-Service recovery,Qwen original services,verified,environment.json,Checked completions and original artifacts matched after both protected eight-node windows
+Service recovery,Qwen original services,verified,environment.json,Checked completions and original artifacts matched after all three protected eight-node windows

@@ -8,5 +8,10 @@
     "profile": "tp2-ssd",
     "phase": "window",
     "error_class": "RuntimeError"
+  },
+  {
+    "profile": "tp8-ep-off",
+    "phase": "window",
+    "error_class": "RuntimeError"
   }
 ]
