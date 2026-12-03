@@ -1,0 +1,169 @@
+{
+  "local": {
+    "tp1-prefix": {},
+    "tp2-prefix": {},
+    "tp4-prefix": {},
+    "tp8-draft": {
+      "code": {
+        "passed": 3,
+        "attempted": 3,
+        "elapsed_s": 10.285343050491065,
+        "native_completion_tokens": 190,
+        "checked_jobs_per_hour": 1050.0378982968743,
+        "cases": [
+          {
+            "case": "intervals",
+            "passed": true,
+            "seconds": 5.483971825800836,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "chunks",
+            "passed": true,
+            "seconds": 2.991501764860004,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "dedupe",
+            "passed": true,
+            "seconds": 1.8098694598302245,
+            "error": null,
+            "saves": null
+          }
+        ]
+      },
+      "tool": {
+        "passed": 0,
+        "attempted": 3,
+        "elapsed_s": 5.217523277271539,
+        "native_completion_tokens": 9,
+        "checked_jobs_per_hour": 0.0,
+        "cases": [
+          {
+            "case": "café",
+            "passed": false,
+            "seconds": 1.9765942469239235,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "north",
+            "passed": false,
+            "seconds": 1.6615622811950743,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "cerulean",
+            "passed": false,
+            "seconds": 1.5793667491525412,
+            "error": null,
+            "saves": null
+          }
+        ]
+      }
+    },
+    "tp8-full": {
+      "code": {
+        "passed": 3,
+        "attempted": 3,
+        "elapsed_s": 50.74333290243521,
+        "native_completion_tokens": 190,
+        "checked_jobs_per_hour": 212.8358423118419,
+        "cases": [
+          {
+            "case": "intervals",
+            "passed": true,
+            "seconds": 28.872125131078064,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "chunks",
+            "passed": true,
+            "seconds": 15.243241074029356,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "dedupe",
+            "passed": true,
+            "seconds": 6.627966697327793,
+            "error": null,
+            "saves": null
+          }
+        ]
+      },
+      "tool": {
+        "passed": 0,
+        "attempted": 3,
+        "elapsed_s": 4.2714469861239195,
+        "native_completion_tokens": 9,
+        "checked_jobs_per_hour": 0.0,
+        "cases": [
+          {
+            "case": "café",
+            "passed": false,
+            "seconds": 1.784835860133171,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "north",
+            "passed": false,
+            "seconds": 1.2364818640053272,
+            "error": null,
+            "saves": null
+          },
+          {
+            "case": "cerulean",
+            "passed": false,
+            "seconds": 1.2501292619854212,
+            "error": null,
+            "saves": null
+          }
+        ]
+      }
+    },
+    "tp8-prefix": {}
+  },
+  "public": {
+    "humaneval": {
+      "attempts": 6,
+      "graded": 6,
+      "strict_correct": 6,
+      "natural_stops": 6,
+      "case_ids": [
+        "HumanEval-0",
+        "HumanEval-1",
+        "HumanEval-2",
+        "HumanEval-3",
+        "HumanEval-4",
+        "HumanEval-5"
+      ]
+    },
+    "ifeval": {
+      "attempts": 8,
+      "graded": 8,
+      "strict_correct": 6,
+      "natural_stops": 8,
+      "case_ids": [
+        "1001",
+        "1005",
+        "1012",
+        "1019",
+        "102",
+        "1021",
+        "1040",
+        "1051"
+      ],
+      "loose_correct": 7,
+      "strict_instructions": 10,
+      "loose_instructions": 11,
+      "instructions": 12
+    }
+  },
+  "tool_protocol": []
+}

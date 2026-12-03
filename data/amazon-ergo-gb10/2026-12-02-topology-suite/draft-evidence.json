@@ -1,0 +1,38 @@
+{
+  "counters": {
+    "completed_speed_waves": 12,
+    "num_drafts_total": 607.0,
+    "num_draft_tokens_total": 4856.0,
+    "num_accepted_tokens_total": 1424.0,
+    "num_verified_tokens_total": 4856.0
+  },
+  "native_token_agreement": {
+    "historical_8k_control": [
+      {
+        "c": 1,
+        "kind": "code",
+        "identical": 2,
+        "compared": 3
+      },
+      {
+        "c": 1,
+        "kind": "prose",
+        "identical": 2,
+        "compared": 3
+      },
+      {
+        "c": 4,
+        "kind": "code",
+        "identical": 5,
+        "compared": 12
+      },
+      {
+        "c": 4,
+        "kind": "prose",
+        "identical": 6,
+        "compared": 12
+      }
+    ],
+    "direct_256k_control": []
+  }
+}
