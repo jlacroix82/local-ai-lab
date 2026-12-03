@@ -1,8 +1,8 @@
-requested_input,phase,prompt_tokens,completion_tokens,cached_tokens,cache_state,server_ttft_ms,seconds,status,finish_reason,passed,identical_reply,code_ast_sha256,same_code_ast_as_cold
-32768,cold,32610,124,0,cold,70793.62333705649,101.70921887457371,ok,stop,True,,edd01ded1adb53cb57c14adeb4ebb1e6504b5a0c31ad067b9fd7bb802e303091,
-32768,replay,32610,124,32576,replay,452.24851183593273,31.47602534107864,ok,stop,True,False,edd01ded1adb53cb57c14adeb4ebb1e6504b5a0c31ad067b9fd7bb802e303091,True
-32768,cold-salt-control,32610,124,0,cold,74243.9872501418,105.15698908595368,ok,stop,True,True,edd01ded1adb53cb57c14adeb4ebb1e6504b5a0c31ad067b9fd7bb802e303091,True
-131072,cold,130913,95,0,cold,293549.1341659799,317.31583837093785,ok,stop,False,,c4f0db3d7be71f36a07b83b593f9ae5848239c9f8dc49d410fed7d9284f5dcae,
-131072,replay,130913,95,130880,replay,553.6674940958619,24.314327287953347,ok,stop,False,True,c4f0db3d7be71f36a07b83b593f9ae5848239c9f8dc49d410fed7d9284f5dcae,True
-261120,cold,260961,105,25984,partial-reuse,772061.312938109,798.5128451497294,ok,stop,True,,cb50527228e6aaa6a76475d14b889d77e1be772c25e353ea3cdcbd886f05557e,
-261120,replay,260961,105,260928,replay,680.2943688817322,27.118778328876942,ok,stop,True,True,cb50527228e6aaa6a76475d14b889d77e1be772c25e353ea3cdcbd886f05557e,True
+profile,requested_input,phase,prompt_tokens,completion_tokens,submitted_native_prompt_ids,cached_tokens,cache_state,shared_with_previous_prompt_tokens,server_ttft_ms,server_prefill_s,server_uncached_prefill_tok_s,seconds,status,finish_reason,passed,identical_reply,code_ast_sha256,same_code_ast_as_first
+tp8-checked,32768,cold,32610,124,32610,0,cold,,70793.62333705649,,,101.70921887457371,ok,stop,True,,edd01ded1adb53cb57c14adeb4ebb1e6504b5a0c31ad067b9fd7bb802e303091,
+tp8-checked,32768,replay,32610,124,32610,32576,replay,,452.24851183593273,,,31.47602534107864,ok,stop,True,False,edd01ded1adb53cb57c14adeb4ebb1e6504b5a0c31ad067b9fd7bb802e303091,True
+tp8-checked,32768,cold-salt-control,32610,124,32610,0,cold,,74243.9872501418,,,105.15698908595368,ok,stop,True,True,edd01ded1adb53cb57c14adeb4ebb1e6504b5a0c31ad067b9fd7bb802e303091,True
+tp8-checked,131072,cold,130913,95,130913,0,cold,,293549.1341659799,,,317.31583837093785,ok,stop,False,,c4f0db3d7be71f36a07b83b593f9ae5848239c9f8dc49d410fed7d9284f5dcae,
+tp8-checked,131072,replay,130913,95,130913,130880,replay,,553.6674940958619,,,24.314327287953347,ok,stop,False,True,c4f0db3d7be71f36a07b83b593f9ae5848239c9f8dc49d410fed7d9284f5dcae,True
+tp8-checked,261120,cold,260961,105,260961,25984,partial-reuse,,772061.312938109,,,798.5128451497294,ok,stop,True,,cb50527228e6aaa6a76475d14b889d77e1be772c25e353ea3cdcbd886f05557e,
+tp8-checked,261120,replay,260961,105,260961,260928,replay,,680.2943688817322,,,27.118778328876942,ok,stop,True,True,cb50527228e6aaa6a76475d14b889d77e1be772c25e353ea3cdcbd886f05557e,True

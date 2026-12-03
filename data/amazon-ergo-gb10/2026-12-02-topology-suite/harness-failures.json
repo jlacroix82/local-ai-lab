@@ -3,5 +3,10 @@
     "profile": "tp8-full",
     "phase": "window",
     "error_class": "KeyError"
+  },
+  {
+    "profile": "tp2-ssd",
+    "phase": "window",
+    "error_class": "RuntimeError"
   }
 ]

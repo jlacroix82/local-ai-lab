@@ -2,7 +2,7 @@ requirement,profile,status,evidence,limits
 Resident weight fit,TP1 TP2 TP4,fit-blocked,environment.json,583.07 GiB exceeds the usable RAM on each tested layout before workspace and KV
 Resident full checkpoint,TP8,measured,environment.json,Official MXFP4 weights and full 64-layer model
 Local SSD full checkpoint,TP1,fit-blocked,environment.json,At least 469.44 GiB would spill with the 8 GiB floor and the eight serving nodes have less free disk per node
-Local SSD full checkpoint,TP2,running,environment.json,Guarded trial on a separate idle pair
+Local SSD full checkpoint,TP2,measured-and-failed-gate,tp2-ssd-receipt.json,SSD-backed full checkpoint reached API and finished 16 input plus 8 output at C1 and reached the runner deadline at 128 input with four generated tokens
 Local SSD full checkpoint,TP4,measured-and-failed-gate,tp4-ssd-reference-failure.csv,Prior same-checkpoint trial served C1 short probes and delivered zero complete requests in the 1K C4 warm-up
 Same-slice topology scaling,TP1 TP2 TP4 TP8,measured,speed-cells.csv,48 completed waves with four released layers and 1024 input plus 64 output tokens
 Physical fabric,TP2 TP4 TP8,measured,roce-counters.csv,Positive send and receive deltas on both ports per participating rank in the direct controls
@@ -16,9 +16,12 @@ Long-context checked code,TP8 full resident without draft,measured-with-failures
 Foreground interference,TP8 full resident without draft,measured,foreground.csv,Three idle and three loaded waves with real queue and first-token times
 Offered load,TP8 full resident without draft,measured,offered-load.csv,Three short fixed arrival traces with actual completion timing and engine queue observations
 Draft speed and token fidelity,TP8 official DSpark,measured,draft-evidence.json,C1 and C4 run at 8K with archived and fresh draft-off comparisons and separate acceptance counters
+Expert parallel ablation,TP8 full resident at 8K,pending,speed-cells.csv,Same model and 2 GiB KV and four request slots as saved EP-on reference
 Normal coding and stateful tool effects,TP8 full resident,measured-with-failures,quality-pilots.json,Three local tests passed in both base and draft modes and the corrected tool fixture passed automatic selection in both thinking modes on the base
 Public quality slices,TP8 full resident without draft,measured-with-failures,quality-pilots.json,HumanEval and IFEval and BFCL and MATH-500 pilots with actual denominators and failures
 Complete GPQA or dashboard leaderboard,Externally reported profiles,external-only,METHOD.md,Exact third-party quality splits and gates remain separate from the local pilots
 Quantization fidelity and loop adapters,Externally reported profiles,external-only,METHOD.md,Exact reference logit or matched adapter tests need their dedicated artifacts
-1M context,TP8 full resident,unmeasured,environment.json,This run configured 262144 tokens and the longest accepted native prompt was measured within that window
+Extended context,TP8 full resident at C1,pending,checked-context.csv,Stock model declares 1048576 positions and the larger KV allocation gets a 512K gate before the near-1M request
+Mixed-work deployment soak,Ergo serving profiles,unmeasured,METHOD.md,Bounded foreground and rate screens measure short traces and task pilots measure individual checked completion
+Energy per accepted job,Ergo serving profiles,unmeasured,METHOD.md,Compare only with synchronized measured device or wall power and a declared power boundary
 Service recovery,Qwen original services,verified,environment.json,Checked completions and original artifacts matched after both protected eight-node windows
