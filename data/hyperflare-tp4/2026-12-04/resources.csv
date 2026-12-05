@@ -1,0 +1,13 @@
+run,rank,sample_count,minimum_available_ram_gib,peak_gpu_c,peak_acpi_c,peak_gpu_mhz,swap_in_delta_pages,swap_out_delta_pages,guard_event
+baseline,0,557,25.32016372680664,67,71.4,1989,357,1,False
+baseline,1,559,26.153457641601562,61,66.5,1989,2373,7,False
+baseline,2,559,27.866500854492188,71,75.8,1982,20,23,False
+baseline,3,559,27.864608764648438,69,72.4,1989,24,1,False
+engram_comparison,0,333,18.404781341552734,64,70.0,1989,707,0,False
+engram_comparison,1,335,19.568248748779297,60,65.0,1989,1446,11,False
+engram_comparison,2,335,21.047035217285156,68,72.6,1982,14,3,False
+engram_comparison,3,336,21.041866302490234,66,70.1,1989,32,58,False
+capacity_ladder,0,116,19.183032989501953,66,71.3,1989,563,0,False
+capacity_ladder,1,118,19.798851013183594,61,66.4,1989,548,0,False
+capacity_ladder,2,118,21.19854736328125,69,72.9,1982,0,1,False
+capacity_ladder,3,118,20.968196868896484,66,70.7,1989,2,63,False

@@ -1,0 +1,13 @@
+source,engram_cache_gib,concurrency,requested_context_tokens,aggregate_output_tok_s,effective_concurrency,client_native_output_tokens,server_native_output_tokens,mean_input_tokens,measurement_wall_s,per_reply_max_output_tokens,observed_errors,prefill_tokens_during_window,accepted_draft_tokens,draft_request_rounds
+local,1,1,8192,63.43568691004326,1,1901,1901,8190.0,30.00058,2048,0,0,922,935
+local,1,4,8192,146.98799958915393,4,4405,4405,8190.0,30.000766,2048,0,0,2103,1914
+local,1,16,8192,317.5955867459075,16,9509,9509,8190.0,30.000912,2048,0,0,5035,3819
+local,1,32,8192,442.82185072068717,32,13230,13230,8190.0,30.001005,2048,0,0,5310,4246
+local,8,1,8192,69.78916856241868,1,2092,2092,8190.0,30.000235,2048,0,0,1168,906
+local,8,4,8192,148.83164075701904,4,4458,4458,8190.0,30.000627,2048,0,0,2050,1886
+local,8,16,8192,291.2602557281538,16,8716,8716,8190.0,30.000348,2048,0,0,3304,2880
+local,8,32,8192,466.8298696109297,32,13998,13998,8190.0,30.000444,2048,0,0,6942,5168
+publisher_mean,22,1,8192,74.5,,,,,,,,,,
+publisher_mean,22,4,8192,169.1,,,,,,,,,,
+publisher_mean,22,16,8192,342.6,,,,,,,,,,
+publisher_mean,22,32,8192,500.8,,,,,,,,,,

@@ -1,0 +1,5 @@
+attempt,engram_cache_gib,concurrency,native_input_tokens,native_cached_input_tokens,fact_position_token_offset,native_output_tokens,ttft_s,end_to_end_s,cold_effective_input_tok_s,finish_reason,exact_key_match,cold_qualified,passed_original_attempt_gate
+initial_cache_gate,8,1,262144,1,87381,6,25.502806046999467,25.635390066999207,,stop,True,False,False
+cold_ladder,8,1,262144,0,87381,6,25.603130009999404,25.7345103079997,10238.748149059065,stop,True,True,True
+cold_ladder,8,1,524288,0,174762,6,52.94412974700026,53.06865611299963,9902.665366403637,stop,True,True,True
+cold_ladder,8,1,1040384,0,346794,6,113.52209267600028,113.65842161300043,9164.594974207586,stop,True,True,True
