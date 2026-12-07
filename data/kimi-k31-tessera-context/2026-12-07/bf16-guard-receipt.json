@@ -1,0 +1,16 @@
+{
+  "rank": 6,
+  "reason": "available_memory_below_8_GiB",
+  "available_gib": 7.992958068847656,
+  "gpu_c": 60,
+  "acpi_c": 65.5,
+  "kv_dtype": "bf16",
+  "batch_rows": 256,
+  "wave": {
+    "workload": "prose",
+    "concurrency": 8,
+    "repeat": 2,
+    "successful_streams": 0,
+    "total_streams": 8
+  }
+}

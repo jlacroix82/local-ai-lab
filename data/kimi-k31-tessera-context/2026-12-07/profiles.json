@@ -1,0 +1,74 @@
+[
+  {
+    "run_id": "tunectx1207-fp8-256k-d4",
+    "kv_dtype": "fp8",
+    "context_window": 262144,
+    "kv_pool_tokens": 262144,
+    "batch_rows": 128,
+    "serving_slots": 1,
+    "memory_budget": "88G",
+    "weight_reads": "cached",
+    "weight_reader_threads": null,
+    "prefix_reuse": false,
+    "dspark_depth": 4,
+    "weight_dtype": "mxfp8",
+    "weight_manifest_sha256": "9d075448e393ed0664a9b4237f759ded46a76c4dca407a4b52c54baddbc99b96",
+    "hardware_count": 8,
+    "kernels": [
+      "7.0.0-1024-nvidia"
+    ],
+    "page_sizes_bytes": [
+      4096
+    ],
+    "gpu_driver_versions": [
+      "580.178.04"
+    ],
+    "engine_identity": {
+      "sha256": "285c7072d247037f611db3b9cc139399378a9b773b901c688e14ca1aea5f1716",
+      "version": "tesserax 0.1.0 commit=815a1757033315f846a6bf80e71aa1c95c1cc82b+markov-shard.d3ff97ddaa66 platform=aarch64-linux features=cuda,rocm"
+    },
+    "seconds_to_ready": 1299.5009412199724,
+    "harness_sha256": "5f93b97b876a0b5660a49ca99bfe1fb297c5468eedda89b098196127c94d4330",
+    "cpu_gpu_cap_mhz": 2000,
+    "available_ram_floor_gib": 8,
+    "gpu_cutoff_c": 80,
+    "acpi_cutoff_c": 90,
+    "all_eight_ranks_clean": true
+  },
+  {
+    "run_id": "tunectx1207-int4-1m-d4",
+    "kv_dtype": "int4",
+    "context_window": 1048576,
+    "kv_pool_tokens": 1048576,
+    "batch_rows": 128,
+    "serving_slots": 1,
+    "memory_budget": "96G",
+    "weight_reads": "cached",
+    "weight_reader_threads": 1,
+    "prefix_reuse": false,
+    "dspark_depth": 4,
+    "weight_dtype": "mxfp8",
+    "weight_manifest_sha256": "9d075448e393ed0664a9b4237f759ded46a76c4dca407a4b52c54baddbc99b96",
+    "hardware_count": 8,
+    "kernels": [
+      "7.0.0-1024-nvidia"
+    ],
+    "page_sizes_bytes": [
+      4096
+    ],
+    "gpu_driver_versions": [
+      "580.178.04"
+    ],
+    "engine_identity": {
+      "sha256": "285c7072d247037f611db3b9cc139399378a9b773b901c688e14ca1aea5f1716",
+      "version": "tesserax 0.1.0 commit=815a1757033315f846a6bf80e71aa1c95c1cc82b+markov-shard.d3ff97ddaa66 platform=aarch64-linux features=cuda,rocm"
+    },
+    "seconds_to_ready": 2944.4061989000184,
+    "harness_sha256": "5f93b97b876a0b5660a49ca99bfe1fb297c5468eedda89b098196127c94d4330",
+    "cpu_gpu_cap_mhz": 2000,
+    "available_ram_floor_gib": 8,
+    "gpu_cutoff_c": 80,
+    "acpi_cutoff_c": 90,
+    "all_eight_ranks_clean": true
+  }
+]

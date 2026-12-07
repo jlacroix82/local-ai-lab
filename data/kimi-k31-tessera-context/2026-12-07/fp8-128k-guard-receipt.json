@@ -1,0 +1,14 @@
+{
+  "rank": 7,
+  "reason": "available_memory_below_8_GiB",
+  "available_gib": 7.825199127197266,
+  "gpu_c": 43,
+  "acpi_c": 46.7,
+  "kv_dtype": "fp8",
+  "batch_rows": 128,
+  "window": 131072,
+  "pool_tokens": 147456,
+  "memory_budget": "100G",
+  "seconds_from_launch": 202.835,
+  "stage": "startup"
+}
