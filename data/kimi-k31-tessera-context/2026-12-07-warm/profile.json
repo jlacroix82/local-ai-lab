@@ -1,0 +1,42 @@
+{
+  "run_id": "tunectx1207-int4-1m-reuse512",
+  "model_revision": "84b2e312cd722750104c1730ec89d468ef56760b",
+  "checkpoint_manifest_sha256": "9d075448e393ed0664a9b4237f759ded46a76c4dca407a4b52c54baddbc99b96",
+  "engine_identity": {
+    "sha256": "aa17c1accf61ff232a6b863477ef2ab01feb4d54462ccf1c5efa5f53bb0ca1f3",
+    "version": "tesserax 0.1.0 commit=815a1757033315f846a6bf80e71aa1c95c1cc82b+min-prefix.6d0030f3bd1f platform=aarch64-linux features=cuda,rocm"
+  },
+  "harness_sha256": "9a4a83b4824e644482256b1cc58ca23165abf9a84d56760466bda112d44d65f0",
+  "hardware_count": 8,
+  "kernels": [
+    "7.0.0-1024-nvidia"
+  ],
+  "page_sizes_bytes": [
+    4096
+  ],
+  "gpu_driver_versions": [
+    "580.178.04"
+  ],
+  "parallelism": 8,
+  "serving_slots": 1,
+  "context_window": 1048576,
+  "kv_pool_tokens": 1048576,
+  "kv_dtype": "int4",
+  "batch_rows": 128,
+  "dspark_depth": 0,
+  "prefix_reuse": true,
+  "minimum_reusable_prefix_tokens": 512,
+  "weight_dtype": "mxfp8",
+  "memory_budget": "96G",
+  "weight_reads": "cached",
+  "weight_reader_threads": 1,
+  "modeled_need_bytes": 97674698736,
+  "modeled_kv_bytes": 13806432480,
+  "modeled_headroom_bytes": 15687806992,
+  "seconds_to_ready": 3081.8851199920173,
+  "cpu_gpu_cap_mhz": 2000,
+  "available_ram_floor_gib": 8,
+  "gpu_cutoff_c": 80,
+  "acpi_cutoff_c": 90,
+  "all_eight_ranks_clean": true
+}
