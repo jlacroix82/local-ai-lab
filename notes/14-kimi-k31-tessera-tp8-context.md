@@ -38,4 +38,20 @@ The evidence commit records profile and build hashes, calibrated and timed reque
 
 ## Limitations
 
-A prior 16-slot 128K FP8 startup crossed the floor at 7.83 GiB available. An earlier BF16 C8 trial crossed it at 7.99 GiB. The single-slot results here qualify cold three-record retrieval. They leave near-1M coding quality, concurrent capacity, and warm-cache TTFT open. [FP8 startup stop](https://github.com/jlacroix82/local-ai-lab/blob/7e20e88b46c336b2500941ee013ccb08d63b31e9/data/kimi-k31-tessera-context/2026-12-07/fp8-128k-guard-receipt.json) · [BF16 run stop](https://github.com/jlacroix82/local-ai-lab/blob/7e20e88b46c336b2500941ee013ccb08d63b31e9/data/kimi-k31-tessera-context/2026-12-07/bf16-guard-receipt.json)
+A prior 16-slot 128K FP8 startup crossed the floor at 7.83 GiB available. An earlier BF16 C8 trial crossed it at 7.99 GiB. The single-slot results qualify cold three-record retrieval. Near-1M coding quality and concurrent capacity remain open. [FP8 startup stop](https://github.com/jlacroix82/local-ai-lab/blob/7e20e88b46c336b2500941ee013ccb08d63b31e9/data/kimi-k31-tessera-context/2026-12-07/fp8-128k-guard-receipt.json) · [BF16 run stop](https://github.com/jlacroix82/local-ai-lab/blob/7e20e88b46c336b2500941ee013ccb08d63b31e9/data/kimi-k31-tessera-context/2026-12-07/bf16-guard-receipt.json)
+
+## December 7 follow-up on warm prefix reuse
+
+An exact replay of the **1,046,515-token** prompt reached visible output in **3.45 s median** across three runs. A chat turn appended to the same archive and answer reached visible output in **5.64 s**. Both returned the same checked text as the cold prime.
+
+| Near-1M request | Native input | Cached input | First visible token | End to end |
+| --- | ---: | ---: | ---: | ---: |
+| Cold prime | 1,046,515 | 0 | 2h 7m 24s | 2h 7m 29s |
+| Exact replay, median of three | 1,046,515 | 1,046,451 | 3.452 s | 7.313 s |
+| One appended turn | 1,046,585 | 1,046,551 | 5.643 s | 9.536 s |
+
+Exact-replay TTFT ranged from **3.420 to 3.453 s**, with 64 input tokens left uncached on each request. The appended request had 34 uncached input tokens. All five near-1M requests returned the same three archive values and stopped naturally after 36 output tokens each. A 16K calibration had already passed both reuse checks on this build. [Request and cache receipts](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/requests.csv)
+
+The follow-up kept the same weights, TP8 fleet, one slot, 1,048,576-token INT4 KV pool and 2 GHz caps. It used the v0.6.2 minimum-prefix build with reuse enabled, a 512-token minimum match, and DSpark off. The single-slot DSpark path starts its prefill at token zero. The cold prime matched the earlier near-1M request body and rendered token hash. The timed warm requests followed immediately on the same process. These measurements cover a retained prefix for one session. [Warm profile](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/profile.json) · [Pinned solo DSpark prefill](https://github.com/kindlingai/tessera/blob/815a1757033315f846a6bf80e71aa1c95c1cc82b/engine/hooks/src/spec_wire.rs#L304-L336)
+
+Across the follow-up, the lowest sampled available RAM was **10.928 GiB**. Temperatures peaked at **75°C GPU** and **79.8°C ACPI**. Both RoCE rails on all eight ranks recorded RDMA writes with zero new adapter retransmits, and the service shut down cleanly. [Resource readbacks](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/resources-by-rank.csv) · [RoCE counters](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/roce-by-rail.csv)
