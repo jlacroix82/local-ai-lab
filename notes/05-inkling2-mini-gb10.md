@@ -8,6 +8,19 @@ On one GB10 with 2 GHz CPU and GPU caps, enabling DSpark raised median end-to-en
 
 ![Inkling 2 Mini on one GB10. Code throughput and first-token latency by concurrency, long-prompt cache replay, C4 checked work, and thermal results.](../media/inkling2-mini-gb10.png)
 
+## Before, after, and outside reference
+
+![Solo code output on the local setup and the published vLLM results](../media/inkling2-mini-gb10-scorecard.png)
+
+| Metric | Ours · DSpark off | Ours · DSpark on | Outside · sxuff vLLM |
+| --- | ---: | ---: | --- |
+| C1 code | 33.1 tok/s | 59.8 tok/s | 73.36 DSpark q8, 83.34 DFlash2 tok/s |
+| C8 code | 94.7 tok/s | 144.6 tok/s | No matched code wave |
+| C16 code | 131.0 tok/s | 191.6 tok/s | No matched C16 wave |
+
+The local figures are end to end with 1,024 prompt tokens, 256 generated tokens, and 2 GHz CPU/GPU caps. The outside solo row measures decode only, with 160 generated tokens including reasoning, on a different runtime and weight format. Our C16 code p95 first-token latency rose from 5.89 to 12.27 s. The local table reports that trade-off alongside throughput. [Local speed CSV](../data/inkling2-mini-gb10-speed.csv) · [Publisher method](https://github.com/sxuff/inkling-2-mini-spark/blob/8a4ed98b6b6d8e493adb569640194b4a36c5c4a2/README.md)
+
+
 ## Throughput and first-token latency
 
 Each scaling wave sends distinct 1,024-token prompts and generates 256 tokens per response. The code prompts draw from Python sources and the documentation prompts from technical Markdown in the llama.cpp tree. Each table cell shows **DSpark off → on**. Rates are medians across three waves per mode at C1–C8 and five at C16. Latencies are pooled request medians.

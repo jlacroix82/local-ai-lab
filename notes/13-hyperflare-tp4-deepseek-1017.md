@@ -6,6 +6,20 @@
 - **Suggested section** — Lab Notes
 - **Source revision** — [Hyperflare at `8da73911`](https://github.com/NVIDIA/hyperflare-inference/tree/8da73911d70d0fd694c3bb81fbc6edd4bfe4d189) · [Signed core and exact run settings](https://github.com/jlacroix82/local-ai-lab/blob/ca31aaac7043631530f5b1b8b3c8deffada6026e/data/hyperflare-tp4/2026-12-04/METHOD.md)
 
+## Before, after, and outside reference
+
+![C16 and C32 sustained decode for both local Engram profiles and the publisher reference](../media/hyperflare-tp4/scorecard.png)
+
+| Metric | Ours · 1 GiB Engram | Ours · 8 GiB Engram | Outside · 22 GiB Engram |
+| --- | ---: | ---: | ---: |
+| C16 sustained decode | 317.6 tok/s | 291.3 tok/s | 342.6 tok/s |
+| C32 sustained decode | 442.8 tok/s | 466.8 tok/s | 500.8 tok/s |
+| C8 Hermes checked | 6/8 | 5/8 | No matched pack |
+| Lowest rank RAM | 25.32 GiB | 18.40 GiB | No matched reading |
+
+The sustained workload uses an 8K prompt. The publisher used a larger KV pool and did not publish the exact clocks or request traces. Our 8 GiB profile gained at C32, while 1 GiB led at C16 and retained more memory. [Local method and evidence](https://github.com/jlacroix82/local-ai-lab/blob/ca31aaac7043631530f5b1b8b3c8deffada6026e/data/hyperflare-tp4/2026-12-04/METHOD.md) · [Publisher card](https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-FLARE/blob/83d81800620ce1ad3a6b0dbf0b091276f348726d/README.md)
+
+
 ## Finding
 
 Four capped DGX Sparks served **1,040,384 cold input tokens** and retrieved an exact key placed one-third of the way into the prompt. The 8 GiB Engram cache lifted sustained C32 decode and gave up about 7 GiB of available RAM. The 1 GiB profile led at C16, and the historical Pico DSpark run finished more checked Hermes jobs at C8.

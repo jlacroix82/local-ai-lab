@@ -6,6 +6,22 @@
 - **Suggested section** — Lab Notes
 - **Source revision** — [Knapcio’s switched NVFP4 recipe](https://github.com/knapcio/GLM-5.3-Flash-4x-DGX-Spark-TP4/tree/770d1153062aa916b06591411c61d5c593ea0f03) · [Mia’s November 11 TensorFold recipe](https://github.com/MiaAI-Lab/GLM-5.3-Flash-DGX-Sparks-1104/tree/80be4d6882837d8e0840827ae2aab6124fd48da3)
 
+## Before, after, and outside reference
+
+![C8 code and prose decode for local EXL3, local NVFP4 and the publisher NVFP4 reference](../media/glm53-flash-nvfp4-tp4-scorecard.png)
+
+| Metric | Ours · TensorFold EXL3 | Ours · NVFP4 6,919 | Outside · Knapcio NVFP4 |
+| --- | ---: | ---: | ---: |
+| C8 code decode | 195.08 tok/s | 249.21 tok/s | 267.5 tok/s |
+| C8 prose decode | 198.34 tok/s | 198.30 tok/s | 231.1 tok/s |
+| Checked Hermes results | 24/24 | 24/24 | No matched pack |
+| Checked jobs/hour | 452.71 | 624.85 | No matched pack |
+| First usable Hermes tool | 6.99 s | 10.33 s | No matched pack |
+| Lowest rank RAM | 35.69 GiB | 16.91 GiB | No matched reading |
+
+Local decode medians use three waves per cell under our 2 GHz caps. The publisher ran one wave per workload with a 2.2 GHz GPU cap and different deployment settings. The local comparison includes the cost in first-tool latency and available RAM. [Local decode CSV](https://github.com/jlacroix82/local-ai-lab/blob/8e92e2b73fb7e28e9c25fc2cee6dce641d2f1562/data/glm53-flash-nvfp4-tp4/2026-11-30-tp4-2ghz/decode.csv) · [Publisher clock run](https://github.com/knapcio/GLM-5.3-Flash-4x-DGX-Spark-TP4/blob/770d1153062aa916b06591411c61d5c593ea0f03/docs/results/2026-09-29-clocks.md)
+
+
 ## Finding
 
 On four Sparks capped at 2 GHz, the larger NVFP4 prefill budget reached **249.2 code tok/s at C8**, up **28%** from the local TensorFold EXL3 control. Both passed all 24 Hermes jobs. NVFP4 finished **625 checked jobs/hour versus 453**, while EXL3 reached the first usable tool sooner.
