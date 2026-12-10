@@ -55,3 +55,19 @@ Exact-replay TTFT ranged from **3.420 to 3.453 s**, with 64 input tokens left un
 The follow-up kept the same weights, TP8 fleet, one slot, 1,048,576-token INT4 KV pool and 2 GHz caps. It used the v0.6.2 minimum-prefix build with reuse enabled, a 512-token minimum match, and DSpark off. The single-slot DSpark path starts its prefill at token zero. The cold prime matched the earlier near-1M request body and rendered token hash. The timed warm requests followed immediately on the same process. These measurements cover a retained prefix for one session. [Warm profile](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/profile.json) · [Pinned solo DSpark prefill](https://github.com/kindlingai/tessera/blob/815a1757033315f846a6bf80e71aa1c95c1cc82b/engine/hooks/src/spec_wire.rs#L304-L336)
 
 Across the follow-up, the lowest sampled available RAM was **10.928 GiB**. Temperatures peaked at **75°C GPU** and **79.8°C ACPI**. Both RoCE rails on all eight ranks recorded RDMA writes with zero new adapter retransmits, and the service shut down cleanly. [Resource readbacks](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/resources-by-rank.csv) · [RoCE counters](https://github.com/jlacroix82/local-ai-lab/blob/94b7bf52400027d89d72ec8f9710536c6ebeaeba/data/kimi-k31-tessera-context/2026-12-07-warm/roce-by-rail.csv)
+
+## December 10 prefill row screen
+
+**Preliminary.** Tessera 0.6.3 used the same EXLR8-k1p5 weights, two slots, INT4 KV, BF16 wire, no speculation and no prefix reuse on eight Sparks with 2 GHz CPU and GPU caps and an 8 GiB memory floor. The only intended local change was the prefill row budget. Both local arms used the same checked archive fixtures, with zero cached tokens in each reported cold measurement. [Tessera source](https://github.com/kindlingai/tessera/tree/1422f5598fcd8f60476178db83ecacfb6450a11c)
+
+| Cold TTFT | Before · 128 rows | After · 256 rows | Local reduction | Outside · kimi-fast v1.4.0 |
+| --- | ---: | ---: | ---: | ---: |
+| 8K class, about 7,171 native tokens | 28.2 s | 21.7 s | 23.1%, 3 pairs | 10.38 s at 9,103 tokens |
+| 32K class, about 30,723 native tokens | 128.5 s | 94.7 s | 26.4%, 3 pairs | 41.13 s at 36,022 tokens |
+| 128K class, about 129,023 native tokens | 541.8 s | 407.7 s | 24.7%, 2 pairs | 176.98 s at 143,669 tokens |
+
+Local medians use only the same completed cold fixture repeats in each boot. The outside numbers are separate published references from six Sparks. They use different prompts, timing conditions, and network software. The third 128K cold repeat on 256 rows was never reached. The 128-row arm completed. During the 256-row arm the controller lost SSH connectivity to all eight nodes and one long interference stream ended without its terminal usage. The 512-row and FP8 wire arms produced no measurements.
+
+![Matched local cold TTFT at 128 and 256 rows and separate 128K context references](../media/kimi-k31-tessera-context/2026-12-10-row-screen.png)
+
+[Per-request CSV including the incomplete stream](../data/kimi-k31-tessera-context/2026-12-10-row-screen/requests.csv) · [Pinned outside benchmarks](https://github.com/knapcio/kimi-fast/blob/a1d725d761cd0a84c0b013b58262c5a875d414e7/docs/benchmarks.md) · [Lab comparison index](../docs/comparisons.md)

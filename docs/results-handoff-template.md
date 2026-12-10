@@ -8,7 +8,8 @@ Give this template to a local Codex project that produces results for James’s 
 2. For a new result, draft `notes/NN-short-slug.md` using the next available note number and add a one-sentence entry under **Lab Notes** in `README.md`. For a follow-up, add a dated section to the existing note, state what changed, and preserve the earlier result and evidence.
 3. Put small, shareable evidence in `data/<short-slug>/<run-id>/` and charts or screenshots in `media/<short-slug>/`. If artifacts belong in another public project repository, link to their exact commit and file paths from the lab note.
 4. Check that every reported number matches the evidence and that links resolve. Remove credentials, private inputs, and sensitive logs or artifacts. Keep drafts local until James clears them for public release.
-5. Give James the lab note or pull request link and the evidence commit. The tracker can pick up the handoff once the note or its update lands on public `main`.
+5. Add or refresh the project row in [Benchmark comparisons](comparisons.md). Give the scorecard local before and after values, the closest outside reference, and what differs in the setup or method. Include checked-quality and resource results when available.
+6. Give James the lab note or pull request link and the evidence commit. The tracker can pick up the handoff once the note or its update lands on public `main`.
 
 ## Copy this into the results note
 

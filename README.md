@@ -2,6 +2,10 @@
 
 I run local AI on hardware I can measure. I’m interested in how long it takes to get a patch that passes tests, whether an agent’s tool calls do what they should, and what happens when several people share a model. The experiments include the settings and the evidence behind the numbers.
 
+## Benchmark comparisons
+
+The [comparison index](docs/comparisons.md) collects local before-and-after measurements and links to published references where available.
+
 ## Lab Notes
 
 Use the [results handoff template](docs/results-handoff-template.md) to prepare new findings and evidence for the lab tracker.
