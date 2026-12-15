@@ -1,0 +1,6 @@
+arm,wave,case,kind,tests,single_save,receipt_exact,json_wrapping
+base32,c1-code,8,code,True,True,False,True
+base32,c8,0,code,True,True,False,True
+base64,c8-replay,4,code,True,True,False,True
+cap128,c8,2,code,True,True,False,True
+v055,c1-code,8,code,True,True,False,True

@@ -1,0 +1,6 @@
+arm,n,peak,tested,passed,generated,wall,checked,rate,passed_per_h,first_p50,completed,max_cache,stops,same_text_as_cap128,failed
+cap128,128,128.0,164,161,28000,32.098,47.293,872.337,12255.44,4.507,164,0,164,164,HumanEval/132 HumanEval/140 HumanEval/145
+kv4,64,64.0,164,161,28000,36.418,49.464,768.852,11717.721,1.106,164,0,164,164,HumanEval/132 HumanEval/140 HumanEval/145
+kv8,64,64.0,164,161,28000,36.628,44.4,764.451,13054.175,1.133,164,0,164,164,HumanEval/132 HumanEval/140 HumanEval/145
+v020,128,128.0,164,161,28000,31.789,46.693,880.795,12413.075,3.893,164,0,164,164,HumanEval/132 HumanEval/140 HumanEval/145
+v055,128,128.0,164,161,28000,31.837,43.488,879.479,13327.835,4.053,164,0,164,164,HumanEval/132 HumanEval/140 HumanEval/145
