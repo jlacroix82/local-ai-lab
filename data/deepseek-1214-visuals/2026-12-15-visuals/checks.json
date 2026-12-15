@@ -1,0 +1,106 @@
+{
+  "plane": {
+    "missing_edit_argument": 60,
+    "edit_calls": 84,
+    "panel_triangles": 1024,
+    "ahead_by_over_0_1_m": 576,
+    "greatest_extent_ahead_m": 27.1806
+  },
+  "train": {
+    "missing_import": "lib_mesh",
+    "supplemental_sources": 4,
+    "supplemental_timeout_s": 235,
+    "supplemental_elapsed_s": 235.09,
+    "exit_code": 1,
+    "same_glb": true,
+    "wrote_render": true,
+    "wrote_viewer": false
+  },
+  "telemetry": {
+    "min_gib": 12.8595,
+    "max_gpu_c": 64,
+    "max_acpi_c": 68.1,
+    "max_gpu_mhz": 1989,
+    "max_gap_s": 1.2109,
+    "oom_kill": 0,
+    "pswpin": 1061,
+    "pswpout": 0,
+    "rail_count": 16,
+    "port_xmit_data": 16537174315044,
+    "port_rcv_data": 16536069546151,
+    "port_xmit_packets": 33092796260,
+    "port_rcv_packets": 33091607449,
+    "rx_write_requests": 4606522340,
+    "rx_read_requests": 0,
+    "req_cqe_error": 0,
+    "resp_cqe_error": 0,
+    "out_of_buffer": 0,
+    "packet_seq_err": 162661,
+    "out_of_sequence": 164452,
+    "rx_write_wraps": 0
+  },
+  "graphics": {
+    "coast": {
+      "seconds": 252.9736,
+      "tokens": 31793,
+      "labels": 2,
+      "render_sha": "137e72d958c6d435155c89e64a121e31ef839567c8e6c68a4aaceb8f303f3b38"
+    },
+    "throughput": {
+      "seconds": 135.0343,
+      "tokens": 16725,
+      "labels": 14,
+      "render_sha": "ad278b69e80df631a5ab8c12f8dc8a37d3f3ab0ca85f758b7aa2e47dbe5b3571",
+      "markers": [
+        {
+          "series": "mixed_tok_s",
+          "c": 8,
+          "label": "267.3",
+          "pixel_error": 0.001
+        },
+        {
+          "series": "median_user_mixed_tok_s",
+          "c": 8,
+          "label": "33.87",
+          "pixel_error": 0.0025
+        },
+        {
+          "series": "mixed_tok_s",
+          "c": 32,
+          "label": "435.8",
+          "pixel_error": 0.004
+        },
+        {
+          "series": "median_user_mixed_tok_s",
+          "c": 32,
+          "label": "13.53",
+          "pixel_error": 0.0025
+        },
+        {
+          "series": "mixed_tok_s",
+          "c": 64,
+          "label": "567.5",
+          "pixel_error": 0.005
+        },
+        {
+          "series": "median_user_mixed_tok_s",
+          "c": 64,
+          "label": "8.86",
+          "pixel_error": 0.005
+        },
+        {
+          "series": "mixed_tok_s",
+          "c": 128,
+          "label": "832.8",
+          "pixel_error": 0.004
+        },
+        {
+          "series": "median_user_mixed_tok_s",
+          "c": 128,
+          "label": "6.50",
+          "pixel_error": 0.005
+        }
+      ]
+    }
+  }
+}

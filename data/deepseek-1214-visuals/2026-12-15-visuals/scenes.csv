@@ -1,0 +1,3 @@
+scene,finish,wall_seconds,time_limit_s,first_glb_s,turns,tokens,reasoning_tokens,images_seen,distinct_images,browser_loaded,meshes,triangles,animation_clips,glb_bytes,glb_sha256,submitted,clean_script,clean_render,clean_glb,same_glb,clean_html
+boeing-747,final,2315.09,2400,631.89,154,176997,106217,39,23,1,185,100023,0,2048592,45c679fcb27d5def390f8d1cab261293fd614b9a93cf7e9061364a571aebd81c,4,1,1,1,1,0
+steam-locomotive,final,2676.65,2700,967.93,145,192867,117973,24,24,1,31,101190,26,3705472,0d7f27a1029a969f1d2a23192b81486426ee562ec53750962acfd4ba4b0b0d33,4,1,0,0,0,0

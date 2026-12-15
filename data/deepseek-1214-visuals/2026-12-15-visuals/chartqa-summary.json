@@ -1,0 +1,86 @@
+{
+  "plain-off": {
+    "correct": 105,
+    "human": 46,
+    "generated": 59,
+    "finished": {
+      "stop": 120
+    },
+    "reasoning": 0,
+    "tokens": 391,
+    "seconds_median": 0.459
+  },
+  "plain-low": {
+    "correct": 68,
+    "human": 33,
+    "generated": 35,
+    "finished": {
+      "stop": 120
+    },
+    "reasoning": 120,
+    "tokens": 35024,
+    "seconds_median": 2.02
+  },
+  "explicit-off": {
+    "correct": 108,
+    "human": 49,
+    "generated": 59,
+    "finished": {
+      "stop": 120
+    },
+    "reasoning": 0,
+    "tokens": 384,
+    "seconds_median": 0.456
+  },
+  "explicit-low": {
+    "correct": 110,
+    "human": 51,
+    "generated": 59,
+    "finished": {
+      "stop": 120
+    },
+    "reasoning": 120,
+    "tokens": 40184,
+    "seconds_median": 2.039
+  },
+  "explicit-low vs plain-low": {
+    "gains": 44,
+    "losses": 2,
+    "tied": 74,
+    "delta_pp": 35.0,
+    "ci95_pp": [
+      25.83,
+      44.17
+    ]
+  },
+  "explicit-off vs plain-off": {
+    "gains": 6,
+    "losses": 3,
+    "tied": 111,
+    "delta_pp": 2.5,
+    "ci95_pp": [
+      -2.5,
+      7.5
+    ]
+  },
+  "explicit-low vs explicit-off": {
+    "gains": 4,
+    "losses": 2,
+    "tied": 114,
+    "delta_pp": 1.67,
+    "ci95_pp": [
+      -2.5,
+      5.83
+    ]
+  },
+  "plain-low vs plain-off": {
+    "gains": 3,
+    "losses": 40,
+    "tied": 77,
+    "delta_pp": -30.83,
+    "ci95_pp": [
+      -40.0,
+      -21.67
+    ]
+  }
+}

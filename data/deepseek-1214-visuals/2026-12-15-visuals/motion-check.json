@@ -1,0 +1,77 @@
+{
+  "units": "Millimetres for peak gaps, metres for layout",
+  "limit_mm": 10,
+  "samples": 481,
+  "duration_s": 2,
+  "modes": {
+    "as_exported": {
+      "wheel_pins": 0,
+      "crossheads": 0,
+      "max_wheel_mm": 660.0001,
+      "max_crosshead_mm": 1080.0002,
+      "wheel_l_turns": 0
+    },
+    "wheel_axis_only": {
+      "wheel_pins": 8,
+      "crossheads": 0,
+      "max_wheel_mm": 0.7067,
+      "max_crosshead_mm": 1080.0002,
+      "wheel_l_turns": 1.0
+    },
+    "main_rod_sign_only": {
+      "wheel_pins": 0,
+      "crossheads": 2,
+      "max_wheel_mm": 660.0001,
+      "max_crosshead_mm": 0.0665,
+      "wheel_l_turns": 0
+    },
+    "both": {
+      "wheel_pins": 8,
+      "crossheads": 2,
+      "max_wheel_mm": 0.7067,
+      "max_crosshead_mm": 0.0665,
+      "wheel_l_turns": 1.0
+    }
+  },
+  "layout_m": {
+    "mainRod": 3.5,
+    "crank": 0.33,
+    "axles": [
+      -1.7,
+      0,
+      1.7
+    ],
+    "mains": {
+      "L": 1,
+      "R": 1
+    },
+    "ids": {
+      "wheelL0": "driver_L1",
+      "wheelL1": "driver_L2",
+      "wheelL2": "driver_L3",
+      "wheelR0": "driver_R1",
+      "wheelR1": "driver_R2",
+      "wheelR2": "driver_R3",
+      "mainL": "main_rod_L",
+      "mainR": "main_rod_R",
+      "coupleL": "coupling_rod_L",
+      "coupleR": "coupling_rod_R",
+      "headL": "crosshead_L",
+      "headR": "crosshead_R"
+    }
+  },
+  "blender_peak_mm": {
+    "coupleL0": 660.000086,
+    "coupleL1": 659.999967,
+    "mainL": 659.999967,
+    "coupleL2": 660.000324,
+    "headL": 1080.000162,
+    "coupleR0": 660.000086,
+    "coupleR1": 659.999967,
+    "mainR": 659.999967,
+    "coupleR2": 660.000324,
+    "headR": 1080.000162
+  },
+  "max_loop_gap_mm": 0.0001952,
+  "clips": 26
+}

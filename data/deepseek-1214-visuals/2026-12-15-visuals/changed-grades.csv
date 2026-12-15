@@ -1,0 +1,56 @@
+id,thinking,switch,comparison
+test-1344,low,gain,same numeral with grouping or decimal formatting
+test-1748,low,gain,same numeral with trailing unit words
+test-0748,low,gain,same numeral with percent sign
+test-0617,low,gain,same numeral with percent sign
+test-0866,low,gain,same numeral with percent sign
+test-0745,low,gain,same numeral with percent sign
+test-1720,low,gain,other change
+test-0574,low,gain,same numeral with percent sign
+test-2054,low,gain,same numeral with percent sign
+test-0298,low,gain,same numeral with percent sign
+test-1709,low,gain,same numeral with percent sign
+test-1370,low,gain,same numeral with percent sign
+test-0297,low,gain,same numeral with trailing unit words
+test-1602,low,gain,same numeral with percent sign
+test-0719,low,gain,same numeral with percent sign
+test-1249,low,gain,same numeral with percent sign
+test-1149,low,gain,same numeral with percent sign
+test-1883,low,gain,other change
+test-2212,low,gain,same numeral with grouping or decimal formatting
+test-0930,low,gain,same numeral with percent sign
+test-1451,low,gain,same numeral with percent sign
+test-0260,low,gain,same numeral with percent sign
+test-0343,low,gain,same numeral with percent sign
+test-1852,low,gain,same numeral with trailing unit words
+test-1783,low,gain,same numeral with grouping or decimal formatting
+test-1057,low,gain,same numeral with percent sign
+test-2262,low,gain,same numeral with trailing unit words
+test-1635,low,gain,same numeral with percent sign
+test-1224,low,loss,other change
+test-1756,low,gain,same numeral with percent sign
+test-0515,low,gain,same numeral with trailing unit words
+test-0335,low,gain,same numeral with percent sign
+test-2152,low,gain,same numeral with percent sign
+test-0457,low,gain,other change
+test-0471,low,gain,same numeral with percent sign
+test-2316,low,gain,same numeral with percent sign
+test-2027,low,gain,same numeral with percent sign
+test-0871,low,gain,same numeral with percent sign
+test-2376,low,gain,same numeral with trailing unit words
+test-0671,low,gain,same numeral with grouping or decimal formatting
+test-1969,low,gain,same numeral with grouping or decimal formatting
+test-1333,low,gain,same numeral with percent sign
+test-1847,low,gain,same numeral with trailing unit words
+test-1577,low,gain,same numeral with percent sign
+test-2488,low,gain,same numeral with percent sign
+test-1169,low,loss,other change
+test-0574,off,gain,other change
+test-0298,off,gain,other change
+test-0719,off,gain,other change
+test-0665,off,gain,other change
+test-0260,off,gain,other change
+test-0343,off,gain,other change
+test-0642,off,loss,other change
+test-0515,off,loss,other change
+test-1169,off,loss,other change
