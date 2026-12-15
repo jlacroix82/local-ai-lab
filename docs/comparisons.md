@@ -19,6 +19,7 @@ Every lab note has a row below. **Before** and **After** identify the local conf
 | [13 · DeepSeek 1017 Hyperflare TP4](../notes/13-hyperflare-tp4-deepseek-1017.md), C32 sustained 8K decode | 442.8 tok/s, 1 GiB Engram | 466.8 tok/s, 8 GiB Engram | 500.8 tok/s publisher mean at 22 GiB, with a larger KV pool. Conditions differ. |
 | [14 · Kimi Tessera TP8 row tuning](../notes/14-kimi-k31-tessera-tp8-context.md#december-10-prefill-row-screen), cold 128K-class TTFT | 541.8 s, 128 rows | 407.7 s, 256 rows | 177 s reported by kimi-fast on six Sparks. Reference only. Two matched local pairs and an incomplete candidate run. |
 | [15 · DeepSeek 1214 TP8](../notes/15-deepseek-1214-tp8.md), C128 mixed output | 804.6 tok/s default | 832.8 tok/s tuned, +3.5% | No matched C128 reference. At C32 our 435.8 trailed [528.1 on 1017](https://github.com/christopherowen/spark-ds41f/blob/759419e964f76b9df154a9828ebe1dd3760687a4/manifests/suites/2026-12-09-spark-ds41f-1209-tp8-switched-c32/c32.json). Same Sonar workload, different model and runtime. |
+| [16 · DeepSeek 1214 visual tests](../notes/16-deepseek-1214-visuals.md), ChartQA with low thinking | 68/120, original format | 110/120, explicit format | Same 120 fresh charts. On 3D work, the local locomotive passed 0/8 pin checks vs [8/8 in the public run](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench/blob/6ed20f3b4b569dfb4c8ff760eed72a8c8479c64c/README.md). Different agent, platform and Blender version. |
 
 ## What each new scorecard should report
 

@@ -8,6 +8,8 @@ The most useful change for my coding agents was where I put the files in the pro
 
 ![Eight concurrent requests through 128, with mixed throughput, short coding waves, per-user speed and first-token delay](../media/deepseek-1214-tp8/throughput.png)
 
+**December 15 follow-up.** I used the same eight Sparks for the [747, locomotive and ChartQA tests](16-deepseek-1214-visuals.md). You can [inspect the original models in 3D](https://jlacroix82.github.io/local-ai-lab/deepseek-1214-visuals/).
+
 ## What changed at the same load?
 
 I kept all 128 slots and the same five DSpark draft positions. I only changed how much work the scheduler assumes it costs to verify another draft token. A lower value makes it more willing to check extra proposals.
