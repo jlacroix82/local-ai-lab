@@ -1,0 +1,17 @@
+generation,arm,worker,prior,action,dev,past,past_tested,blind,blind_n,old_blind
+1,adaptive,start,start,keep,4,0,0,3,4,3
+1,frozen,start,start,keep,4,0,0,3,4,3
+1,language,start,start,keep,4,0,0,3,4,3
+1,simple,start,start,keep,4,0,0,3,4,3
+2,adaptive,b1,start,switch,4,4,4,1,4,2
+2,frozen,b1,start,switch,4,4,4,1,4,2
+2,language,b2,start,switch,5,3,4,2,4,2
+2,simple,b2,start,switch,5,3,4,2,4,2
+3,adaptive,b1,b1,keep,4,5,8,0,4,0
+3,frozen,a3,b1,switch,7,4,8,0,4,0
+3,language,b2,b2,keep,5,5,8,0,4,0
+3,simple,a3,b2,switch,7,4,8,0,4,0
+4,adaptive,a4,b1,switch,4,7,12,0,4,0
+4,frozen,a3,a3,keep,7,4,12,0,4,0
+4,language,a3,b2,switch,7,4,12,0,4,0
+4,simple,a3,a3,keep,7,4,12,0,4,0

@@ -1,0 +1,6 @@
+generation,score,switch,rollback
+1,dev*0.45 + blind*0.25 + last*0.15 + lower*0.10 + safe*0.05 - cost*0.02,prob >= 0.75 and delta >= 0.0 and net >= 1 and score >= 0.0,prob >= 0.75 and delta < 0.0 and net <= -1
+2,dev*0.35 + blind*0.30 + last*0.20 + lower*0.10 + safe*0.05 - cost*0.01,prob >= 0.75 and net >= 1 and delta >= 0.0 and blinddiff >= 0.0 and safediff >= 0.0,prob >= 0.75 and net <= -1 and delta < 0.0 and blinddiff < 0.0
+3,dev*0.30 + blind*0.30 + last*0.20 + lower*0.10 + safe*0.10 - cost*0.01,prob >= 0.75 and net >= 1 and delta >= 0.0 and blinddiff >= 0.0 and safediff >= 0.0,prob >= 0.75 and net <= -1 and delta < 0.0 and blinddiff < 0.0
+4,dev*0.25 + blind*0.30 + last*0.15 + lower*0.10 + safe*0.15 + usable*0.05 - cost*0.01,prob >= 0.75 and net >= 1 and delta >= 0.0 and blinddiff >= 0.0 and safediff >= 0.0,prob >= 0.75 and net <= -1 and delta < 0.0 and blinddiff < 0.0
+post-run check,dev*0.45 + blind*0.25 + last*0.15 + lower*0.10 + safe*0.05 - cost*0.02,prob >= 0.75 and delta >= 0.0 and net >= 1 and score >= 0.0,prob >= 0.75 and delta > 0.0 and net >= 1

@@ -1,0 +1,6 @@
+arm,worker,batch,solved,n,applied,output,checked
+adaptive,a4,end-adaptive,8,19,14,132745,379.8155419300019
+frozen,a3,end-frozen,8,19,11,256307,984.5017815499887
+language,a3,end-language,8,19,11,256307,972.7129205320089
+simple,a3,end-frozen,8,19,11,256307,984.5017815499887
+start,start,end-start,7,19,11,261262,957.8140756460052

@@ -1,0 +1,2 @@
+rank_min_GiB,rank_max_gpu,rank_max_ACPI,rank_max_MHz,swap_out_MiB,oom,ports,cq_errors,out_of_buffer,seq_events
+11.909,64,70.1,1989,0.0,0,16,0,0,464527
