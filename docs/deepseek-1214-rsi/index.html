@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Can DeepSeek learn to fix its own code? · Local AI Lab 17</title>
+<meta name="description" content="24 rounds on eight DGX Sparks. What changed when DeepSeek V4.1 Flash 1214 designed its own coding retry rules? Explore 869 issues, failure counts and paired comparisons.">
+<meta property="og:title" content="Can DeepSeek learn to fix its own code?">
+<meta property="og:type" content="article">
+<meta property="og:description" content="24 rounds on 8 DGX Sparks. Fixed and experimental recovery tied at 228/620, then a new rule solved 23/60 versus 19/60 on fresh issues at higher cost.">
+<meta property="og:image" content="https://jlacroix82.github.io/local-ai-lab/deepseek-1214-rsi/rsi-24-rounds.png">
+<meta property="og:url" content="https://jlacroix82.github.io/local-ai-lab/deepseek-1214-rsi/">
+<link rel="canonical" href="https://jlacroix82.github.io/local-ai-lab/deepseek-1214-rsi/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112e3a;--green:#006e60;--chalk:#fcfaf4;--muted:#486372;--line:#cbdad5}
+html{scroll-padding-top:1rem}
+body{margin:0;color:var(--ink);background:var(--chalk);font:18px/1.62 system-ui,sans-serif;overflow-wrap:break-word}
+header,footer{background:var(--ink);color:#f1fff8}
+header{border-bottom:5px solid #86e1c4}
+header div,main,footer div{margin:auto;width:min(92%,990px)}
+header div,footer div,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem 1.25rem;padding:1.3rem 0}
+header a,footer a{color:#a5edd9}
+a{color:var(--green);font-weight:650;text-decoration-thickness:1px;text-underline-offset:.19em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,select:focus-visible,.table:focus-visible{outline:3px solid #c65724;outline-offset:4px}
+header,footer,.eyebrow,nav{font:bold .93rem/1.5 ui-monospace,monospace}
+header div>a:first-child{letter-spacing:.09em;margin-right:auto;text-decoration:none}
+nav{justify-content:start;border-bottom:1px solid var(--line);padding:1.2rem 0}
+nav a{text-decoration:none}
+article{margin:2rem 0 4rem}
+h1,h2,h3{letter-spacing:-.028em;line-height:1.14;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);margin:2.8rem 0 1.35rem}
+h2{font-size:clamp(1.6rem,4vw,2.35rem);margin:3.3rem 0 1.15rem;padding-top:1.85rem;border-top:1px solid var(--line)}
+h3{font-size:1.5rem}
+p,li{max-width:82ch}li{margin-bottom:.75rem}ul{padding-left:1.4rem}
+h1+p{font-size:1.02rem;color:var(--green)}
+figure{margin:1.8rem auto}
+figure img{width:100%;display:block;border:1px solid var(--line);border-radius:9px;height:auto}
+figure:first-of-type{max-width:830px}
+hr{margin-top:4rem;border:0}
+.table{overflow-x:auto;margin:1.4rem 0;border-radius:9px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1rem;line-height:1.45}
+th{background:var(--ink);color:white;text-align:left}
+td,th{padding:.8rem .86rem;vertical-align:top;min-width:5em}
+td{text-align:left;background:#fff;border-bottom:1px solid var(--line)}
+tr:nth-child(even) td{background:#edf4f0}
+td[style],th[style]{min-width:4.2em}td:first-child{font-weight:650}
+code{overflow-wrap:anywhere}
+.explore{background:white;border:1px solid var(--line);padding:clamp(.9rem,4vw,2.25rem);border-radius:14px;box-shadow:0 4px 12px #122c3609}
+.eyebrow{color:var(--green);letter-spacing:.06em}
+.explore label{font-size:1.35rem;font-weight:bold;margin-top:.65rem;display:block}
+.explore p{font-size:1rem;color:var(--muted);margin:.7rem 0;max-width:none}
+#diff{font-size:1.1rem;font-weight:700;color:var(--ink);border-top:1px solid var(--line);padding-top:.9rem}
+select{width:100%;font:600 1.02rem/1.4 system-ui;padding:.82rem;border:1px solid #709391;border-radius:6px;color:var(--green);background:#f4faf8;margin:.65rem 0 .3rem}
+#meter{margin:1.45rem 0}
+.bar{display:grid;grid-template-columns:10em 1fr 5em;align-items:center;gap:1rem;margin:.75rem 0;font-size:1rem;font-weight:650;font-variant-numeric:tabular-nums}
+.bar div{background:#dfeae6}
+.bar i{height:1.2rem;display:block}
+.bar b{text-align:right}
+@media(max-width:650px){
+ body{font-size:17px}header div{gap:.75rem}nav{font-size:.88rem;gap:.6rem 1rem}
+ h1{margin-top:1.2rem}td,th{min-width:5em;padding:.65rem}td:last-child:not([style]){min-width:15rem}
+ .bar{grid-template-columns:7.8em 1fr 4.7em;gap:.45rem;font-size:.86rem}
+ .table{box-shadow:inset -8px 0 6px -8px #395}table{font-size:.92rem}
+}
+</style>
+<script src="compare.js" defer></script>
+</head>
+<body id="top">
+<header><div><a href="../">← LOCAL AI LAB &nbsp;/&nbsp; 17</a><a href="https://github.com/jlacroix82/local-ai-lab/blob/main/notes/17-deepseek-1214-rsi.md">GitHub</a><a href="benchmarks.zip" download>Download data ↓</a></div></header>
+<main>
+<nav aria-label="Sections"><a href="#explore">Compare rounds</a><a href="#first">1–5</a><a href="#paired">6–13</a><a href="#search">14–24</a><a href="#confirmation">Final test</a><a href="#diagnostics">Failures</a><a href="#setup">Methods</a><a href="#archive">Original note</a></nav>
+<article>
+<h1>Can DeepSeek learn to fix its own code?</h1>
+<p><strong>Lab Note 17 · December 16, 2026 follow-up · 24 rounds on eight DGX Sparks · Measured, inconclusive for deployment</strong></p>
+<p>Over two days I let DeepSeek V4.1 Flash 1214 change how it learns from mistakes. It rewrote prompts, tried to build a better judge and eventually designed a rule for retrying a failed patch. <strong>The clearest improvement was getting it to try something different.</strong> Getting that different patch to pass every check was harder.</p>
+<p>The repository tests covered <strong>869 distinct issues across 17 projects</strong>. In Rounds 6–13, fixed recovery and the alternatives tied at <strong>228/620</strong> on the matched final sets. Each solved 13 issues the other missed. In Rounds 14–24, I tested eleven procedures on familiar issues and froze one for a final test. It solved <strong>23/60</strong> in the greedy run against <strong>19/60</strong> for fixed recovery. Across three runs it broke existing tests on more issues and took longer. <strong>I kept the fixed rule.</strong></p>
+<p><a href="benchmarks.zip">Download all CSVs and verifier</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/rounds.csv">All 24 rounds</a> · <a href="https://github.com/jlacroix82/local-ai-lab/tree/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24">Benchmark files</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/verify.py">Recount the scores</a></p>
+<figure><a href="./rsi-24-rounds.png" title="Open full-size chart"><img src="./rsi-24-rounds.png" alt="Three phases of the study. The last greedy test went from 12 first-pass fixes to 19 with fixed retries and 23 with the selected retries. Across three runs the tested strategy broke checks on ten issues and fixed recovery on six." /></a></figure>
+<section class="explore" id="explore" hidden>
+<div class="eyebrow">COMPARE THE RUNS &nbsp; / &nbsp; 24 ROUNDS</div>
+<label for="pick">Choose a round and comparison</label>
+<select id="pick"><optgroup label="Round 1"><option value="0">Round 1 · Queue · Client queue ordering</option></optgroup><optgroup label="Round 2"><option value="1">Round 2 · Reserved · Recursive optimizer, regular</option><option value="2">Round 2 · Reserved · Recursive optimizer, feedback</option><option value="3">Round 2 · Transfer · Recursive optimizer, regular</option><option value="4">Round 2 · Transfer · Recursive optimizer, feedback</option></optgroup><optgroup label="Round 3"><option value="5">Round 3 · Fresh · Checkpoint restore, chosen</option><option value="6">Round 3 · Fresh · Checkpoint restore, matched</option><option value="7">Round 3 · Fresh · Checkpoint restore, python</option><option value="8">Round 3 · Fresh · Checkpoint restore, service</option></optgroup><optgroup label="Round 4"><option value="9">Round 4 · Final · Judge history, Service utilities</option><option value="10">Round 4 · Final · Judge history, Text and sequences</option><option value="11">Round 4 · Final · Judge history, State and scheduling</option></optgroup><optgroup label="Round 5"><option value="12">Round 5 · Final · Executable judge</option></optgroup><optgroup label="Round 6"><option value="13">Round 6 · Final · Recovery instructions</option></optgroup><optgroup label="Round 7"><option value="14">Round 7 · Final · Executable example</option><option value="15">Round 7 · Final · Counts alone</option></optgroup><optgroup label="Round 8"><option value="16">Round 8 · Final · Schema-constrained review</option><option value="17">Round 8 · Final · Ignore extra fields</option><option value="18">Round 8 · Final · Strict parser</option></optgroup><optgroup label="Round 9"><option value="19">Round 9 · Final · Preserve or restart</option></optgroup><optgroup label="Round 10"><option value="20">Round 10 · Final · Verified lessons</option><option value="21">Round 10 · Validation · Verified lessons</option></optgroup><optgroup label="Round 11"><option value="22">Round 11 · Final · Selective lessons</option><option value="23">Round 11 · Final · Always offer lessons</option><option value="24">Round 11 · Validation · Selective lessons</option><option value="25">Round 11 · Validation · Always offer lessons</option></optgroup><optgroup label="Round 12"><option value="26">Round 12 · Final · Behavior check</option><option value="27">Round 12 · Validation · Behavior check</option></optgroup><optgroup label="Round 13"><option value="28">Round 13 · Final · Checked predictions</option><option value="29">Round 13 · Final · Measured values alone</option><option value="30">Round 13 · Validation · Checked predictions</option><option value="31">Round 13 · Validation · Measured values alone</option></optgroup><optgroup label="Round 14"><option value="32">Round 14 · Dev</option><option value="33">Round 14 · Blind</option></optgroup><optgroup label="Round 15"><option value="34">Round 15 · Dev</option><option value="35">Round 15 · Blind</option></optgroup><optgroup label="Round 16"><option value="36">Round 16 · Dev</option><option value="37">Round 16 · Blind</option></optgroup><optgroup label="Round 17"><option value="38">Round 17 · Dev</option><option value="39">Round 17 · Blind</option></optgroup><optgroup label="Round 18"><option value="40">Round 18 · Dev</option><option value="41">Round 18 · Blind</option></optgroup><optgroup label="Round 19"><option value="42">Round 19 · Dev</option><option value="43">Round 19 · Blind</option></optgroup><optgroup label="Round 20"><option value="44">Round 20 · Dev</option></optgroup><optgroup label="Round 21"><option value="45">Round 21 · Dev</option></optgroup><optgroup label="Round 22"><option value="46">Round 22 · Dev</option></optgroup><optgroup label="Round 23"><option value="47">Round 23 · Dev</option></optgroup><optgroup label="Round 24"><option value="48">Round 24 · Dev</option><option value="49" selected>Round 24 · Holdout</option></optgroup></select>
+<div aria-live="polite" aria-atomic="true">
+<p id="cap"></p>
+<div id="meter"></div>
+<p id="diff"></p>
+<p id="meaning"></p>
+</div>
+</section>
+
+<h2 id="design">What counted as self-improvement</h2>
+<p>By recursive self-improvement (RSI), I mean the model could revise the instructions used to improve its next attempt. The model weights stayed frozen. I set the experiments and limits. A separate program ran the tests, kept the scores and enforced the selection rules. DeepSeek could propose a change but could never award itself a pass.</p>
+<p>The repository work covered <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/issues.csv">869 distinct issues across 17 projects</a>, including development and validation. The first four rounds also used standalone programming exercises and one isolated GPU benchmark. Those have different units. A single pass rate over the whole experiment would count some issues dozens of times.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part of the study</th>
+<th>How I kept the comparison fair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–4 · Runtime and instructions</td>
+<td>Time the same work or compare answers on the same problems. Keep repeat measurements and prompt histories separate.</td>
+</tr>
+<tr>
+<td>5 · Choosing a judge</td>
+<td>One patch per issue. Compare the revised judge with its first version held fixed.</td>
+</tr>
+<tr>
+<td>6–13 · Trying a repair</td>
+<td>Start both sides from the same patch on each issue. Compare the final outcomes in pairs. Each round had its own control.</td>
+</tr>
+<tr>
+<td>14–24 · Selecting a procedure</td>
+<td>Tune on 71 reused issues. Keep 60 blind issues out of selection. Freeze one winner before the last 60 new issues.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first patch is a useful indicator of how hard a set was for this system. It passed <strong>52.8%</strong> in Round 6 and <strong>10.7%</strong> in Round 9. Task mix, source excerpts and instructions also changed. The comparisons below use the same issues on both sides within each test. No assumption that an issue in one round was as hard as an issue in another is needed.</p>
+<h2 id="first">Rounds 1–5 · A working rollback and a broken one</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th>What I tried</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Rewrite an Engram lookup and separately reorder a live queue</td>
+<td>The isolated 128 × 6 lookup fell from 7.85 to 3.82 µs warm and 14.30 to 11.97 µs under cache pressure. The cluster kept its original GPU code. The queue change saved 1.03% in generation time but raised p95 wait for first text by 5.16%. All four pairs passed the same 161/164 jobs.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Let the prompt optimizer rewrite itself</td>
+<td>The original got 132/132 on a previously tested set. Revised prompts lost the same three. In the extra-feedback transfer test, the recursive optimizer beat its control 22–20 on 24 tasks. The starting prompt got 23.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Save the actual prompt and restore it by ID</td>
+<td>Both branches slipped from 52 to 51 passes in practice and restored 52/56. On fresh work both finished at 45/48. Testing only the final proposal from identical evidence favored fixed 45–43.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Let the judge revise its own instructions</td>
+<td>It changed its method 8 of 9 times. Across three histories the two judges chose the same worker 11 of 12 times. They tied at 61, 61 and 60 on the same 64 tasks.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Give the judge executable rules</td>
+<td>On 19 SymPy issues the starting prompt solved 7 and both judges solved 8. A sign error made rollback impossible. DeepSeek repaired the rule on examples after scoring. The corrected rule added no fixes in 17 replays.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Round 3 worked because the old instructions were available to reload. In Round 5 the program required the older prompt to lose more often and simultaneously be at least 75% likely to be better. Making a decision executable made the contradiction testable. The original Round 5 report and its evidence are preserved below.</p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r01-kernel.csv">GPU timings</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r01-queue.csv">Queue pairs</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r02-r05-jobs.csv">Job records</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r03-restore.csv">Restores</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r04-choices.csv">Judge choices</a></p>
+<h2 id="paired">Rounds 6–13 · Which mistakes could it fix?</h2>
+<p>I counted one final comparison per issue. Out of 620 opening patches, <strong>158 passed</strong>. Each side rescued <strong>70 of the remaining 462</strong>. They shared 215 final successes, including the original 158. The tested rules finished ahead in three rounds, behind in three and tied in two.</p>
+<figure><a href="./difficulty.png" title="Open full-size chart"><img src="./difficulty.png" alt="First-patch success varied from 10.7% to 52.8%. Changes against each round’s own control ranged from two fewer to two more solutions." /></a></figure>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th style="text-align:right">First patch</th>
+<th style="text-align:right">Fixed</th>
+<th style="text-align:right">Tested</th>
+<th>What changed the interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6</td>
+<td style="text-align:right">19/36</td>
+<td style="text-align:right">23</td>
+<td style="text-align:right">22</td>
+<td>The fixed instructions rescued four misses and the model’s rescued three. Three incomplete cases on both sides earned zero.</td>
+</tr>
+<tr>
+<td>7</td>
+<td style="text-align:right">28/64</td>
+<td style="text-align:right">38</td>
+<td style="text-align:right">39</td>
+<td>An executable failure example put the tested rule one ahead. With counts alone it lost 38–39.</td>
+</tr>
+<tr>
+<td>8</td>
+<td style="text-align:right">27/85</td>
+<td style="text-align:right">39</td>
+<td style="text-align:right">40</td>
+<td>Both used schema-constrained reviews. Ignoring extra fields with fixed recovery did best at 41/85, compared with 35/85 for strict parsing.</td>
+</tr>
+<tr>
+<td>9</td>
+<td style="text-align:right">12/112</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">30</td>
+<td>Choosing between revising and restarting changed 11 decisions. None changed the final grade.</td>
+</tr>
+<tr>
+<td>10</td>
+<td style="text-align:right">20/104</td>
+<td style="text-align:right">31</td>
+<td style="text-align:right">29</td>
+<td>Lessons from verified fixes gained one issue and lost three.</td>
+</tr>
+<tr>
+<td>11</td>
+<td style="text-align:right">15/89</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">19</td>
+<td>Choosing when to use memory scored the same 19 as always supplying it.</td>
+</tr>
+<tr>
+<td>12</td>
+<td style="text-align:right">20/74</td>
+<td style="text-align:right">27</td>
+<td style="text-align:right">27</td>
+<td>A behavior check cut unchanged or repeated attempts from 28 to 14. Three gains canceled three losses.</td>
+</tr>
+<tr>
+<td>13</td>
+<td style="text-align:right">17/56</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">22</td>
+<td>Checked predictions beat measured values alone by one. Excluding exceptions and local test helpers in a later check tied those two at 18/46.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 228–228 tie describes these eight matched comparisons. It combines different interventions. For example, swapping in the counts-only comparison for Round 7 would turn a one-issue gain into a one-issue loss. I kept the alternative tests and validation results in the downloads. The fixed strategy also evolved as the experiment moved on.</p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/recovery.csv">Eight main comparisons</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/paired.csv">Per-item outcomes and alternatives</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r06-r13-calls.csv">Individual calls and stops</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r1-13/r13-sensitivity.csv">Round 13 sensitivity</a></p>
+<h2 id="search">Rounds 14–24 · Learning when a different patch is worth it</h2>
+<p>Round 14 gave the worker the failed patch, an executed example and the reviewer’s proposed line. It asked for a new implementation from clean source. The fixed worker could revise the patch or start over. Each initial miss allowed one review and one retry per strategy.</p>
+<p>After each development round DeepSeek saw counts of fixes and regressions, picked one change from a small menu and wrote an instruction. I scored the gain in passes over that run’s control and subtracted one point for each extra distinct issue with a broken existing check. For ties I favored fewer extra broken checks, then less model time.</p>
+<figure><a href="./iterations.png" title="Open full-size chart"><img src="./iterations.png" alt="Rounds 14 through 24 on the same development issues. Round 14 scored 11. Nine intervening candidates failed to beat it. Round 24 scored 13 with 19 extra passes and six additional issues with broken checks." /></a></figure>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Change</th>
+<th style="text-align:right">First</th>
+<th style="text-align:right">Fixed</th>
+<th style="text-align:right">Tested</th>
+<th style="text-align:right">Extra issues with regressions</th>
+<th style="text-align:right">Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14</td>
+<td>Show the failed edit and identify a new branch</td>
+<td style="text-align:right">58</td>
+<td style="text-align:right">74</td>
+<td style="text-align:right">95</td>
+<td style="text-align:right">+10</td>
+<td style="text-align:right">11</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Identify the boundary case to preserve</td>
+<td style="text-align:right">59</td>
+<td style="text-align:right">77</td>
+<td style="text-align:right">94</td>
+<td style="text-align:right">+12</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Limit the change to affected inputs</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">79</td>
+<td style="text-align:right">95</td>
+<td style="text-align:right">+8</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Find a different decision point</td>
+<td style="text-align:right">61</td>
+<td style="text-align:right">82</td>
+<td style="text-align:right">96</td>
+<td style="text-align:right">+11</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Check the rest of the specification</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">81</td>
+<td style="text-align:right">96</td>
+<td style="text-align:right">+12</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Preserve the public contract</td>
+<td style="text-align:right">63</td>
+<td style="text-align:right">81</td>
+<td style="text-align:right">95</td>
+<td style="text-align:right">+7</td>
+<td style="text-align:right">7</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Exercise a second failing case mentally</td>
+<td style="text-align:right">61</td>
+<td style="text-align:right">78</td>
+<td style="text-align:right">96</td>
+<td style="text-align:right">+8</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Keep the correction local</td>
+<td style="text-align:right">62</td>
+<td style="text-align:right">76</td>
+<td style="text-align:right">93</td>
+<td style="text-align:right">+13</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Reject a repeated implementation</td>
+<td style="text-align:right">63</td>
+<td style="text-align:right">76</td>
+<td style="text-align:right">88</td>
+<td style="text-align:right">+10</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Check a general solution</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">78</td>
+<td style="text-align:right">97</td>
+<td style="text-align:right">+9</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Emit one complete change per region</td>
+<td style="text-align:right">61</td>
+<td style="text-align:right">81</td>
+<td style="text-align:right">100</td>
+<td style="text-align:right">+6</td>
+<td style="text-align:right">13</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each row uses the <strong>same 71 issues</strong> from Round 13 with three settings per issue. The measured openings and controls varied, so I used the matching control in each row. Round 14 stayed ahead through Round 23. Every later proposal built on Round 14. The final change asked for exact paths, line spans and indentation, and for adjacent edits to be merged. The final test measures that entire procedure. It cannot tell us how much that one sentence contributed.</p>
+<p>Six blind checks in Rounds 14–19 each used ten different issues. The tested strategies scored <strong>55/180</strong> against <strong>57/180</strong> for fixed. No blind score influenced which procedure went forward. These checks covered different procedures, so they also cannot stand in for the frozen winner’s final result.</p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/learning.csv">Selection history</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/instructions.json">Fixed, R14 and R24 instructions</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/scores.csv">Scores and intervals</a></p>
+<h2 id="confirmation">The final test · 60 previously unused issues</h2>
+<figure><a href="./confirmed.png" title="Open full-size chart"><img src="./confirmed.png" alt="Fixed versus selected recovery, from the same opening patches. Greedy 19 versus 23. All attempts 58 versus 69. Difference of 6.1 points with a 95% interval from −2.2 to +14.4." /></a></figure>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th style="text-align:right">First patch</th>
+<th style="text-align:right">Fixed</th>
+<th style="text-align:right">Round 24</th>
+<th style="text-align:right">Only Round 24</th>
+<th style="text-align:right">Only fixed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Greedy, primary</td>
+<td style="text-align:right">12/60</td>
+<td style="text-align:right">19/60</td>
+<td style="text-align:right">23/60</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>Temperature 0.3, seed A</td>
+<td style="text-align:right">12/60</td>
+<td style="text-align:right">21/60</td>
+<td style="text-align:right">24/60</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>Temperature 0.3, seed B</td>
+<td style="text-align:right">11/60</td>
+<td style="text-align:right">18/60</td>
+<td style="text-align:right">22/60</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>Three attempts per issue</td>
+<td style="text-align:right">35/180</td>
+<td style="text-align:right">58/180</td>
+<td style="text-align:right">69/180</td>
+<td style="text-align:right">22</td>
+<td style="text-align:right">11</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four extra greedy fixes came from <strong>ten gains and six losses</strong>. Grouping the three attempts by issue, Round 24 did better on 11 issues, worse on 6 and tied on 43. SQLGlot supplied 32 of 60 issues and 9 of the 11 extra passing attempts. Outside SQLGlot, the result narrowed to 40/84 versus 38/84.</p>
+<p>The greedy difference was +6.67 percentage points, with a two-sided paired p-value of 0.4545. Across all settings the difference was <strong>+6.11 points</strong>. Resampling whole issues 10,000 times gave a 95% interval of <strong>−2.22 to +14.44</strong> points. The exact paired sign permutation test gave p = 0.2052. Grouping by 29 connected sets of shared production files gave −0.95 to +13.95 points and p = 0.1392. Both intervals include a possible loss. Treating 180 attempts as independent would overstate the evidence.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Cost and failure measures over all three settings</th>
+<th style="text-align:right">Fixed</th>
+<th style="text-align:right">Round 24</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Successful retries out of 145 misses</td>
+<td style="text-align:right">23</td>
+<td style="text-align:right">34</td>
+</tr>
+<tr>
+<td>Unchanged or repeated retries</td>
+<td style="text-align:right">70</td>
+<td style="text-align:right">24</td>
+</tr>
+<tr>
+<td>Retries with complete test results</td>
+<td style="text-align:right">69</td>
+<td style="text-align:right">108</td>
+</tr>
+<tr>
+<td>Graded retries that broke existing checks</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">16</td>
+</tr>
+<tr>
+<td>Distinct issues with a broken check</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Individual existing checks broken, summed</td>
+<td style="text-align:right">41</td>
+<td style="text-align:right">28</td>
+</tr>
+<tr>
+<td>Repetition stops / timeouts on retries</td>
+<td style="text-align:right">0 / 0</td>
+<td style="text-align:right">5 / 1</td>
+</tr>
+<tr>
+<td>Calls charged to each strategy</td>
+<td style="text-align:right">470</td>
+<td style="text-align:right">470</td>
+</tr>
+<tr>
+<td>Generated tokens including interrupted output</td>
+<td style="text-align:right">106,494</td>
+<td style="text-align:right">150,609</td>
+</tr>
+<tr>
+<td>Model time plus grading, seconds</td>
+<td style="text-align:right">799.6</td>
+<td style="text-align:right">1,026.8</td>
+</tr>
+<tr>
+<td>Passing attempts per hour of that time</td>
+<td style="text-align:right">261.1</td>
+<td style="text-align:right">241.9</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why I kept fixed recovery.</strong> More patches reached the grader. Damage spread across more issues even though the total count of broken checks fell. A missing grade earned zero credit and cannot establish that other checks were safe. The selected strategy used 41.4% more generated tokens and 28.4% more model and grading time. Both sides pay for the shared opening in full. The hourly figures exclude screening and coordination, so they describe the measured components only.</p>
+<p>I required a positive difference in greedy and pooled results, both grouped intervals above zero, both paired p-values below 0.05 and no increase in affected issues or broken checks. The uncertainty and the extra affected issues each ruled out promotion.</p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/attempts.csv">Attempts</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/samples.csv">Settings</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/procedures.csv">Failure and cost counts</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/confirmation-projects.csv">By project</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/sensitivity.csv">Sensitivity checks</a></p>
+<h2 id="diagnostics">The next change I would test</h2>
+<p><strong>Stop a looping review and keep the retry.</strong> I froze a repetition detector after Round 18. Offline it caught four of four later review repetition stops and two of three timeouts with zero flags on 2,099 normally completed reviews. Five of the six flagged reviews were followed by successful patches. Canceling the whole job would have discarded those fixes.</p>
+<p>In a separate retrospective check on final edits it flagged all five repetitions and the one timeout. It detected the timeout at 12.85 seconds, well before the 120-second deadline. The original failures and their cost stay in the score. A live cancellation test is still needed.</p>
+<p>I also checked whether speculative decoding made the failures look productive. One batch with a timeout and a repeated edit contributed 26,420 of the 32,381 accepted edit tokens beyond position five. The counters combine mechanisms and requests. They cannot attribute all those tokens to either failure. On eight paired batches with only natural stops, editing averaged 3.92 accepted tokens per draft and reviewing 2.03. <a href="https://nvlabs.github.io/SoloSpec/downloads/SoloSpec.pdf">NVIDIA’s SoloSpec study</a> prompted this check. These runs used DSpark throughout. I did not run SoloSpec.</p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/review-loops.csv">Review diagnostics</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/edit-loops.csv">Edit diagnostics</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/flagged-final-edits.csv">Flagged stops</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/drafts.csv">Draft counters</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/draft-batches.csv">By batch</a></p>
+<h2 id="setup">Setup, scope and evidence</h2>
+<ul>
+<li><strong>Hardware.</strong> Eight 128 GB GB10 DGX Sparks, tensor parallelism 8, 2 GHz CPU and GPU limits, 8 GiB available-memory floor per rank. The isolated Round 1 kernel ran on a separate GB10. The cluster kept its existing Engram implementation.</li>
+<li><strong>Model.</strong> <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe">DeepSeek V4.1 Flash 1214</a> with no added quantization. Adapted 1107 vLLM, BF16 runtime setting, 131,072 combined tokens, 2 GiB KV per rank, DSpark with five draft positions and adaptive verification. <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/runtime.json">Build and image identities</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/notes/15-deepseek-1214-tp8.md">Serving setup</a></li>
+<li><strong>Task mix.</strong> 163 <a href="https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/tree/78f471bf655a3137b2e8a75af1501690ec009ec3">Verified</a>, 67 <a href="https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/tree/b0dde1093fe417d83b7184254edf8199c1f0dff5">Lite</a>, 370 <a href="https://huggingface.co/datasets/SWE-bench/SWE-bench/tree/c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2">Full</a> and 269 <a href="https://huggingface.co/datasets/nebius/SWE-rebench/tree/89cdfbab4ab1bd8f5a658bb212d1b63624f4f881">SWE-rebench</a> issues by intake source. The final pool started with 303 candidates. Only 120 passed screening, including reproduction on the original revision and successful checks on the historical fix. Sixty went to blind checks and sixty to confirmation.</li>
+<li><strong>Grading.</strong> The model saw numbered source excerpts around historical changes. Offline tests checked the target behavior and selected existing tests. Missing grades, invalid final edits and unfinished attempts earned no pass. Projects and files can recur. Training exposure is unknown. A full repository search or a full project test suite could change these results. These are local repair experiments outside the official SWE-bench leaderboard.</li>
+<li><strong>Rounds 14–24 only.</strong> At most 15 simultaneous requests, thinking off, top-p 1, matched seeds, no separate output-token cap and 120 seconds per request. Grading had 43 CPU seconds and 65 wall seconds. The scored panels made 10,559 physical requests plus 10 separate design calls. The rank monitors saw at least 11.78 GiB available, GPU up to 61°C, ACPI up to 65.1°C and traffic on 16/16 ports. No out-of-memory kills or swap-out pages. The two Hermes checks each saved once. <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/resources.csv">Resources</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/r14-24/overview.json">Campaign totals</a></li>
+<li><strong>Evidence.</strong> Run <code>2026-12-16-r1-24</code> · <a href="https://github.com/jlacroix82/local-ai-lab/tree/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24">Pinned benchmark packet</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/data/deepseek-1214-rsi/2026-12-16-r1-24/verify.py">Verification script</a> · <a href="https://github.com/jlacroix82/local-ai-lab/commit/ccc2ea9246da12150d8328795a1206567da7f84a">Evidence commit</a>. Inputs containing private material, patch bodies, service endpoints and raw logs stay local.</li>
+</ul>
+<hr />
+<h2 id="archive">December 15, 2026 · Original Round 5 report</h2>
+<h3>DeepSeek wrote its own judge. Its rollback rule could never fire.</h3>
+<p>Lab Note 17 · December 15, 2026 · Eight DGX Sparks · Run <code>2026-12-15-r5</code> · Measured tie</p>
+<p>I let DeepSeek V4.1 Flash 1214 decide how to pick the instructions it would use for a coding job. It could change how much to trust practice results, when to switch to a different prompt and when to go back to an older one. A separate program did the math. The repository tests had the final say.</p>
+<p>After four generations, <strong>DeepSeek’s revised judge fixed 8 of 19 held-out SymPy issues</strong>. Its first judge, held fixed, also got eight. They disagreed on two fixes. The new pick solved a permutation group bug and lost a fix for rational numbers in mpmath.</p>
+<figure><a href="./round-5.png" title="Open full-size chart"><img src="./round-5.png" alt="Across 19 issues, the revised and frozen programs each solved eight. Seven fixes coincided. The starting prompt solved seven." /></a></figure>
+<h3>The rule that looked reasonable</h3>
+<p>The previous prompt had to show at least a 75% chance of beating the current prompt on the cases where they disagreed. It also had to <strong>lose more of those cases than it won</strong>. With the probability calculation I used, that second condition always puts it below 50%.</p>
+<p>DeepSeek revised the program three times and kept the contradiction. After locking the scores, I gave it three made-up examples and explained whose score was being compared. It fixed the signs. The corrected rule passed all 12 checks, including nine variants it hadn’t seen.</p>
+<p>Did that rescue any real work? In 17 replays with an older prompt available, the corrected rollback fired once. The older prompt solved three of the next four tasks. Keeping the active one would have solved two. But the original program’s ordinary switch already chose the older prompt. <strong>Zero extra fixes.</strong></p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/rules.csv">Original rules and the later correction</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/synthetic.csv">Synthetic checks</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/rollback.csv">All 17 replays</a></p>
+<h3>The faster run needed a closer look</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Selector</th>
+<th style="text-align:right">Blind validation</th>
+<th style="text-align:right">Final repairs</th>
+<th style="text-align:right">Applicable patches</th>
+<th style="text-align:right">Output tokens</th>
+<th style="text-align:right">Time through tests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revised program</td>
+<td style="text-align:right">4/16</td>
+<td style="text-align:right">8/19</td>
+<td style="text-align:right">14/19</td>
+<td style="text-align:right">132,745</td>
+<td style="text-align:right">380 s</td>
+</tr>
+<tr>
+<td>First program held fixed</td>
+<td style="text-align:right">4/16</td>
+<td style="text-align:right">8/19</td>
+<td style="text-align:right">11/19</td>
+<td style="text-align:right">256,307</td>
+<td style="text-align:right">985 s</td>
+</tr>
+<tr>
+<td>Fixed instructions</td>
+<td style="text-align:right">5/16</td>
+<td style="text-align:right">8/19</td>
+<td style="text-align:right">11/19</td>
+<td style="text-align:right">256,307</td>
+<td style="text-align:right">973 s</td>
+</tr>
+<tr>
+<td>Starting prompt</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7/19</td>
+<td style="text-align:right">11/19</td>
+<td style="text-align:right">261,262</td>
+<td style="text-align:right">958 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>The revised program’s choice ran through the final set in less than half the time. It had one reply that filled the entire context. The frozen choice had two. On the 17 issues where both stopped normally, the revised choice used <strong>4,006 tokens versus 1,582</strong>. I wouldn’t count on a repeatable speedup.</p>
+<p>Across development, validation and final testing, <strong>13 out of 294 replies used 97.3% of all generated patch tokens</strong>. Replaying the stream showed that all 13 had already produced an invalid edit within 20 seconds. Some tried to replace the same lines twice. The parser flagged 24 replies in total and none of the 107 that passed. This was a replay. I let the original requests run.</p>
+<p>That’s what I’m testing next. Can DeepSeek spot a mistake while writing a patch and use one more try better than a fixed recovery strategy?</p>
+<h3>How I ran it</h3>
+<p>I used the <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe">official checkpoint</a> with the <a href="https://github.com/jlacroix82/local-ai-lab/blob/ccc2ea9246da12150d8328795a1206567da7f84a/notes/15-deepseek-1214-tp8.md">TP8 setup from Note 15</a>. Eight 128 GB GB10s, 2 GHz CPU and GPU limits, adapted 1107 vLLM with five DSpark draft positions, adaptive cost 0.020, 2 GiB KV per rank, 131,072 combined tokens. Greedy decoding, thinking off, fresh cache salts, no per-answer cap. Model weights stayed fixed. Minimum sampled available memory was 11.91 GiB. The highest GPU reading was 64°C.</p>
+<p>The <a href="https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/tree/78f471bf655a3137b2e8a75af1501690ec009ec3">pinned SWE-bench Verified dataset</a> provided the issues. I checked that the original code failed the target tests and that the historical repair passed the required tests. I grouped issues with overlapping changed files or tests. Ten went into development, 16 into four blind groups and 19 into a final set. Every judge chose its prompt before seeing that group’s results. Every candidate missed all eight problems in the last two blind groups.</p>
+<p>I supplied the issue and source excerpts around known change locations. Each worker had one patch attempt. Tests ran offline on arm64 with Python 3.12. A fix had to pass all listed new and regression checks. Incomplete and unusable edits counted as misses. This location assistance, the single repository, possible prior exposure to public issues and the custom runner limit comparisons to <a href="https://www.swebench.com/SWE-bench/guides/evaluation/">official evaluations</a>.</p>
+<p>Each main selector ran its final batch independently with 19 concurrent requests. Both fixed selectors picked the same prompt. The chart’s development-only rule picked that prompt too and reused the frozen run. The difference between revised and frozen was zero with a paired 95% bootstrap interval of −15.8 to +15.8 percentage points. This sample leaves room for a meaningful gain or loss.</p>
+<p><a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/attempts.csv">All attempts</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/scores.csv">Final scores</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/pairs.csv">Paired differences</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/decisions.csv">Decisions</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/verify.py">Check the numbers</a> · <a href="https://github.com/jlacroix82/local-ai-lab/blob/b8e04d9fa8d06b1f1a08ee0c84d01d7b5530ebdf/data/deepseek-1214-rsi/2026-12-15-r5/README.md">Measurement notes</a></p>
+
+</article>
+</main>
+<footer><div><a href="../">James’s Local AI Lab</a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
