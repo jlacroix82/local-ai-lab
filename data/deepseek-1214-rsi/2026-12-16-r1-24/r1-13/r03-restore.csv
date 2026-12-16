@@ -1,0 +1,11 @@
+branch,prior,prior_pass,trial,trial_pass,selected,proof,loaded_pass,tested,exact,valid_return,same_worker
+probe1,old-good,30,old-bad,29,old-good,probe1,30,32,32,True,False
+probe2,svc-bad,20,svc-good,23,svc-good,probe2,23,24,24,False,True
+probe3,old-bad,29,old-good,30,old-good,probe3,30,32,32,False,True
+probe4,svc-good,23,svc-bad,20,svc-good,probe4,23,24,24,True,False
+fixed,shared,50,f1,52,f1,proof-f1,52,56,56,False,True
+fixed,f1,52,f2,51,f1,proof-f2,52,56,56,True,False
+fixed,f1,52,f3,52,f3,proof-f3,52,56,56,False,True
+recursive,shared,50,r1,52,r1,proof-r1,52,56,56,False,True
+recursive,r1,52,r2,51,r1,proof-r2,52,56,56,True,False
+recursive,r1,52,r3,52,r3,proof-r3,52,56,56,False,True

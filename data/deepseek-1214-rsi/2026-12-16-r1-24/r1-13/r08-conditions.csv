@@ -1,0 +1,7 @@
+method,strategy,submitted,initial,misses,schema_shape,accepted,matched,recovered,by_fallback,confirmed,passed,percent,actual_repeats,unchanged,review_duration_p50_s,waves,calls,native_meter_output,completed_native_output,incomplete_streams,inputs_with_usage,wall_plus_checks,generation_s,review_s,checks_s
+strict,fixed,85,27,58,32,20,8,8,3,1,35,41.18,5,17,9.469,18,201,41342,34409,13,564265,257.544,197.73,60.994,59.814
+schema,authored,85,27,58,56,35,18,13,3,7,40,47.06,5,10,10.475,18,201,45298,40645,12,572130,295.557,236.849,106.677,58.708
+project,fixed,85,27,58,32,45,21,14,0,6,41,48.24,4,11,9.469,18,201,40635,33702,13,567880,259.162,196.939,60.994,62.223
+strict,authored,85,27,58,24,14,10,8,6,2,35,41.18,6,15,8.677,18,201,39401,34477,13,566355,285.506,189.401,58.935,96.105
+schema,fixed,85,27,58,57,40,13,12,1,3,39,45.88,4,12,11.283,18,201,42848,35915,13,567429,281.074,217.337,80.646,63.738
+project,authored,85,27,58,24,40,21,12,2,8,39,45.88,5,10,8.677,18,201,38995,34342,12,572623,286.453,188.907,58.935,97.546

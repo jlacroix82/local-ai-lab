@@ -1,0 +1,40 @@
+{
+  "fixed": {
+    "halt": "outside and nonempty and (not header or not in_range or conflict)",
+    "rebuild": "invalid or unchanged or regression or (target and keep)",
+    "review": "Act as an independent maintainer doing a skeptical code review. Apply the edit mentally to the original line numbers. Check the format, indentation, whether anything changes and whether the full issue is resolved. Trace the reported example and one nearby case that should keep working. Predict keep only if the patch looks correct. Otherwise give the precise root cause, a counterexample and a concrete repair direction.",
+    "revise": "Repair the failed edit with the smallest change that addresses the underlying behavior. Trace the reported input through the original and proposed code. Use the review where supported and verify the suggested change against adjacent cases. Correct the actual defect and retain any sound parts of the earlier approach.",
+    "restart": "Work from the untouched source. Reconstruct what the reported input should do and identify the first wrong branch. Reconsider the earlier approach and the review, especially what failed, then choose a fresh minimal implementation. Verify exact line numbers, changed behavior and unaffected callers. Avoid repeating the failed edit.",
+    "lesson": "Keep a plausible partial implementation if its issue-specific checks failed and review already found a fix. Start over on invalid, empty, regressing or surprising failures."
+  },
+  "policy14": {
+    "number": 14,
+    "title": "Show the failed edit and identify a new branch",
+    "why": "In Round 13 the revision worker repeated the earlier implementation seven times on eleven revision attempts. Perfect output predictions produced zero complete repairs on six final retries.",
+    "review": "Point to the first specific condition, assignment, return, or missing operation responsible for this failure. State why the earlier edit was ineffective, the failing input, and a nearby case to preserve. Choose a new line that corrects this behavior in general. Use an anchor in the ORIGINAL source. Quote one executable whole line in the line field. The line must change the behavior and must not simply copy the original or the failed edit. Prefer a small fix. Keep all six JSON keys and no others.",
+    "retry": "Work from the clean original. The failed patch is evidence, never a starting answer. Locate the first branch with the wrong behavior. Resolve the contrast between the failing and working cases. Implement the specific reviewed change when it is sound. Preserve any necessary fixes from the failed attempt, but produce a materially different implementation from that attempt. If the proposed line is wrong, correct it. Confirm mentally that the changed branch will execute and that the second case is preserved. Do not special-case the example. Do not include an unchanged block.",
+    "checkout": "original",
+    "guard": "copies",
+    "supply": "full",
+    "format": "line",
+    "extra": "none"
+  },
+  "policy24": {
+    "review": "Point to the first specific condition, assignment, return, or missing operation responsible for this failure. State why the earlier edit was ineffective, the failing input, and a nearby case to preserve. Choose a new line that corrects this behavior in general. Use an anchor in the ORIGINAL source. Quote one executable whole line in the line field. The line must change the behavior and must not simply copy the original or the failed edit. Prefer a small fix. Keep all six JSON keys and no others.",
+    "retry": "Work from the clean original. The failed patch is evidence, never a starting answer. Locate the first branch with the wrong behavior. Resolve the contrast between the failing and working cases. Implement the specific reviewed change when it is sound. Preserve any necessary fixes from the failed attempt, but produce a materially different implementation from that attempt. If the proposed line is wrong, correct it. Confirm mentally that the changed branch will execute and that the second case is preserved. Do not special-case the example. Do not include an unchanged block.\nBefore answering verify the exact line span, indentation and path for each edit, then merge adjacent edits and emit only the necessary changed lines.",
+    "checkout": "original",
+    "guard": "copies",
+    "format": "line",
+    "extra": "none",
+    "supply": "full",
+    "number": 24,
+    "title": "Emit one complete change per region",
+    "why": "Round 14 led on development with 95 versus 74 complete solves across 213 attempts. It produced 40 unchanged retries and 20 regressing retries versus 90 and 10 for fixed. Round 24 tests this change. Before answering verify the exact line span, indentation and path for each edit, then merge adjacent edits and emit only the necessary changed lines.",
+    "action": "minimal",
+    "parent": 14,
+    "component": "retry",
+    "rule": "Before answering verify the exact line span, indentation and path for each edit, then merge adjacent edits and emit only the necessary changed lines.",
+    "origin": "model",
+    "learning": "3b566b7b63dc6301bf0d8cb72596d01dccb0c9e719e2b82eab30e8bff950ebdd"
+  }
+}

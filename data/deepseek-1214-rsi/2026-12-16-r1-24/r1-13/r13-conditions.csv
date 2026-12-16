@@ -1,0 +1,7 @@
+split,strategy,issues,opening,retries,solved,recovered,unchanged,applied,valid,broken,regression_checks,target_miss,example_pass,neighbor_fails,neighbor_measured,n,inputs,outputs,generation_s,grading_s,combined_s
+validation,fixed,15,4,11,5,1,7,4,4,1,1,2,2,0,2,37,141970,8173,40.118,49.419,89.537
+validation,facts,15,4,11,5,1,8,3,3,0,0,2,1,0,1,37,136258,6225,33.817,42.488,76.306
+validation,checked,15,4,11,5,1,8,3,3,0,0,2,1,0,1,37,137477,6225,34.32,46.488,80.807
+final,fixed,56,17,39,20,3,24,12,11,3,8,5,4,1,11,134,555299,26122,146.572,298.799,445.371
+final,facts,56,17,39,21,4,20,17,16,4,12,8,6,2,13,134,543010,22134,133.001,316.623,449.624
+final,checked,56,17,39,22,5,20,15,14,3,8,6,8,1,12,134,547018,25138,145.755,319.181,464.936

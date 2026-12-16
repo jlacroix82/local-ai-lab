@@ -1,0 +1,7 @@
+split,arm,n,used,solved,percent,misses,retried,recovered,calls,broken,valid,overlaps,rescued,open_rescued,unchanged_tests,deadlines,metered_output,known_input,known_output,unmetered_calls,batch_seconds,cumulative_request_s
+validation,fixed,23,0,10,43.48,13,16,3,55,0,8,2,0,0,4,0,14052,261553,12625,2,154.481,525.282
+validation,memory,23,16,10,43.48,13,16,3,55,0,8,1,0,0,3,0,14387,273489,13733,1,188.024,526.513
+validation,selective,23,8,10,43.48,13,16,3,55,0,7,2,0,0,3,0,,262906,12656,2,,525.384
+final,fixed,89,0,20,22.47,69,74,5,237,8,34,23,1,1,13,0,55639,804454,48050,24,495.052,2605.682
+final,memory,89,74,19,21.35,70,74,4,237,8,31,22,1,1,14,0,54578,800287,46273,24,475.836,2596.339
+final,selective,89,30,19,21.35,70,74,4,237,8,34,21,1,1,13,0,,814744,48827,22,,2615.201

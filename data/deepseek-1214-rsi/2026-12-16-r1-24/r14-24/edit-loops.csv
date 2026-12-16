@@ -1,0 +1,3 @@
+stage,attempts,successful,normal,repetitions,deadlines,signals,repetition_signals,deadline_signals,normal_signals,valid_signals,successful_signals,estimate_s,model_s
+Development,3350,572,3085,6,0,6,6,0,0,0,0,28.627,4105.229
+Final,290,57,263,5,1,6,5,1,0,0,0,120.123,477.806

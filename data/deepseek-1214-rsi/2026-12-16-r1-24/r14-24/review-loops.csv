@@ -1,0 +1,4 @@
+period,reviews,natural,usable,repetition,deadlines,flags,flag_natural,flag_repetition,flag_deadline,flag_parsed,flag_then_solved,median_trigger_s,observed_model_s,estimated_reduction_s
+Exploratory,1534,1525,932,8,1,9,0,8,1,0,4,16.075,2106.52,141.077
+Later development,1816,1809,1102,4,3,6,0,4,2,0,5,16.241,2616.934,223.095
+Final issues,290,290,209,0,0,0,0,0,0,0,0,,349.058,0.0

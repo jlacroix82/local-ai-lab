@@ -1,0 +1,5 @@
+split,policy,total,first,correct,percent,misses,recovered,calls,measured_output_tokens,known_input_tokens,active_seconds,seconds_per_solve
+validation,fixed,27,4,9,33.33,23,5,73,15028,179311,126.77,14.09
+validation,memory,27,4,8,29.63,23,4,73,14966,182680,137.291,17.16
+final,fixed,104,20,31,29.81,84,11,272,78624,777477,485.527,15.66
+final,memory,104,20,29,27.88,84,9,272,78555,772658,482.25,16.63

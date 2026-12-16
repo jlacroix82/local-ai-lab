@@ -1,0 +1,19 @@
+run,round,stage,strategy,issues,attempts,opening,fixed,candidate,gained,lost,delta_pp,lower_pp,upper_pp,paired_p,linked_file_groups,file_lo,file_hi,file_p,greedy_opening,greedy_fixed,greedy_candidate,greedy_gains,greedy_losses,greedy_p
+r14-dev,14,dev,Show the failed edit and identify a new branch,71,213,58,74,95,24,3,9.8592,3.7559,16.9014,0.005310059,51,3.4632,17.2222,0.007324219,21,25,32,9,2,0.065429688
+r14-blind,14,blind,Show the failed edit and identify a new branch,10,30,9,9,9,0,0,0.0,0.0,0.0,1.0,9,0.0,0.0,1.0,3,3,3,0,0,1.0
+r15-dev,15,dev,Identify the boundary case to preserve,71,213,59,77,94,21,4,7.9812,2.8169,14.0845,0.008239746,51,2.7778,14.2157,0.012268066,21,25,30,6,1,0.125
+r15-blind,15,blind,Identify the boundary case to preserve,10,30,6,16,14,3,5,-6.6667,-30.0,13.3333,0.875,9,-30.5556,14.8148,0.875,2,5,5,1,1,1.0
+r16-dev,16,dev,Limit the change to affected inputs,71,213,60,79,95,21,5,7.5117,1.4085,14.0845,0.033935547,51,1.5385,14.7541,0.036132812,21,25,33,9,1,0.021484375
+r16-blind,16,blind,Limit the change to affected inputs,10,30,6,8,11,3,0,10.0,0.0,23.3333,0.5,6,0.0,33.3333,0.5,2,3,4,1,0,1.0
+r17-dev,17,dev,Find a different decision point,71,213,61,82,96,20,6,6.5728,0.0,13.615,0.081420898,51,0.4219,14.2857,0.075683594,21,25,32,8,1,0.0390625
+r17-blind,17,blind,Find a different decision point,10,30,9,11,11,1,1,0.0,0.0,0.0,1.0,8,0.0,0.0,1.0,3,4,4,0,0,1.0
+r18-dev,18,dev,Check the rest of the specification,71,213,60,81,96,21,6,7.0423,1.4085,13.1455,0.037658691,51,0.8889,13.6986,0.056640625,21,25,32,8,1,0.0390625
+r18-blind,18,blind,Check the rest of the specification,10,30,6,8,8,2,2,0.0,-10.0,10.0,1.0,7,-7.6923,10.0,1.0,2,3,3,1,1,1.0
+r19-dev,19,dev,Preserve the public contract,71,213,63,81,95,21,7,6.5728,0.4695,13.1455,0.058441162,51,0.939,12.6984,0.047119141,21,25,33,9,1,0.021484375
+r19-blind,19,blind,Preserve the public contract,10,30,0,5,2,0,3,-10.0,-20.0,0.0,0.25,5,-15.0,0.0,1.0,0,1,1,0,0,1.0
+r20-dev,20,dev,Exercise a second failing case mentally,71,213,61,78,96,21,3,8.4507,2.8169,14.554,0.006591797,51,3.0303,15.0,0.006591797,21,25,34,10,1,0.01171875
+r21-dev,21,dev,Keep the correction local,71,213,62,76,93,23,6,7.9812,2.8169,14.0845,0.010253906,51,3.0769,14.0845,0.0078125,21,25,32,9,2,0.065429688
+r22-dev,22,dev,Reject a repeated implementation,71,213,63,76,88,19,7,5.6338,-0.939,12.2066,0.136779785,51,-0.9804,12.5683,0.144165039,21,25,32,9,2,0.065429688
+r23-dev,23,dev,Check a general solution,71,213,60,78,97,24,5,8.9202,2.8169,15.9624,0.013816833,51,2.6042,15.7407,0.017730713,21,25,33,9,1,0.021484375
+r24-dev,24,dev,Emit one complete change per region,71,213,61,81,100,27,8,8.9202,2.3474,16.4319,0.020019531,51,2.5253,16.3934,0.017700195,21,25,33,9,1,0.021484375
+confirmation,24,holdout,Emit one complete change per region,60,180,35,58,69,22,11,6.1111,-2.2222,14.4444,0.205169678,29,-0.9524,13.9535,0.139160156,12,19,23,10,6,0.454498291

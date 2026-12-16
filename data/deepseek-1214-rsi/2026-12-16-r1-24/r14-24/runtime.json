@@ -1,0 +1,24 @@
+{
+  "dtype": "bfloat16",
+  "kv-cache-memory-bytes": "2147483648",
+  "max-model-len": "131072",
+  "max-num-batched-tokens": "8192",
+  "max-num-seqs": "128",
+  "runtime_image_counts": {
+    "sha256:8c7bd28e3f58c705fef8b70588fa7af972b687365026c8132c8d566dc7a41b9b": 5,
+    "sha256:d07538ce5f47dd7dbdf9f7ea534e34321ca30a2dbaabfadfde3fe1451f89711a": 3
+  },
+  "speculative-config": {
+    "adaptive_verification_row_cost": 0.02,
+    "attention_backend": "TILELANG",
+    "draft_sample_method": "greedy",
+    "draft_tensor_parallel_size": 8,
+    "enable_adaptive_verification": true,
+    "method": "dspark",
+    "num_speculative_tokens": 5,
+    "rejection_sample_method": "block"
+  },
+  "tensor-parallel-size": "8",
+  "vllm_revision": "19f2c20ed4d64ae22bd009ceacadd85e2a81e354",
+  "vllm_tree": "ed1bdb7a7684da33d403a055521ac0c4dd7ca670"
+}

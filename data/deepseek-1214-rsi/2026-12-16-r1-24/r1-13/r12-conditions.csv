@@ -1,0 +1,5 @@
+split,strategy,n,opening,unchanged_or_repeat,cosmetic,applied,newly_passing_examples,known_failing_examples,direct_repeats,failed_to_passed,unnecessary_change,matched_proposal,match_and_solve,graded_twice,newly_broken,checked_regressions_lost,copies,freed,freed_pass,solved,percent,misses,retried,recovered,calls,broken,valid,overlaps,rescued,open_rescued,unchanged_tests,deadlines,metered_output,known_input,known_output,unmetered_calls,batch_seconds,cumulative_request_s
+validation,fixed,19,5,8,1,5,2,13,5,2,0,1,1,4,0,1,0,0,0,7,36.84,12,14,2,47,1,5,6,0,0,1,0,9488,164175,7994,7,119.216,343.701
+validation,challenge,19,5,4,0,10,3,13,5,2,0,3,2,5,0,1,2,1,0,8,42.11,11,14,3,47,1,10,2,0,0,2,0,8111,183300,7216,3,136.955,330.586
+final,fixed,74,20,28,2,22,7,52,22,3,0,4,2,11,1,7,0,0,0,27,36.49,47,54,7,182,2,22,20,1,1,7,0,49797,835359,34625,22,591.59,2249.651
+final,challenge,74,20,14,3,36,8,52,22,2,0,15,4,18,2,10,28,5,0,27,36.49,47,54,7,182,3,35,13,1,1,13,0,41822,921399,34088,14,603.193,2170.767

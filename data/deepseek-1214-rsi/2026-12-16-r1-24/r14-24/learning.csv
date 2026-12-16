@@ -1,0 +1,12 @@
+round,based_on,change,component,decision,extra_solved,more_regressing_issues,score,selected
+14,13,Show the failed edit and identify a new branch,review and retry,initial experiment,21,10,11,0
+15,14,Identify the boundary case to preserve,review,model,17,12,5,0
+16,14,Limit the change to affected inputs,retry,model,16,8,8,0
+17,14,Find a different decision point,review,model,14,11,3,0
+18,14,Check the rest of the specification,review,model,15,12,3,0
+19,14,Preserve the public contract,retry,model,14,7,7,0
+20,14,Exercise a second failing case mentally,retry,model,18,8,10,0
+21,14,Keep the correction local,retry,model,17,13,4,0
+22,14,Reject a repeated implementation,retry,model,12,10,2,0
+23,14,Check a general solution,review,model,19,9,10,0
+24,14,Emit one complete change per region,retry,model,19,6,13,1

@@ -1,0 +1,7 @@
+run,arm,group,sample,flag,natural,solved,valid,finish,end_s,trigger_s,period
+confirmation,candidate,2,0,1,0,0,0,repetition,16.27984,10.25005,64
+confirmation,candidate,3,0,1,0,0,0,repetition,19.10757,12.58006,72
+confirmation,candidate,5,1,1,0,0,0,repetition,20.49074,15.06853,97
+confirmation,candidate,6,1,1,0,0,0,repetition,19.69848,13.7947,64
+confirmation,candidate,7,1,1,0,0,0,repetition,16.64231,9.18198,72
+confirmation,candidate,7,1,1,0,0,0,deadline,120.02956,12.85257,310

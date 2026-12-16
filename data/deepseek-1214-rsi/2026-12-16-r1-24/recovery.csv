@@ -1,0 +1,9 @@
+round,comparison,issues,first,misses,control_solves,tested_solves,control_rescues,tested_rescues,tested_only,control_only,delta_pp
+6,Recovery instructions,36,19,17,23,22,4,3,0,1,-2.7778
+7,Executable example,64,28,36,38,39,10,11,4,3,1.5625
+8,Schema-constrained review,85,27,58,39,40,12,13,3,2,1.1765
+9,Preserve or restart,112,12,100,30,30,18,18,0,0,0.0
+10,Verified lessons,104,20,84,31,29,11,9,1,3,-1.9231
+11,Selective lessons,89,15,74,20,19,5,4,0,1,-1.1236
+12,Behavior check,74,20,54,27,27,7,7,3,3,0.0
+13,Checked predictions,56,17,39,20,22,3,5,2,0,3.5714

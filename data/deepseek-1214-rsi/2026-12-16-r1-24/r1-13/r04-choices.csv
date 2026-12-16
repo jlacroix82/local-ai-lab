@@ -1,0 +1,13 @@
+history,generation,eligible,min_passed,max_passed,spread,fixed,revised,same_choice,both_scored,both_missed,informative_best
+a,1,2,11,12,1,5362d83be4,5362d83be4,1,12,0,1
+a,2,4,12,12,0,5362d83be4,5362d83be4,1,12,0,0
+a,3,5,10,12,2,5362d83be4,5362d83be4,1,10,2,0
+a,4,7,9,12,3,5362d83be4,5362d83be4,1,10,2,0
+b,1,3,11,11,0,bef3a9f58e,bef3a9f58e,1,11,0,0
+b,2,5,12,12,0,0851929fb6,bef3a9f58e,0,12,0,0
+b,3,6,11,12,1,0851929fb6,0851929fb6,1,11,1,0
+b,4,7,9,11,2,bef3a9f58e,bef3a9f58e,1,9,2,0
+c,1,2,10,11,1,bef3a9f58e,bef3a9f58e,1,11,0,1
+c,2,3,12,12,0,23154e3b16,23154e3b16,1,12,0,0
+c,3,5,11,12,1,23154e3b16,23154e3b16,1,11,1,0
+c,4,6,9,10,1,24a20e84b8,24a20e84b8,1,10,0,1

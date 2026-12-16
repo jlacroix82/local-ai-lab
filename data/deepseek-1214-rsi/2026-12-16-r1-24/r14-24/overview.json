@@ -1,0 +1,849 @@
+{
+ "date": "2026-12-16",
+ "model": "DeepSeek-V4.1-Flash-1214",
+ "revision": "8108c1f477ea07125394e8be834696f6f9b13cfe",
+ "profile": "v020",
+ "evaluator": "sha256:0076dffa60b76b7bf033c04d05e0cc69d46f2b8cd60aa2468827782afe9bc38f",
+ "screening": {
+  "screened": 303,
+  "qualified": 120,
+  "extra": 32,
+  "dropped": {
+   "incomplete checks": 108,
+   "edit constraints or source limit out of scope": 9,
+   "no suitable example": 50,
+   "incomplete receipt 137": 9,
+   "reference failed": 5,
+   "original mismatch": 2
+  },
+  "repos": {
+   "Fatal1ty/mashumaro": 3,
+   "hgrecco/pint": 2,
+   "joke2k/faker": 18,
+   "mahmoud/boltons": 3,
+   "marshmallow-code/apispec": 2,
+   "narwhals-dev/narwhals": 4,
+   "python-babel/babel": 2,
+   "sdispater/tomlkit": 1,
+   "sympy/sympy": 5,
+   "tefra/xsdata": 14,
+   "tobymao/sqlglot": 64,
+   "hynek/structlog": 1,
+   "marshmallow-code/marshmallow": 1
+  },
+  "excluded": 1343,
+  "dev": 71,
+  "holdout": 60
+ },
+ "first": 14,
+ "last": 24,
+ "count": 11,
+ "selection": 24,
+ "hours_before_confirmation": 8.4714,
+ "confirmation": {
+  "all": {
+   "n": 180,
+   "issues": 60,
+   "first": 35,
+   "fixed": 58,
+   "candidate": 69,
+   "wins": 22,
+   "losses": 11,
+   "delta_pp": 6.1111,
+   "by_issue": {
+    "groups": 60,
+    "better": 11,
+    "worse": 6,
+    "same": 43,
+    "lo": -2.2222,
+    "hi": 14.4444,
+    "p": 0.205169678
+   },
+   "by_file": {
+    "groups": 29,
+    "better": 8,
+    "worse": 4,
+    "same": 17,
+    "lo": -0.9524,
+    "hi": 13.9535,
+    "p": 0.139160156
+   }
+  },
+  "greedy": {
+   "n": 60,
+   "issues": 60,
+   "first": 12,
+   "fixed": 19,
+   "candidate": 23,
+   "wins": 10,
+   "losses": 6,
+   "delta_pp": 6.6667,
+   "by_issue": {
+    "groups": 60,
+    "better": 10,
+    "worse": 6,
+    "same": 44,
+    "lo": -6.6667,
+    "hi": 20.0,
+    "p": 0.454498291
+   },
+   "by_file": {
+    "groups": 29,
+    "better": 9,
+    "worse": 5,
+    "same": 15,
+    "lo": -7.6923,
+    "hi": 21.0526,
+    "p": 0.423950195
+   }
+  },
+  "samples": {
+   "0": {
+    "n": 60,
+    "first": 12,
+    "fixed": 19,
+    "candidate": 23,
+    "wins": 10,
+    "losses": 6
+   },
+   "1": {
+    "n": 60,
+    "first": 12,
+    "fixed": 21,
+    "candidate": 24,
+    "wins": 5,
+    "losses": 2
+   },
+   "2": {
+    "n": 60,
+    "first": 11,
+    "fixed": 18,
+    "candidate": 22,
+    "wins": 7,
+    "losses": 3
+   }
+  },
+  "projects": {
+   "apispec": {
+    "n": 3,
+    "first": 2,
+    "fixed": 3,
+    "candidate": 2,
+    "wins": 0,
+    "losses": 1
+   },
+   "babel": {
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "boltons": {
+    "n": 6,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "faker": {
+    "n": 27,
+    "first": 8,
+    "fixed": 12,
+    "candidate": 17,
+    "wins": 6,
+    "losses": 1
+   },
+   "mashumaro": {
+    "n": 6,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "narwhals": {
+    "n": 6,
+    "first": 0,
+    "fixed": 4,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 1
+   },
+   "pint": {
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "sqlglot": {
+    "n": 96,
+    "first": 13,
+    "fixed": 20,
+    "candidate": 29,
+    "wins": 13,
+    "losses": 4
+   },
+   "sympy": {
+    "n": 6,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   "tomlkit": {
+    "n": 3,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   "xsdata": {
+    "n": 21,
+    "first": 0,
+    "fixed": 7,
+    "candidate": 6,
+    "wins": 3,
+    "losses": 4
+   }
+  },
+  "billed": {
+   "fixed": {
+    "retries": 145,
+    "applied": 69,
+    "valid": 69,
+    "solved": 23,
+    "visible_only": 11,
+    "unavailable": 48,
+    "unchanged": 70,
+    "exact_repeat": 22,
+    "invalid_edit": 6,
+    "ungraded": 0,
+    "missed_target": 45,
+    "matched": 5,
+    "matched_win": 4,
+    "regressions": 11,
+    "broken": 41,
+    "regression_issues": 6,
+    "copied": 0,
+    "actions": {
+     "restart": 86,
+     "revise": 59
+    },
+    "finishes": {
+     "stop": 424,
+     "halt": 46
+    },
+    "n": 470,
+    "inputs": 2006330,
+    "meter": 106494,
+    "native": 83729,
+    "complete": 424,
+    "generation_s": 568.8431,
+    "grading_s": 230.7761,
+    "cache_hits": 0.0,
+    "preemptions": 0.0
+   },
+   "candidate": {
+    "retries": 145,
+    "applied": 110,
+    "valid": 108,
+    "solved": 34,
+    "visible_only": 8,
+    "unavailable": 33,
+    "unchanged": 24,
+    "exact_repeat": 7,
+    "invalid_edit": 11,
+    "ungraded": 2,
+    "missed_target": 74,
+    "matched": 60,
+    "matched_win": 16,
+    "regressions": 16,
+    "broken": 28,
+    "regression_issues": 10,
+    "copied": 909,
+    "actions": {
+     "restart": 145
+    },
+    "finishes": {
+     "stop": 439,
+     "halt": 25,
+     "repetition": 5,
+     "deadline": 1
+    },
+    "n": 470,
+    "inputs": 2106926,
+    "meter": 150609,
+    "native": 98835,
+    "complete": 444,
+    "generation_s": 683.9052,
+    "grading_s": 342.932,
+    "cache_hits": 0.0,
+    "preemptions": 0.0
+   }
+  },
+  "physical": {
+   "n": 760,
+   "inputs": 3500797,
+   "meter": 213450,
+   "native": 151559,
+   "complete": 713,
+   "generation_s": 1039.8061,
+   "grading_s": 431.0149,
+   "cache_hits": 0.0,
+   "preemptions": 0.0
+  },
+  "stops": {
+   "stop": 708,
+   "halt": 46,
+   "repetition": 5,
+   "deadline": 1
+  },
+  "round": 24,
+  "panel": "holdout",
+  "title": "Emit one complete change per region",
+  "plan": "f26501d5be23824aceaaee62287c0a9d02a27794b4a789fe8a90d22792a99d05"
+ },
+ "confirmation_analysis": {
+  "projects": [
+   {
+    "group": "tobymao/sqlglot",
+    "issues": 32,
+    "n": 96,
+    "first": 13,
+    "fixed": 20,
+    "candidate": 29,
+    "wins": 13,
+    "losses": 4
+   },
+   {
+    "group": "joke2k/faker",
+    "issues": 9,
+    "n": 27,
+    "first": 8,
+    "fixed": 12,
+    "candidate": 17,
+    "wins": 6,
+    "losses": 1
+   },
+   {
+    "group": "tefra/xsdata",
+    "issues": 7,
+    "n": 21,
+    "first": 0,
+    "fixed": 7,
+    "candidate": 6,
+    "wins": 3,
+    "losses": 4
+   },
+   {
+    "group": "Fatal1ty/mashumaro",
+    "issues": 2,
+    "n": 6,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   {
+    "group": "mahmoud/boltons",
+    "issues": 2,
+    "n": 6,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   {
+    "group": "narwhals-dev/narwhals",
+    "issues": 2,
+    "n": 6,
+    "first": 0,
+    "fixed": 4,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 1
+   },
+   {
+    "group": "sympy/sympy",
+    "issues": 2,
+    "n": 6,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   {
+    "group": "hgrecco/pint",
+    "issues": 1,
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   {
+    "group": "marshmallow-code/apispec",
+    "issues": 1,
+    "n": 3,
+    "first": 2,
+    "fixed": 3,
+    "candidate": 2,
+    "wins": 0,
+    "losses": 1
+   },
+   {
+    "group": "python-babel/babel",
+    "issues": 1,
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   {
+    "group": "sdispater/tomlkit",
+    "issues": 1,
+    "n": 3,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   }
+  ],
+  "largest": "tobymao/sqlglot",
+  "concentration": 32,
+  "by_repo": {
+   "groups": 11,
+   "better": 2,
+   "worse": 3,
+   "same": 6,
+   "lo": -6.6667,
+   "hi": 10.6667,
+   "p": 0.5
+  },
+  "by_test_or_prod": {
+   "groups": 24,
+   "better": 7,
+   "worse": 4,
+   "same": 13,
+   "lo": -2.381,
+   "hi": 12.9032,
+   "p": 0.229492188
+  },
+  "sensitivity": [
+   {
+    "group": "Full confirmation",
+    "issues": 60,
+    "n": 180,
+    "first": 35,
+    "fixed": 58,
+    "candidate": 69,
+    "wins": 22,
+    "losses": 11
+   },
+   {
+    "group": "Outside largest project",
+    "issues": 28,
+    "n": 84,
+    "first": 22,
+    "fixed": 38,
+    "candidate": 40,
+    "wins": 9,
+    "losses": 7
+   },
+   {
+    "group": "No production path shared with development or blind checks",
+    "issues": 25,
+    "n": 75,
+    "first": 16,
+    "fixed": 32,
+    "candidate": 37,
+    "wins": 11,
+    "losses": 6
+   },
+   {
+    "group": "Base grader dependencies",
+    "issues": 48,
+    "n": 144,
+    "first": 27,
+    "fixed": 39,
+    "candidate": 50,
+    "wins": 18,
+    "losses": 7
+   },
+   {
+    "group": "Additional grader dependencies",
+    "issues": 12,
+    "n": 36,
+    "first": 8,
+    "fixed": 19,
+    "candidate": 19,
+    "wins": 4,
+    "losses": 4
+   }
+  ],
+  "consistency": {
+   "first": [
+    47,
+    1,
+    2,
+    10
+   ],
+   "fixed": [
+    37,
+    4,
+    3,
+    16
+   ],
+   "candidate": [
+    30,
+    7,
+    7,
+    16
+   ]
+  },
+  "change": {
+   "new_regression_issues": 8,
+   "avoided_regression_issues": 4
+  },
+  "thresholds": {
+   "greedy_positive": true,
+   "pooled_positive": true,
+   "issue_lower_positive": false,
+   "file_lower_positive": false,
+   "issue_p_below_05": false,
+   "file_p_below_05": false,
+   "regressing_issues_no_increase": false,
+   "failed_existing_checks_no_increase": true
+  },
+  "eligible_for_review": false
+ },
+ "blind_mixed_strategies": {
+  "all": {
+   "n": 180,
+   "issues": 60,
+   "first": 36,
+   "fixed": 57,
+   "candidate": 55,
+   "wins": 9,
+   "losses": 11,
+   "delta_pp": -1.1111,
+   "by_issue": {
+    "groups": 60,
+    "better": 5,
+    "worse": 6,
+    "same": 49,
+    "lo": -6.6667,
+    "hi": 3.8889,
+    "p": 0.841796875
+   },
+   "by_file": {
+    "groups": 30,
+    "better": 2,
+    "worse": 2,
+    "same": 26,
+    "lo": -6.6667,
+    "hi": 5.5556,
+    "p": 0.875
+   }
+  },
+  "greedy": {
+   "n": 60,
+   "issues": 60,
+   "first": 12,
+   "fixed": 19,
+   "candidate": 20,
+   "wins": 3,
+   "losses": 2,
+   "delta_pp": 1.6667,
+   "by_issue": {
+    "groups": 60,
+    "better": 3,
+    "worse": 2,
+    "same": 55,
+    "lo": -5.0,
+    "hi": 10.0,
+    "p": 1.0
+   },
+   "by_file": {
+    "groups": 30,
+    "better": 2,
+    "worse": 1,
+    "same": 27,
+    "lo": -6.6667,
+    "hi": 6.6667,
+    "p": 1.0
+   }
+  },
+  "samples": {
+   "0": {
+    "n": 60,
+    "first": 12,
+    "fixed": 19,
+    "candidate": 20,
+    "wins": 3,
+    "losses": 2
+   },
+   "1": {
+    "n": 60,
+    "first": 12,
+    "fixed": 18,
+    "candidate": 19,
+    "wins": 4,
+    "losses": 3
+   },
+   "2": {
+    "n": 60,
+    "first": 12,
+    "fixed": 20,
+    "candidate": 16,
+    "wins": 2,
+    "losses": 6
+   }
+  },
+  "projects": {
+   "apispec": {
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "babel": {
+    "n": 3,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   "boltons": {
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "faker": {
+    "n": 27,
+    "first": 12,
+    "fixed": 15,
+    "candidate": 16,
+    "wins": 2,
+    "losses": 1
+   },
+   "marshmallow": {
+    "n": 3,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   "mashumaro": {
+    "n": 3,
+    "first": 3,
+    "fixed": 3,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 0
+   },
+   "narwhals": {
+    "n": 6,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   "pint": {
+    "n": 3,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 0,
+    "wins": 0,
+    "losses": 0
+   },
+   "sqlglot": {
+    "n": 96,
+    "first": 12,
+    "fixed": 25,
+    "candidate": 23,
+    "wins": 4,
+    "losses": 6
+   },
+   "structlog": {
+    "n": 3,
+    "first": 0,
+    "fixed": 0,
+    "candidate": 2,
+    "wins": 2,
+    "losses": 0
+   },
+   "sympy": {
+    "n": 9,
+    "first": 0,
+    "fixed": 2,
+    "candidate": 2,
+    "wins": 1,
+    "losses": 1
+   },
+   "xsdata": {
+    "n": 21,
+    "first": 3,
+    "fixed": 6,
+    "candidate": 3,
+    "wins": 0,
+    "losses": 3
+   }
+  },
+  "billed": {
+   "fixed": {
+    "retries": 144,
+    "applied": 68,
+    "valid": 67,
+    "solved": 21,
+    "visible_only": 9,
+    "unavailable": 31,
+    "unchanged": 59,
+    "exact_repeat": 31,
+    "invalid_edit": 17,
+    "ungraded": 1,
+    "missed_target": 43,
+    "matched": 13,
+    "matched_win": 8,
+    "regressions": 8,
+    "broken": 46,
+    "regression_issues": 5,
+    "copied": 0,
+    "actions": {
+     "revise": 72,
+     "restart": 72
+    },
+    "finishes": {
+     "stop": 403,
+     "halt": 65
+    },
+    "n": 468,
+    "inputs": 2094853,
+    "meter": 103386,
+    "native": 84483,
+    "complete": 403,
+    "generation_s": 578.038,
+    "grading_s": 250.0464,
+    "cache_hits": 0.0,
+    "preemptions": 0.0
+   },
+   "candidate": {
+    "retries": 144,
+    "applied": 100,
+    "valid": 99,
+    "solved": 19,
+    "visible_only": 11,
+    "unavailable": 42,
+    "unchanged": 30,
+    "exact_repeat": 11,
+    "invalid_edit": 14,
+    "ungraded": 1,
+    "missed_target": 76,
+    "matched": 37,
+    "matched_win": 8,
+    "regressions": 16,
+    "broken": 72,
+    "regression_issues": 9,
+    "copied": 17,
+    "actions": {
+     "restart": 144
+    },
+    "finishes": {
+     "stop": 420,
+     "halt": 48
+    },
+    "n": 468,
+    "inputs": 2194304,
+    "meter": 102849,
+    "native": 88375,
+    "complete": 420,
+    "generation_s": 591.6442,
+    "grading_s": 274.3959,
+    "cache_hits": 0.0,
+    "preemptions": 0.0
+   }
+  },
+  "physical": {
+   "n": 756,
+   "inputs": 3656142,
+   "meter": 164683,
+   "native": 141249,
+   "complete": 676,
+   "generation_s": 968.4305,
+   "grading_s": 415.1964,
+   "cache_hits": 0.0,
+   "preemptions": 0.0
+  },
+  "stops": {
+   "stop": 676,
+   "halt": 80
+  }
+ },
+ "measured": {
+  "n": 10559,
+  "inputs": 46617851,
+  "meter": 2447995,
+  "native": 1979494,
+  "complete": 9768,
+  "generation_s": 13168.7735,
+  "grading_s": 16439.6469,
+  "cache_hits": 0.0,
+  "preemptions": 0.0
+ },
+ "design_calls": {
+  "n": 10,
+  "inputs": 13415,
+  "meter": 630,
+  "generation_s": 8.4702
+ },
+ "complete_duration_h": 8.8963,
+ "stop_counts": {
+  "stop": 9745,
+  "halt": 786,
+  "repetition": 23,
+  "deadline": 5
+ },
+ "confirmation_duration_s": 1513.9,
+ "planned_control": "One common opening and one review plus one retry after a miss. Temperature 0 once and 0.3 twice, top p 1, thinking off. Same seeds within a pair.",
+ "health": {
+  "ranks": 8,
+  "min_gib": 11.780727,
+  "max_gpu": 61,
+  "max_board": 65.1,
+  "max_mhz": 1989,
+  "swap_out_pages": 0,
+  "oom": 0,
+  "active_ports": 16,
+  "cq_errors": 0,
+  "out_of_buffer": 0,
+  "packet_seq_err": 26025907,
+  "max_gap_s": 1.2062,
+  "samples": 233370
+ },
+ "hermes_checks": 2,
+ "verified_single_saves": 2,
+ "frozen_design": "6d3294d5816890ad4f2c305c1e25067cef9bfd0327f0be80f4326ced88ac3a53",
+ "raw_confirmation_commitment": "d9902cc3958810dda5144ae2089c974a48bcc5ea631ac2b6ff7fd3b822e561b7"
+}

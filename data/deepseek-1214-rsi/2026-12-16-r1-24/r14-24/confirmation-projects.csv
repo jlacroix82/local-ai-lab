@@ -1,0 +1,12 @@
+group,issues,n,first,fixed,candidate,wins,losses
+tobymao/sqlglot,32,96,13,20,29,13,4
+joke2k/faker,9,27,8,12,17,6,1
+tefra/xsdata,7,21,0,7,6,3,4
+Fatal1ty/mashumaro,2,6,3,3,3,0,0
+mahmoud/boltons,2,6,3,3,3,0,0
+narwhals-dev/narwhals,2,6,0,4,3,0,1
+sympy/sympy,2,6,0,0,0,0,0
+hgrecco/pint,1,3,3,3,3,0,0
+marshmallow-code/apispec,1,3,2,3,2,0,1
+python-babel/babel,1,3,3,3,3,0,0
+sdispater/tomlkit,1,3,0,0,0,0,0

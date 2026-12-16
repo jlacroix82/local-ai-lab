@@ -1,0 +1,25 @@
+# DeepSeek V4.1 Flash 1214 · Rounds 1–24
+
+[Lab Note 17](../../../notes/17-deepseek-1214-rsi.md) · December 15–16, 2026 · Recount the released numbers with `python3 verify.py` from this folder. Only Python's standard library is required. The check reads local files and makes no model calls.
+
+## Start here
+
+- [rounds.csv](rounds.csv) contains 50 comparisons from 24 rounds. A row represents one comparison on one set. A blank starting score means it does not apply. Trials are per strategy. The queue row counts a single 164-job set, repeated four times per strategy. The separate microbenchmark has its own file.
+- [issues.csv](issues.csv) has one anonymous key per project and historical issue number, across tuning, validation, blind checks and final tests. The 869 keys cover 17 projects. This count excludes standalone programming exercises, filtered candidates and synthetic probes. The 71 D keys first appeared in Round 13. They appear again in every late development round. B keys are blind checks. H keys belong to the final test. Early task codes starting with T are local to that round.
+- [recovery.csv](recovery.csv) has one matched final comparison per round for R6–13, each issue counted once. R7 uses executable examples, R8 uses constrained reviews, R11 uses selective memory and R13 uses checked predictions. The local controls and procedures changed. The combined count describes these eight comparisons. It cannot estimate a single fixed treatment effect. Parallel contrasts are in rounds.csv.
+- Starting scores in R2–5 come from separate reference runs. Starting scores from R6 onward are shared first answers. The control and tested columns include initial successes. A rescue is a passing retry after a miss. A unique win is a solve on one side only. The difference in percentage points is 100 times the difference in pass counts divided by trials. No row treats an incomplete grade as a success.
+
+## What the downloads contain
+
+| Files | Unit and caveats |
+| --- | --- |
+| [R1 kernel](r1-13/r01-kernel.csv), [per run](r1-13/r01-kernel-runs.csv), [queue](r1-13/r01-queue.csv) | Microseconds on an isolated GB10, then seconds on the live cluster using unchanged device code. Use draft128 and v2 for the 128 × 6 example. Pair adjacent queue waves, then take the median of the four percentage changes. |
+| [R2–5 jobs](r1-13/r02-r05-jobs.csv), [restore](r1-13/r03-restore.csv), [choices](r1-13/r04-choices.csv), [decisions](r1-13/r04-decisions.csv) | Job outcomes, reported tokens, development decisions and checkpoint replays. The same task can appear under multiple prompts. The [earlier R5 packet](../2026-12-15-r5/) has the judge rules, intervals and replay details. |
+| [R2–13 pairs](r1-13/paired.csv), [R6–13 calls](r1-13/r06-r13-calls.csv) | One item per comparison, then individual model calls including guard stops. Blanks indicate missing usage or an inapplicable field. Streaming times are in seconds. Shared calls, repeated contrasts and fresh calls have different denominators. The R8–13 condition files retain each experiment's own counters. |
+| [Late scores](r14-24/scores.csv), [attempts](r14-24/attempts.csv), [samples](r14-24/samples.csv), [procedures](r14-24/procedures.csv) | 2,703 paired rows. Each key combines run, anonymous issue and setting. Sample 0 is greedy, 1 and 2 use temperature 0.3. Graded retries have complete check records. A missing grade earns no pass. A missing broken-check count is unknown. Meter includes interrupted output. Shared openings count in each strategy's cost. |
+| [Learning](r14-24/learning.csv), [instructions](r14-24/instructions.json), [runtime](r14-24/runtime.json), [overview](r14-24/overview.json) | Changes, selection, fixed and tested directions, serving identities and campaign totals for R14–24. The instructions omit task inputs. Design requests are separate from scored requests. |
+| [Groups](r14-24/final-groups.csv), [projects](r14-24/confirmation-projects.csv), [sensitivity](r14-24/sensitivity.csv) | Anonymous grouping order for the paired bootstrap. Issues touching the same production file in the same project are linked transitively. Sensitivity subsets can overlap. |
+| [Resources](r14-24/resources.csv), [stage times](r14-24/time-breakdown.csv), [drafts](r14-24/drafts.csv), [draft batches](r14-24/draft-batches.csv) | Per-panel counters and grouped timings. Columns v1–v16 and a1–a16 count verified and accepted tokens by position. Some breakdowns overlap. Tokens accepted beyond the five configured draft positions can reflect other mechanisms. |
+| [Reviews](r14-24/review-loops.csv), [edits](r14-24/edit-loops.csv), [flagged edits](r14-24/flagged-final-edits.csv) | Offline repetition diagnostics. Estimated time saved assumes other stream timings stay unchanged. No live cancellation benefit was measured. |
+
+The CSVs and verifier let readers check the arithmetic. They omit prompts containing issue excerpts, raw generated code, model traces, addresses and machine logs. The historical grader ran selected checks against localized patches. No claim of an official leaderboard score or full independent rerun is intended.

@@ -1,0 +1,870 @@
+issue,project,first_round,first_split,also_used_for_r14_24_development,source
+E05-001,sympy,5,dev,0,SWE-bench Verified
+E05-002,sympy,5,dev,0,SWE-bench Verified
+E05-003,sympy,5,dev,0,SWE-bench Verified
+E05-004,sympy,5,dev,0,SWE-bench Verified
+E05-005,sympy,5,dev,0,SWE-bench Verified
+E05-006,sympy,5,dev,0,SWE-bench Verified
+E05-007,sympy,5,dev,0,SWE-bench Verified
+E05-008,sympy,5,dev,0,SWE-bench Verified
+E05-009,sympy,5,dev,0,SWE-bench Verified
+E05-010,sympy,5,dev,0,SWE-bench Verified
+E05-011,sympy,5,blind,0,SWE-bench Verified
+E05-012,sympy,5,blind,0,SWE-bench Verified
+E05-013,sympy,5,blind,0,SWE-bench Verified
+E05-014,sympy,5,blind,0,SWE-bench Verified
+E05-015,sympy,5,blind,0,SWE-bench Verified
+E05-016,sympy,5,blind,0,SWE-bench Verified
+E05-017,sympy,5,blind,0,SWE-bench Verified
+E05-018,sympy,5,blind,0,SWE-bench Verified
+E05-019,sympy,5,blind,0,SWE-bench Verified
+E05-020,sympy,5,blind,0,SWE-bench Verified
+E05-021,sympy,5,blind,0,SWE-bench Verified
+E05-022,sympy,5,blind,0,SWE-bench Verified
+E05-023,sympy,5,blind,0,SWE-bench Verified
+E05-024,sympy,5,blind,0,SWE-bench Verified
+E05-025,sympy,5,blind,0,SWE-bench Verified
+E05-026,sympy,5,blind,0,SWE-bench Verified
+E05-027,sympy,5,final,0,SWE-bench Verified
+E05-028,sympy,5,final,0,SWE-bench Verified
+E05-029,sympy,5,final,0,SWE-bench Verified
+E05-030,sympy,5,final,0,SWE-bench Verified
+E05-031,sympy,5,final,0,SWE-bench Verified
+E05-032,sympy,5,final,0,SWE-bench Verified
+E05-033,sympy,5,final,0,SWE-bench Verified
+E05-034,sympy,5,final,0,SWE-bench Verified
+E05-035,sympy,5,final,0,SWE-bench Verified
+E05-036,sympy,5,final,0,SWE-bench Verified
+E05-037,sympy,5,final,0,SWE-bench Verified
+E05-038,sympy,5,final,0,SWE-bench Verified
+E05-039,sympy,5,final,0,SWE-bench Verified
+E05-040,sympy,5,final,0,SWE-bench Verified
+E05-041,sympy,5,final,0,SWE-bench Verified
+E05-042,sympy,5,final,0,SWE-bench Verified
+E05-043,sympy,5,final,0,SWE-bench Verified
+E05-044,sympy,5,final,0,SWE-bench Verified
+E05-045,sympy,5,final,0,SWE-bench Verified
+E06-046,django,6,final,0,SWE-bench Verified
+E06-047,django,6,final,0,SWE-bench Verified
+E06-048,django,6,final,0,SWE-bench Verified
+E06-049,sphinx,6,final,0,SWE-bench Verified
+E06-050,flask,6,final,0,SWE-bench Verified
+E06-051,django,6,final,0,SWE-bench Verified
+E06-052,django,6,final,0,SWE-bench Verified
+E06-053,django,6,final,0,SWE-bench Verified
+E06-054,django,6,final,0,SWE-bench Verified
+E06-055,django,6,final,0,SWE-bench Verified
+E06-056,sphinx,6,final,0,SWE-bench Verified
+E06-057,django,6,final,0,SWE-bench Verified
+E06-058,sphinx,6,final,0,SWE-bench Verified
+E06-059,django,6,final,0,SWE-bench Verified
+E06-060,sphinx,6,final,0,SWE-bench Verified
+E06-061,django,6,final,0,SWE-bench Verified
+E06-062,sphinx,6,final,0,SWE-bench Verified
+E06-063,sphinx,6,final,0,SWE-bench Verified
+E06-064,django,6,final,0,SWE-bench Verified
+E06-065,django,6,final,0,SWE-bench Verified
+E06-066,django,6,final,0,SWE-bench Verified
+E06-067,sphinx,6,final,0,SWE-bench Verified
+E06-068,django,6,final,0,SWE-bench Verified
+E06-069,django,6,final,0,SWE-bench Verified
+E06-070,sphinx,6,final,0,SWE-bench Verified
+E06-071,django,6,final,0,SWE-bench Verified
+E06-072,django,6,final,0,SWE-bench Verified
+E06-073,django,6,final,0,SWE-bench Verified
+E06-074,django,6,final,0,SWE-bench Verified
+E06-075,django,6,final,0,SWE-bench Verified
+E06-076,django,6,final,0,SWE-bench Verified
+E06-077,django,6,final,0,SWE-bench Verified
+E06-078,django,6,final,0,SWE-bench Verified
+E06-079,django,6,final,0,SWE-bench Verified
+E06-080,django,6,final,0,SWE-bench Verified
+E06-081,django,6,final,0,SWE-bench Verified
+E07-082,django,7,final,0,SWE-bench Verified
+E07-083,django,7,final,0,SWE-bench Verified
+E07-084,sphinx,7,final,0,SWE-bench Verified
+E07-085,django,7,final,0,SWE-bench Verified
+E07-086,django,7,final,0,SWE-bench Verified
+E07-087,django,7,final,0,SWE-bench Verified
+E07-088,django,7,final,0,SWE-bench Verified
+E07-089,django,7,final,0,SWE-bench Verified
+E07-090,django,7,final,0,SWE-bench Verified
+E07-091,django,7,final,0,SWE-bench Verified
+E07-092,django,7,final,0,SWE-bench Verified
+E07-093,django,7,final,0,SWE-bench Verified
+E07-094,django,7,final,0,SWE-bench Verified
+E07-095,django,7,final,0,SWE-bench Verified
+E07-096,django,7,final,0,SWE-bench Verified
+E07-097,django,7,final,0,SWE-bench Verified
+E07-098,django,7,final,0,SWE-bench Verified
+E07-099,django,7,final,0,SWE-bench Verified
+E07-100,django,7,final,0,SWE-bench Verified
+E07-101,django,7,final,0,SWE-bench Verified
+E07-102,django,7,final,0,SWE-bench Verified
+E07-103,django,7,final,0,SWE-bench Verified
+E07-104,django,7,final,0,SWE-bench Verified
+E07-105,django,7,final,0,SWE-bench Verified
+E07-106,django,7,final,0,SWE-bench Verified
+E07-107,django,7,final,0,SWE-bench Verified
+E07-108,django,7,final,0,SWE-bench Verified
+E07-109,django,7,final,0,SWE-bench Verified
+E07-110,django,7,final,0,SWE-bench Verified
+E07-111,django,7,final,0,SWE-bench Verified
+E07-112,django,7,final,0,SWE-bench Verified
+E07-113,django,7,final,0,SWE-bench Verified
+E07-114,django,7,final,0,SWE-bench Verified
+E07-115,django,7,final,0,SWE-bench Verified
+E07-116,django,7,final,0,SWE-bench Verified
+E07-117,django,7,final,0,SWE-bench Verified
+E07-118,django,7,final,0,SWE-bench Verified
+E07-119,sphinx,7,final,0,SWE-bench Verified
+E07-120,django,7,final,0,SWE-bench Verified
+E07-121,django,7,final,0,SWE-bench Verified
+E07-122,django,7,final,0,SWE-bench Verified
+E07-123,django,7,final,0,SWE-bench Verified
+E07-124,django,7,final,0,SWE-bench Verified
+E07-125,sphinx,7,final,0,SWE-bench Verified
+E07-126,django,7,final,0,SWE-bench Verified
+E07-127,django,7,final,0,SWE-bench Verified
+E07-128,django,7,final,0,SWE-bench Verified
+E07-129,django,7,final,0,SWE-bench Verified
+E07-130,django,7,final,0,SWE-bench Verified
+E07-131,django,7,final,0,SWE-bench Verified
+E07-132,django,7,final,0,SWE-bench Verified
+E07-133,django,7,final,0,SWE-bench Verified
+E07-134,django,7,final,0,SWE-bench Verified
+E07-135,django,7,final,0,SWE-bench Verified
+E07-136,django,7,final,0,SWE-bench Verified
+E07-137,django,7,final,0,SWE-bench Verified
+E07-138,sphinx,7,final,0,SWE-bench Verified
+E07-139,django,7,final,0,SWE-bench Verified
+E07-140,django,7,final,0,SWE-bench Verified
+E07-141,django,7,final,0,SWE-bench Verified
+E07-142,django,7,final,0,SWE-bench Verified
+E07-143,django,7,final,0,SWE-bench Verified
+E07-144,django,7,final,0,SWE-bench Verified
+E07-145,django,7,final,0,SWE-bench Verified
+E08-146,django,8,final,0,SWE-bench Lite
+E08-147,sympy,8,final,0,SWE-bench Lite
+E08-148,django,8,final,0,SWE-bench Verified
+E08-149,django,8,final,0,SWE-bench Verified
+E08-150,sympy,8,final,0,SWE-bench Lite
+E08-151,django,8,final,0,SWE-bench Lite
+E08-152,sympy,8,final,0,SWE-bench Lite
+E08-153,django,8,final,0,SWE-bench Lite
+E08-154,django,8,final,0,SWE-bench Lite
+E08-155,django,8,final,0,SWE-bench Verified
+E08-156,django,8,final,0,SWE-bench Lite
+E08-157,django,8,final,0,SWE-bench Lite
+E08-158,sympy,8,final,0,SWE-bench Lite
+E08-159,sympy,8,final,0,SWE-bench Lite
+E08-160,django,8,final,0,SWE-bench Lite
+E08-161,django,8,final,0,SWE-bench Lite
+E08-162,django,8,final,0,SWE-bench Lite
+E08-163,django,8,final,0,SWE-bench Verified
+E08-164,django,8,final,0,SWE-bench Verified
+E08-165,django,8,final,0,SWE-bench Lite
+E08-166,django,8,final,0,SWE-bench Lite
+E08-167,django,8,final,0,SWE-bench Lite
+E08-168,django,8,final,0,SWE-bench Lite
+E08-169,sympy,8,final,0,SWE-bench Lite
+E08-170,django,8,final,0,SWE-bench Lite
+E08-171,django,8,final,0,SWE-bench Verified
+E08-172,django,8,final,0,SWE-bench Lite
+E08-173,django,8,final,0,SWE-bench Lite
+E08-174,django,8,final,0,SWE-bench Verified
+E08-175,sphinx,8,final,0,SWE-bench Lite
+E08-176,django,8,final,0,SWE-bench Lite
+E08-177,sympy,8,final,0,SWE-bench Lite
+E08-178,django,8,final,0,SWE-bench Lite
+E08-179,sympy,8,final,0,SWE-bench Lite
+E08-180,django,8,final,0,SWE-bench Lite
+E08-181,django,8,final,0,SWE-bench Lite
+E08-182,django,8,final,0,SWE-bench Verified
+E08-183,sphinx,8,final,0,SWE-bench Lite
+E08-184,sphinx,8,final,0,SWE-bench Lite
+E08-185,django,8,final,0,SWE-bench Lite
+E08-186,django,8,final,0,SWE-bench Lite
+E08-187,django,8,final,0,SWE-bench Verified
+E08-188,sympy,8,final,0,SWE-bench Lite
+E08-189,sympy,8,final,0,SWE-bench Lite
+E08-190,django,8,final,0,SWE-bench Verified
+E08-191,django,8,final,0,SWE-bench Lite
+E08-192,sympy,8,final,0,SWE-bench Lite
+E08-193,django,8,final,0,SWE-bench Lite
+E08-194,django,8,final,0,SWE-bench Lite
+E08-195,sympy,8,final,0,SWE-bench Lite
+E08-196,sphinx,8,final,0,SWE-bench Lite
+E08-197,sympy,8,final,0,SWE-bench Lite
+E08-198,sympy,8,final,0,SWE-bench Lite
+E08-199,django,8,final,0,SWE-bench Verified
+E08-200,django,8,final,0,SWE-bench Verified
+E08-201,django,8,final,0,SWE-bench Lite
+E08-202,django,8,final,0,SWE-bench Verified
+E08-203,sympy,8,final,0,SWE-bench Lite
+E08-204,django,8,final,0,SWE-bench Lite
+E08-205,django,8,final,0,SWE-bench Lite
+E08-206,django,8,final,0,SWE-bench Verified
+E08-207,sympy,8,final,0,SWE-bench Lite
+E08-208,sympy,8,final,0,SWE-bench Lite
+E08-209,sympy,8,final,0,SWE-bench Lite
+E08-210,django,8,final,0,SWE-bench Verified
+E08-211,django,8,final,0,SWE-bench Verified
+E08-212,sympy,8,final,0,SWE-bench Lite
+E08-213,sympy,8,final,0,SWE-bench Lite
+E08-214,sympy,8,final,0,SWE-bench Lite
+E08-215,django,8,final,0,SWE-bench Lite
+E08-216,django,8,final,0,SWE-bench Lite
+E08-217,sympy,8,final,0,SWE-bench Lite
+E08-218,django,8,final,0,SWE-bench Verified
+E08-219,django,8,final,0,SWE-bench Lite
+E08-220,sympy,8,final,0,SWE-bench Lite
+E08-221,django,8,final,0,SWE-bench Lite
+E08-222,django,8,final,0,SWE-bench Lite
+E08-223,django,8,final,0,SWE-bench Lite
+E08-224,django,8,final,0,SWE-bench Lite
+E08-225,django,8,final,0,SWE-bench Verified
+E08-226,django,8,final,0,SWE-bench Lite
+E08-227,sympy,8,final,0,SWE-bench Lite
+E08-228,django,8,final,0,SWE-bench Lite
+E08-229,django,8,final,0,SWE-bench Lite
+E08-230,sympy,8,final,0,SWE-bench Lite
+E09-231,django,9,final,0,SWE-bench Full
+E09-232,django,9,final,0,SWE-bench Full
+E09-233,django,9,final,0,SWE-bench Full
+E09-234,django,9,final,0,SWE-bench Full
+E09-235,django,9,final,0,SWE-bench Full
+E09-236,django,9,final,0,SWE-bench Full
+E09-237,sympy,9,final,0,SWE-bench Full
+E09-238,django,9,final,0,SWE-bench Full
+E09-239,django,9,final,0,SWE-bench Full
+E09-240,sphinx,9,final,0,SWE-bench Full
+E09-241,django,9,final,0,SWE-bench Full
+E09-242,django,9,final,0,SWE-bench Full
+E09-243,sympy,9,final,0,SWE-bench Full
+E09-244,django,9,final,0,SWE-bench Full
+E09-245,django,9,final,0,SWE-bench Full
+E09-246,django,9,final,0,SWE-bench Full
+E09-247,django,9,final,0,SWE-bench Full
+E09-248,sympy,9,final,0,SWE-bench Full
+E09-249,sphinx,9,final,0,SWE-bench Full
+E09-250,sympy,9,final,0,SWE-bench Full
+E09-251,django,9,final,0,SWE-bench Full
+E09-252,django,9,final,0,SWE-bench Full
+E09-253,django,9,final,0,SWE-bench Full
+E09-254,sympy,9,final,0,SWE-bench Full
+E09-255,django,9,final,0,SWE-bench Full
+E09-256,django,9,final,0,SWE-bench Full
+E09-257,django,9,final,0,SWE-bench Full
+E09-258,django,9,final,0,SWE-bench Full
+E09-259,django,9,final,0,SWE-bench Full
+E09-260,django,9,final,0,SWE-bench Full
+E09-261,django,9,final,0,SWE-bench Full
+E09-262,django,9,final,0,SWE-bench Full
+E09-263,sympy,9,final,0,SWE-bench Full
+E09-264,sympy,9,final,0,SWE-bench Full
+E09-265,sympy,9,final,0,SWE-bench Full
+E09-266,django,9,final,0,SWE-bench Full
+E09-267,sympy,9,final,0,SWE-bench Full
+E09-268,sympy,9,final,0,SWE-bench Full
+E09-269,sympy,9,final,0,SWE-bench Full
+E09-270,sympy,9,final,0,SWE-bench Full
+E09-271,sympy,9,final,0,SWE-bench Full
+E09-272,django,9,final,0,SWE-bench Full
+E09-273,django,9,final,0,SWE-bench Full
+E09-274,django,9,final,0,SWE-bench Full
+E09-275,django,9,final,0,SWE-bench Full
+E09-276,sympy,9,final,0,SWE-bench Full
+E09-277,sympy,9,final,0,SWE-bench Full
+E09-278,sympy,9,final,0,SWE-bench Full
+E09-279,sphinx,9,final,0,SWE-bench Full
+E09-280,sympy,9,final,0,SWE-bench Full
+E09-281,sphinx,9,final,0,SWE-bench Full
+E09-282,django,9,final,0,SWE-bench Full
+E09-283,django,9,final,0,SWE-bench Full
+E09-284,django,9,final,0,SWE-bench Full
+E09-285,django,9,final,0,SWE-bench Full
+E09-286,sympy,9,final,0,SWE-bench Full
+E09-287,django,9,final,0,SWE-bench Full
+E09-288,django,9,final,0,SWE-bench Full
+E09-289,sympy,9,final,0,SWE-bench Full
+E09-290,django,9,final,0,SWE-bench Full
+E09-291,django,9,final,0,SWE-bench Full
+E09-292,django,9,final,0,SWE-bench Full
+E09-293,sympy,9,final,0,SWE-bench Full
+E09-294,django,9,final,0,SWE-bench Full
+E09-295,sympy,9,final,0,SWE-bench Full
+E09-296,sympy,9,final,0,SWE-bench Full
+E09-297,django,9,final,0,SWE-bench Full
+E09-298,django,9,final,0,SWE-bench Full
+E09-299,sphinx,9,final,0,SWE-bench Full
+E09-300,django,9,final,0,SWE-bench Full
+E09-301,django,9,final,0,SWE-bench Full
+E09-302,sympy,9,final,0,SWE-bench Full
+E09-303,django,9,final,0,SWE-bench Full
+E09-304,django,9,final,0,SWE-bench Full
+E09-305,django,9,final,0,SWE-bench Full
+E09-306,django,9,final,0,SWE-bench Full
+E09-307,sympy,9,final,0,SWE-bench Full
+E09-308,sphinx,9,final,0,SWE-bench Full
+E09-309,django,9,final,0,SWE-bench Full
+E09-310,sympy,9,final,0,SWE-bench Full
+E09-311,sympy,9,final,0,SWE-bench Full
+E09-312,django,9,final,0,SWE-bench Full
+E09-313,django,9,final,0,SWE-bench Full
+E09-314,django,9,final,0,SWE-bench Full
+E09-315,django,9,final,0,SWE-bench Full
+E09-316,sympy,9,final,0,SWE-bench Full
+E09-317,django,9,final,0,SWE-bench Full
+E09-318,sphinx,9,final,0,SWE-bench Full
+E09-319,django,9,final,0,SWE-bench Full
+E09-320,django,9,final,0,SWE-bench Full
+E09-321,sympy,9,final,0,SWE-bench Full
+E09-322,django,9,final,0,SWE-bench Full
+E09-323,sympy,9,final,0,SWE-bench Full
+E09-324,sympy,9,final,0,SWE-bench Full
+E09-325,django,9,final,0,SWE-bench Full
+E09-326,sphinx,9,final,0,SWE-bench Full
+E09-327,django,9,final,0,SWE-bench Full
+E09-328,sphinx,9,final,0,SWE-bench Full
+E09-329,django,9,final,0,SWE-bench Full
+E09-330,django,9,final,0,SWE-bench Full
+E09-331,django,9,final,0,SWE-bench Full
+E09-332,django,9,final,0,SWE-bench Full
+E09-333,sympy,9,final,0,SWE-bench Full
+E09-334,django,9,final,0,SWE-bench Full
+E09-335,sphinx,9,final,0,SWE-bench Full
+E09-336,sphinx,9,final,0,SWE-bench Full
+E09-337,sympy,9,final,0,SWE-bench Full
+E09-338,sympy,9,final,0,SWE-bench Full
+E09-339,sympy,9,final,0,SWE-bench Full
+E09-340,django,9,final,0,SWE-bench Full
+E09-341,sympy,9,final,0,SWE-bench Full
+E09-342,django,9,final,0,SWE-bench Full
+E10-343,sympy,10,final,0,SWE-bench Full
+E10-344,sphinx,10,final,0,SWE-bench Full
+E10-345,sympy,10,final,0,SWE-bench Full
+E10-346,sympy,10,final,0,SWE-bench Full
+E10-347,django,10,final,0,SWE-bench Full
+E10-348,sympy,10,final,0,SWE-bench Full
+E10-349,sympy,10,final,0,SWE-bench Full
+E10-350,django,10,final,0,SWE-bench Full
+E10-351,django,10,final,0,SWE-bench Full
+E10-352,sympy,10,final,0,SWE-bench Full
+E10-353,django,10,final,0,SWE-bench Full
+E10-354,django,10,final,0,SWE-bench Full
+E10-355,sympy,10,final,0,SWE-bench Full
+E10-356,sympy,10,final,0,SWE-bench Full
+E10-357,django,10,final,0,SWE-bench Full
+E10-358,sympy,10,final,0,SWE-bench Full
+E10-359,django,10,final,0,SWE-bench Full
+E10-360,sphinx,10,final,0,SWE-bench Full
+E10-361,sphinx,10,final,0,SWE-bench Full
+E10-362,sympy,10,final,0,SWE-bench Full
+E10-363,django,10,final,0,SWE-bench Full
+E10-364,django,10,final,0,SWE-bench Full
+E10-365,sympy,10,final,0,SWE-bench Full
+E10-366,django,10,final,0,SWE-bench Full
+E10-367,django,10,final,0,SWE-bench Full
+E10-368,sympy,10,final,0,SWE-bench Full
+E10-369,sympy,10,final,0,SWE-bench Full
+E10-370,django,10,final,0,SWE-bench Full
+E10-371,sympy,10,final,0,SWE-bench Full
+E10-372,django,10,final,0,SWE-bench Full
+E10-373,django,10,final,0,SWE-bench Full
+E10-374,sympy,10,final,0,SWE-bench Full
+E10-375,sympy,10,final,0,SWE-bench Full
+E10-376,sympy,10,final,0,SWE-bench Full
+E10-377,django,10,final,0,SWE-bench Full
+E10-378,sphinx,10,final,0,SWE-bench Full
+E10-379,django,10,final,0,SWE-bench Full
+E10-380,django,10,final,0,SWE-bench Full
+E10-381,sympy,10,final,0,SWE-bench Full
+E10-382,sympy,10,final,0,SWE-bench Full
+E10-383,django,10,final,0,SWE-bench Full
+E10-384,django,10,final,0,SWE-bench Full
+E10-385,django,10,final,0,SWE-bench Full
+E10-386,sympy,10,final,0,SWE-bench Full
+E10-387,django,10,final,0,SWE-bench Full
+E10-388,django,10,final,0,SWE-bench Full
+E10-389,sympy,10,final,0,SWE-bench Full
+E10-390,django,10,final,0,SWE-bench Full
+E10-391,sympy,10,final,0,SWE-bench Full
+E10-392,django,10,final,0,SWE-bench Full
+E10-393,django,10,final,0,SWE-bench Full
+E10-394,django,10,final,0,SWE-bench Full
+E10-395,django,10,final,0,SWE-bench Full
+E10-396,django,10,final,0,SWE-bench Full
+E10-397,django,10,final,0,SWE-bench Full
+E10-398,django,10,final,0,SWE-bench Full
+E10-399,sympy,10,final,0,SWE-bench Full
+E10-400,django,10,final,0,SWE-bench Full
+E10-401,django,10,final,0,SWE-bench Full
+E10-402,django,10,final,0,SWE-bench Full
+E10-403,django,10,final,0,SWE-bench Full
+E10-404,sympy,10,final,0,SWE-bench Full
+E10-405,sympy,10,final,0,SWE-bench Full
+E10-406,sympy,10,final,0,SWE-bench Full
+E10-407,django,10,final,0,SWE-bench Full
+E10-408,django,10,final,0,SWE-bench Full
+E10-409,django,10,final,0,SWE-bench Full
+E10-410,django,10,final,0,SWE-bench Full
+E10-411,django,10,final,0,SWE-bench Full
+E10-412,sympy,10,final,0,SWE-bench Full
+E10-413,django,10,final,0,SWE-bench Full
+E10-414,django,10,final,0,SWE-bench Full
+E10-415,sphinx,10,final,0,SWE-bench Full
+E10-416,django,10,final,0,SWE-bench Full
+E10-417,sympy,10,final,0,SWE-bench Full
+E10-418,sympy,10,final,0,SWE-bench Full
+E10-419,sympy,10,final,0,SWE-bench Full
+E10-420,sympy,10,final,0,SWE-bench Full
+E10-421,sympy,10,final,0,SWE-bench Full
+E10-422,sympy,10,final,0,SWE-bench Full
+E10-423,sympy,10,final,0,SWE-bench Full
+E10-424,django,10,final,0,SWE-bench Full
+E10-425,django,10,final,0,SWE-bench Full
+E10-426,sympy,10,final,0,SWE-bench Full
+E10-427,django,10,final,0,SWE-bench Full
+E10-428,sympy,10,final,0,SWE-bench Full
+E10-429,sympy,10,final,0,SWE-bench Full
+E10-430,django,10,final,0,SWE-bench Full
+E10-431,sympy,10,final,0,SWE-bench Full
+E10-432,django,10,final,0,SWE-bench Full
+E10-433,django,10,final,0,SWE-bench Full
+E10-434,sympy,10,final,0,SWE-bench Full
+E10-435,django,10,final,0,SWE-bench Full
+E10-436,sympy,10,final,0,SWE-bench Full
+E10-437,django,10,final,0,SWE-bench Full
+E10-438,sympy,10,final,0,SWE-bench Full
+E10-439,sympy,10,final,0,SWE-bench Full
+E10-440,django,10,final,0,SWE-bench Full
+E10-441,sphinx,10,final,0,SWE-bench Full
+E10-442,django,10,final,0,SWE-bench Full
+E10-443,sympy,10,final,0,SWE-bench Full
+E10-444,django,10,final,0,SWE-bench Full
+E10-445,django,10,final,0,SWE-bench Full
+E10-446,sympy,10,final,0,SWE-bench Full
+E10-447,sympy,10,validation,0,SWE-bench Full
+E10-448,django,10,validation,0,SWE-bench Full
+E10-449,django,10,validation,0,SWE-bench Full
+E10-450,sympy,10,validation,0,SWE-bench Full
+E10-451,django,10,validation,0,SWE-bench Full
+E10-452,django,10,validation,0,SWE-bench Full
+E10-453,django,10,validation,0,SWE-bench Full
+E10-454,django,10,validation,0,SWE-bench Full
+E10-455,django,10,validation,0,SWE-bench Full
+E10-456,django,10,validation,0,SWE-bench Full
+E10-457,sympy,10,validation,0,SWE-bench Full
+E10-458,sympy,10,validation,0,SWE-bench Full
+E10-459,django,10,validation,0,SWE-bench Full
+E10-460,django,10,validation,0,SWE-bench Full
+E10-461,django,10,validation,0,SWE-bench Full
+E10-462,sympy,10,validation,0,SWE-bench Full
+E10-463,sphinx,10,validation,0,SWE-bench Full
+E10-464,sympy,10,validation,0,SWE-bench Full
+E10-465,django,10,validation,0,SWE-bench Full
+E10-466,sympy,10,validation,0,SWE-bench Full
+E10-467,django,10,validation,0,SWE-bench Full
+E10-468,django,10,validation,0,SWE-bench Full
+E10-469,django,10,validation,0,SWE-bench Full
+E10-470,django,10,validation,0,SWE-bench Full
+E10-471,django,10,validation,0,SWE-bench Full
+E10-472,sympy,10,validation,0,SWE-bench Full
+E10-473,django,10,validation,0,SWE-bench Full
+E11-474,sympy,11,final,0,SWE-bench Full
+E11-475,django,11,final,0,SWE-bench Full
+E11-476,sympy,11,final,0,SWE-bench Full
+E11-477,sympy,11,final,0,SWE-bench Full
+E11-478,sympy,11,final,0,SWE-bench Full
+E11-479,sympy,11,final,0,SWE-bench Full
+E11-480,sympy,11,final,0,SWE-bench Full
+E11-481,sympy,11,final,0,SWE-bench Full
+E11-482,sphinx,11,final,0,SWE-bench Full
+E11-483,django,11,final,0,SWE-bench Full
+E11-484,sympy,11,final,0,SWE-bench Full
+E11-485,django,11,final,0,SWE-bench Full
+E11-486,django,11,final,0,SWE-bench Full
+E11-487,sympy,11,final,0,SWE-bench Full
+E11-488,sympy,11,final,0,SWE-bench Full
+E11-489,django,11,final,0,SWE-bench Full
+E11-490,sympy,11,final,0,SWE-bench Full
+E11-491,django,11,final,0,SWE-bench Full
+E11-492,sympy,11,final,0,SWE-bench Full
+E11-493,sphinx,11,final,0,SWE-bench Full
+E11-494,sympy,11,final,0,SWE-bench Full
+E11-495,django,11,final,0,SWE-bench Full
+E11-496,sympy,11,final,0,SWE-bench Full
+E11-497,django,11,final,0,SWE-bench Full
+E11-498,sympy,11,final,0,SWE-bench Full
+E11-499,sympy,11,final,0,SWE-bench Full
+E11-500,sympy,11,final,0,SWE-bench Full
+E11-501,sympy,11,final,0,SWE-bench Full
+E11-502,sympy,11,final,0,SWE-bench Full
+E11-503,sympy,11,final,0,SWE-bench Full
+E11-504,django,11,final,0,SWE-bench Full
+E11-505,sympy,11,final,0,SWE-bench Full
+E11-506,sympy,11,final,0,SWE-bench Full
+E11-507,django,11,final,0,SWE-bench Full
+E11-508,sympy,11,final,0,SWE-bench Full
+E11-509,sympy,11,final,0,SWE-bench Full
+E11-510,django,11,final,0,SWE-bench Full
+E11-511,django,11,final,0,SWE-bench Full
+E11-512,sympy,11,final,0,SWE-bench Full
+E11-513,django,11,final,0,SWE-bench Full
+E11-514,django,11,final,0,SWE-bench Full
+E11-515,django,11,final,0,SWE-bench Full
+E11-516,sympy,11,final,0,SWE-bench Full
+E11-517,sympy,11,final,0,SWE-bench Full
+E11-518,django,11,final,0,SWE-bench Full
+E11-519,sympy,11,final,0,SWE-bench Full
+E11-520,sympy,11,final,0,SWE-bench Full
+E11-521,sympy,11,final,0,SWE-bench Full
+E11-522,django,11,final,0,SWE-bench Full
+E11-523,django,11,final,0,SWE-bench Full
+E11-524,sphinx,11,final,0,SWE-bench Full
+E11-525,sympy,11,final,0,SWE-bench Full
+E11-526,sympy,11,final,0,SWE-bench Full
+E11-527,sympy,11,final,0,SWE-bench Full
+E11-528,sympy,11,final,0,SWE-bench Full
+E11-529,sympy,11,final,0,SWE-bench Full
+E11-530,sympy,11,final,0,SWE-bench Full
+E11-531,sympy,11,final,0,SWE-bench Full
+E11-532,django,11,final,0,SWE-bench Full
+E11-533,sympy,11,final,0,SWE-bench Full
+E11-534,sympy,11,final,0,SWE-bench Full
+E11-535,sympy,11,final,0,SWE-bench Full
+E11-536,sympy,11,final,0,SWE-bench Full
+E11-537,sympy,11,final,0,SWE-bench Full
+E11-538,sympy,11,final,0,SWE-bench Full
+E11-539,sympy,11,final,0,SWE-bench Full
+E11-540,sympy,11,final,0,SWE-bench Full
+E11-541,sympy,11,final,0,SWE-bench Full
+E11-542,django,11,final,0,SWE-bench Full
+E11-543,sympy,11,final,0,SWE-bench Full
+E11-544,sympy,11,final,0,SWE-bench Full
+E11-545,django,11,final,0,SWE-bench Full
+E11-546,sympy,11,final,0,SWE-bench Full
+E11-547,sympy,11,final,0,SWE-bench Full
+E11-548,sympy,11,final,0,SWE-bench Full
+E11-549,sympy,11,final,0,SWE-bench Full
+E11-550,sympy,11,final,0,SWE-bench Full
+E11-551,django,11,final,0,SWE-bench Full
+E11-552,sympy,11,final,0,SWE-bench Full
+E11-553,sympy,11,final,0,SWE-bench Full
+E11-554,sympy,11,final,0,SWE-bench Full
+E11-555,sympy,11,final,0,SWE-bench Full
+E11-556,sympy,11,final,0,SWE-bench Full
+E11-557,django,11,final,0,SWE-bench Full
+E11-558,sympy,11,final,0,SWE-bench Full
+E11-559,sympy,11,final,0,SWE-bench Full
+E11-560,django,11,final,0,SWE-bench Full
+E11-561,django,11,final,0,SWE-bench Full
+E11-562,django,11,final,0,SWE-bench Full
+E11-563,sympy,11,validation,0,SWE-bench Full
+E11-564,django,11,validation,0,SWE-bench Full
+E11-565,sympy,11,validation,0,SWE-bench Full
+E11-566,sympy,11,validation,0,SWE-bench Full
+E11-567,sympy,11,validation,0,SWE-bench Full
+E11-568,sympy,11,validation,0,SWE-bench Full
+E11-569,sympy,11,validation,0,SWE-bench Full
+E11-570,django,11,validation,0,SWE-bench Full
+E11-571,sympy,11,validation,0,SWE-bench Full
+E11-572,sympy,11,validation,0,SWE-bench Full
+E11-573,sympy,11,validation,0,SWE-bench Full
+E11-574,sympy,11,validation,0,SWE-bench Full
+E11-575,sympy,11,validation,0,SWE-bench Full
+E11-576,sympy,11,validation,0,SWE-bench Full
+E11-577,sympy,11,validation,0,SWE-bench Full
+E11-578,django,11,validation,0,SWE-bench Full
+E11-579,sympy,11,validation,0,SWE-bench Full
+E11-580,sympy,11,validation,0,SWE-bench Full
+E11-581,sympy,11,validation,0,SWE-bench Full
+E11-582,sympy,11,validation,0,SWE-bench Full
+E11-583,sympy,11,validation,0,SWE-bench Full
+E11-584,django,11,validation,0,SWE-bench Full
+E11-585,sphinx,11,validation,0,SWE-bench Full
+E12-586,django,12,final,0,SWE-bench Full
+E12-587,sympy,12,final,0,SWE-rebench
+E12-588,sympy,12,final,0,SWE-rebench
+E12-589,sympy,12,final,0,SWE-rebench
+E12-590,sphinx,12,final,0,SWE-bench Full
+E12-591,django,12,final,0,SWE-bench Full
+E12-592,sympy,12,final,0,SWE-rebench
+E12-593,sympy,12,final,0,SWE-rebench
+E12-594,sympy,12,final,0,SWE-rebench
+E12-595,sympy,12,final,0,SWE-rebench
+E12-596,sympy,12,final,0,SWE-rebench
+E12-597,sympy,12,final,0,SWE-rebench
+E12-598,sympy,12,final,0,SWE-bench Full
+E12-599,sympy,12,final,0,SWE-rebench
+E12-600,sympy,12,final,0,SWE-rebench
+E12-601,sympy,12,final,0,SWE-rebench
+E12-602,sympy,12,final,0,SWE-bench Full
+E12-603,sympy,12,final,0,SWE-rebench
+E12-604,sympy,12,final,0,SWE-rebench
+E12-605,sympy,12,final,0,SWE-rebench
+E12-606,sympy,12,final,0,SWE-bench Full
+E12-607,sympy,12,final,0,SWE-rebench
+E12-608,sphinx,12,final,0,SWE-bench Full
+E12-609,sympy,12,final,0,SWE-rebench
+E12-610,sympy,12,final,0,SWE-rebench
+E12-611,sympy,12,final,0,SWE-bench Full
+E12-612,sympy,12,final,0,SWE-bench Full
+E12-613,sympy,12,final,0,SWE-rebench
+E12-614,sphinx,12,final,0,SWE-bench Full
+E12-615,sympy,12,final,0,SWE-rebench
+E12-616,sympy,12,final,0,SWE-rebench
+E12-617,sympy,12,final,0,SWE-rebench
+E12-618,sphinx,12,final,0,SWE-bench Full
+E12-619,sympy,12,final,0,SWE-rebench
+E12-620,sympy,12,final,0,SWE-rebench
+E12-621,sympy,12,final,0,SWE-rebench
+E12-622,sympy,12,final,0,SWE-rebench
+E12-623,sympy,12,final,0,SWE-rebench
+E12-624,sympy,12,final,0,SWE-rebench
+E12-625,sympy,12,final,0,SWE-rebench
+E12-626,sympy,12,final,0,SWE-rebench
+E12-627,sympy,12,final,0,SWE-rebench
+E12-628,sympy,12,final,0,SWE-rebench
+E12-629,sympy,12,final,0,SWE-rebench
+E12-630,sympy,12,final,0,SWE-rebench
+E12-631,sympy,12,final,0,SWE-rebench
+E12-632,sympy,12,final,0,SWE-rebench
+E12-633,sympy,12,final,0,SWE-rebench
+E12-634,sympy,12,final,0,SWE-rebench
+E12-635,sympy,12,final,0,SWE-rebench
+E12-636,sympy,12,final,0,SWE-rebench
+E12-637,sympy,12,final,0,SWE-rebench
+E12-638,sympy,12,final,0,SWE-rebench
+E12-639,sympy,12,final,0,SWE-rebench
+E12-640,sympy,12,final,0,SWE-bench Full
+E12-641,sympy,12,final,0,SWE-rebench
+E12-642,sympy,12,final,0,SWE-rebench
+E12-643,sympy,12,final,0,SWE-rebench
+E12-644,sympy,12,final,0,SWE-rebench
+E12-645,sympy,12,final,0,SWE-rebench
+E12-646,sympy,12,final,0,SWE-bench Full
+E12-647,sympy,12,final,0,SWE-rebench
+E12-648,sympy,12,final,0,SWE-rebench
+E12-649,sympy,12,final,0,SWE-rebench
+E12-650,sympy,12,final,0,SWE-rebench
+E12-651,sympy,12,final,0,SWE-rebench
+E12-652,sympy,12,final,0,SWE-rebench
+E12-653,sympy,12,final,0,SWE-rebench
+E12-654,sympy,12,final,0,SWE-rebench
+E12-655,sympy,12,final,0,SWE-rebench
+E12-656,sympy,12,final,0,SWE-rebench
+E12-657,sympy,12,final,0,SWE-rebench
+E12-658,sympy,12,final,0,SWE-rebench
+E12-659,sympy,12,final,0,SWE-rebench
+E12-660,sympy,12,validation,0,SWE-rebench
+E12-661,sympy,12,validation,0,SWE-rebench
+E12-662,sympy,12,validation,0,SWE-rebench
+E12-663,sympy,12,validation,0,SWE-rebench
+E12-664,sympy,12,validation,0,SWE-rebench
+E12-665,sphinx,12,validation,0,SWE-bench Full
+E12-666,sympy,12,validation,0,SWE-rebench
+E12-667,sympy,12,validation,0,SWE-bench Full
+E12-668,sympy,12,validation,0,SWE-rebench
+E12-669,sympy,12,validation,0,SWE-rebench
+E12-670,sympy,12,validation,0,SWE-rebench
+E12-671,sympy,12,validation,0,SWE-rebench
+E12-672,sympy,12,validation,0,SWE-rebench
+E12-673,sympy,12,validation,0,SWE-rebench
+E12-674,sympy,12,validation,0,SWE-rebench
+E12-675,sympy,12,validation,0,SWE-rebench
+E12-676,sympy,12,validation,0,SWE-rebench
+E12-677,sympy,12,validation,0,SWE-rebench
+E12-678,sympy,12,validation,0,SWE-rebench
+D001,sympy,13,final,1,SWE-rebench
+D002,sympy,13,final,1,SWE-rebench
+D003,sympy,13,validation,1,SWE-rebench
+D004,sympy,13,final,1,SWE-rebench
+D005,sympy,13,final,1,SWE-rebench
+D006,sympy,13,final,1,SWE-rebench
+D007,sympy,13,final,1,SWE-rebench
+D008,sympy,13,final,1,SWE-rebench
+D009,networkx,13,final,1,SWE-rebench
+D010,sympy,13,final,1,SWE-rebench
+D011,sympy,13,final,1,SWE-rebench
+D012,sympy,13,final,1,SWE-rebench
+D013,sympy,13,final,1,SWE-rebench
+D014,sympy,13,final,1,SWE-rebench
+D015,sympy,13,final,1,SWE-rebench
+D016,sympy,13,validation,1,SWE-rebench
+D017,sympy,13,final,1,SWE-rebench
+D018,sympy,13,final,1,SWE-rebench
+D019,networkx,13,final,1,SWE-rebench
+D020,sympy,13,final,1,SWE-rebench
+D021,networkx,13,final,1,SWE-rebench
+D022,sympy,13,validation,1,SWE-rebench
+D023,sympy,13,final,1,SWE-rebench
+D024,sympy,13,final,1,SWE-rebench
+D025,sympy,13,final,1,SWE-rebench
+D026,sympy,13,validation,1,SWE-rebench
+D027,sympy,13,final,1,SWE-rebench
+D028,networkx,13,final,1,SWE-rebench
+D029,sympy,13,final,1,SWE-rebench
+D030,sympy,13,final,1,SWE-rebench
+D031,sympy,13,final,1,SWE-rebench
+D032,sympy,13,final,1,SWE-rebench
+D033,sympy,13,final,1,SWE-rebench
+D034,sympy,13,final,1,SWE-rebench
+D035,networkx,13,final,1,SWE-rebench
+D036,sympy,13,final,1,SWE-rebench
+D037,sympy,13,final,1,SWE-rebench
+D038,sympy,13,validation,1,SWE-rebench
+D039,sympy,13,final,1,SWE-rebench
+D040,sympy,13,validation,1,SWE-rebench
+D041,sympy,13,final,1,SWE-rebench
+D042,sympy,13,final,1,SWE-rebench
+D043,sympy,13,validation,1,SWE-rebench
+D044,sympy,13,validation,1,SWE-rebench
+D045,sympy,13,final,1,SWE-rebench
+D046,sympy,13,final,1,SWE-rebench
+D047,sympy,13,final,1,SWE-rebench
+D048,sympy,13,final,1,SWE-rebench
+D049,sympy,13,validation,1,SWE-rebench
+D050,sympy,13,final,1,SWE-rebench
+D051,sympy,13,validation,1,SWE-rebench
+D052,sympy,13,validation,1,SWE-rebench
+D053,sympy,13,final,1,SWE-rebench
+D054,sympy,13,final,1,SWE-rebench
+D055,sympy,13,final,1,SWE-rebench
+D056,sympy,13,final,1,SWE-rebench
+D057,sympy,13,final,1,SWE-rebench
+D058,sympy,13,final,1,SWE-rebench
+D059,sympy,13,validation,1,SWE-rebench
+D060,sympy,13,final,1,SWE-rebench
+D061,sympy,13,final,1,SWE-rebench
+D062,sympy,13,validation,1,SWE-rebench
+D063,sympy,13,validation,1,SWE-rebench
+D064,sympy,13,final,1,SWE-rebench
+D065,networkx,13,final,1,SWE-rebench
+D066,sympy,13,final,1,SWE-rebench
+D067,sympy,13,final,1,SWE-rebench
+D068,sympy,13,final,1,SWE-rebench
+D069,sympy,13,validation,1,SWE-rebench
+D070,networkx,13,final,1,SWE-rebench
+D071,sympy,13,final,1,SWE-rebench
+B001,faker,14,blind,0,SWE-rebench
+B008,sqlglot,14,blind,0,SWE-rebench
+B019,xsdata,14,blind,0,SWE-rebench
+B022,mashumaro,14,blind,0,SWE-rebench
+B023,sqlglot,14,blind,0,SWE-rebench
+B032,sqlglot,14,blind,0,SWE-rebench
+B035,sqlglot,14,blind,0,SWE-rebench
+B046,sqlglot,14,blind,0,SWE-rebench
+B051,boltons,14,blind,0,SWE-rebench
+B059,sympy,14,blind,0,SWE-rebench
+B013,faker,15,blind,0,SWE-rebench
+B018,sqlglot,15,blind,0,SWE-rebench
+B030,apispec,15,blind,0,SWE-rebench
+B033,sqlglot,15,blind,0,SWE-rebench
+B037,sqlglot,15,blind,0,SWE-rebench
+B039,sqlglot,15,blind,0,SWE-rebench
+B040,pint,15,blind,0,SWE-rebench
+B041,xsdata,15,blind,0,SWE-rebench
+B044,sqlglot,15,blind,0,SWE-rebench
+B055,sympy,15,blind,0,SWE-rebench
+B010,sqlglot,16,blind,0,SWE-rebench
+B011,structlog,16,blind,0,SWE-rebench
+B015,xsdata,16,blind,0,SWE-rebench
+B021,sympy,16,blind,0,SWE-rebench
+B031,sqlglot,16,blind,0,SWE-rebench
+B036,sqlglot,16,blind,0,SWE-rebench
+B038,faker,16,blind,0,SWE-rebench
+B042,sqlglot,16,blind,0,SWE-rebench
+B050,marshmallow,16,blind,0,SWE-rebench
+B056,sqlglot,16,blind,0,SWE-rebench
+B002,faker,17,blind,0,SWE-rebench
+B003,narwhals,17,blind,0,SWE-rebench
+B024,sqlglot,17,blind,0,SWE-rebench
+B034,xsdata,17,blind,0,SWE-rebench
+B047,sqlglot,17,blind,0,SWE-rebench
+B048,sqlglot,17,blind,0,SWE-rebench
+B052,sqlglot,17,blind,0,SWE-rebench
+B054,sqlglot,17,blind,0,SWE-rebench
+B057,faker,17,blind,0,SWE-rebench
+B058,xsdata,17,blind,0,SWE-rebench
+B006,xsdata,18,blind,0,SWE-rebench
+B007,faker,18,blind,0,SWE-rebench
+B009,sqlglot,18,blind,0,SWE-rebench
+B016,sqlglot,18,blind,0,SWE-rebench
+B017,narwhals,18,blind,0,SWE-rebench
+B026,sqlglot,18,blind,0,SWE-rebench
+B028,sqlglot,18,blind,0,SWE-rebench
+B029,sqlglot,18,blind,0,SWE-rebench
+B045,faker,18,blind,0,SWE-rebench
+B049,sqlglot,18,blind,0,SWE-rebench
+B004,sqlglot,19,blind,0,SWE-rebench
+B005,sqlglot,19,blind,0,SWE-rebench
+B012,sqlglot,19,blind,0,SWE-rebench
+B014,faker,19,blind,0,SWE-rebench
+B020,babel,19,blind,0,SWE-rebench
+B025,sqlglot,19,blind,0,SWE-rebench
+B027,sqlglot,19,blind,0,SWE-rebench
+B043,sqlglot,19,blind,0,SWE-rebench
+B053,faker,19,blind,0,SWE-rebench
+B060,xsdata,19,blind,0,SWE-rebench
+H001,sqlglot,24,holdout,0,SWE-rebench
+H002,sqlglot,24,holdout,0,SWE-rebench
+H003,sqlglot,24,holdout,0,SWE-rebench
+H004,sqlglot,24,holdout,0,SWE-rebench
+H005,tomlkit,24,holdout,0,SWE-rebench
+H006,xsdata,24,holdout,0,SWE-rebench
+H007,faker,24,holdout,0,SWE-rebench
+H008,xsdata,24,holdout,0,SWE-rebench
+H009,babel,24,holdout,0,SWE-rebench
+H010,sqlglot,24,holdout,0,SWE-rebench
+H011,sympy,24,holdout,0,SWE-rebench
+H012,sqlglot,24,holdout,0,SWE-rebench
+H013,boltons,24,holdout,0,SWE-rebench
+H014,sqlglot,24,holdout,0,SWE-rebench
+H015,xsdata,24,holdout,0,SWE-rebench
+H016,sqlglot,24,holdout,0,SWE-rebench
+H017,xsdata,24,holdout,0,SWE-rebench
+H018,sqlglot,24,holdout,0,SWE-rebench
+H019,xsdata,24,holdout,0,SWE-rebench
+H020,faker,24,holdout,0,SWE-rebench
+H021,sqlglot,24,holdout,0,SWE-rebench
+H022,sqlglot,24,holdout,0,SWE-rebench
+H023,sqlglot,24,holdout,0,SWE-rebench
+H024,boltons,24,holdout,0,SWE-rebench
+H025,faker,24,holdout,0,SWE-rebench
+H026,sqlglot,24,holdout,0,SWE-rebench
+H027,sqlglot,24,holdout,0,SWE-rebench
+H028,faker,24,holdout,0,SWE-rebench
+H029,sympy,24,holdout,0,SWE-rebench
+H030,sqlglot,24,holdout,0,SWE-rebench
+H031,sqlglot,24,holdout,0,SWE-rebench
+H032,sqlglot,24,holdout,0,SWE-rebench
+H033,xsdata,24,holdout,0,SWE-rebench
+H034,sqlglot,24,holdout,0,SWE-rebench
+H035,mashumaro,24,holdout,0,SWE-rebench
+H036,sqlglot,24,holdout,0,SWE-rebench
+H037,sqlglot,24,holdout,0,SWE-rebench
+H038,faker,24,holdout,0,SWE-rebench
+H039,sqlglot,24,holdout,0,SWE-rebench
+H040,sqlglot,24,holdout,0,SWE-rebench
+H041,sqlglot,24,holdout,0,SWE-rebench
+H042,sqlglot,24,holdout,0,SWE-rebench
+H043,apispec,24,holdout,0,SWE-rebench
+H044,faker,24,holdout,0,SWE-rebench
+H045,faker,24,holdout,0,SWE-rebench
+H046,sqlglot,24,holdout,0,SWE-rebench
+H047,sqlglot,24,holdout,0,SWE-rebench
+H048,narwhals,24,holdout,0,SWE-rebench
+H049,mashumaro,24,holdout,0,SWE-rebench
+H050,narwhals,24,holdout,0,SWE-rebench
+H051,sqlglot,24,holdout,0,SWE-rebench
+H052,xsdata,24,holdout,0,SWE-rebench
+H053,faker,24,holdout,0,SWE-rebench
+H054,sqlglot,24,holdout,0,SWE-rebench
+H055,sqlglot,24,holdout,0,SWE-rebench
+H056,pint,24,holdout,0,SWE-rebench
+H057,sqlglot,24,holdout,0,SWE-rebench
+H058,faker,24,holdout,0,SWE-rebench
+H059,sqlglot,24,holdout,0,SWE-rebench
+H060,sqlglot,24,holdout,0,SWE-rebench
