@@ -1,0 +1,2 @@
+elapsed_s,agents,agent_groups,code,state,short_answers,tool_events,model_calls,saves,passes,native_output,unchanged,unchanged_hits,changed,changed_hits
+7211.324576136016,696,87,524,172,176,1916,2788,696,696,78352,120,120,8,0

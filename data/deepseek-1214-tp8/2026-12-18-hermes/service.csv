@@ -1,0 +1,3 @@
+phase,kv_gib,ranks,verified_boot_config,physical_reboot,protocol,tool_associations,tokenizer,pool_tokens,primed,alias_tasks,unauthenticated,replay_passes,replay_saves,min_reused,first_tool_s,wall_s,min_gib,max_gpu,max_board,swapout,max_mhz,rails,api_s,hermes_ready_s,check_and_prime_s
+switch,6,8,1,0,20,24,5,6165971,8,2,401,8,8,66048,2.8563920099986717,10.422301171987783,10.347,54,56.2,0,1989,16,788.1687588691711,850.592113494873,62.423354625701904
+service-restart,6,8,1,0,20,24,5,6165971,8,2,401,8,8,66048,2.755789224494947,10.124044001975562,10.606,54,56.2,0,1989,16,778.17072224617,838.2000858783722,60.02936363220215
