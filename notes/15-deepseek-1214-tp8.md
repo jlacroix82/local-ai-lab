@@ -8,6 +8,8 @@ The most useful change for my coding agents was where I put the files in the pro
 
 ![Eight concurrent requests through 128, with mixed throughput, short coding waves, per-user speed and first-token delay](../media/deepseek-1214-tp8/throughput.png)
 
+**[December 18 follow-up](#december-18-follow-up)** · Eight agents returned to long projects after 32 other sessions. The next eight checked fixes took 10.04 seconds with 6 GiB of cache per machine, down from 72.29 seconds with 2 GiB.
+
 **December 15 follow-up.** I used the same eight Sparks for the [747, locomotive and ChartQA tests](16-deepseek-1214-visuals.md). You can [inspect the original models in 3D](https://jlacroix82.github.io/local-ai-lab/deepseek-1214-visuals/).
 
 ## What changed at the same load?
@@ -55,3 +57,77 @@ I used the [official DeepSeek V4.1 Flash 1214 revision](https://huggingface.co/d
 All 12,063 mixed requests across the main runs and shorter screens finished without a request error. Both rails carried traffic on every rank. Packet sequence counters rose, and I haven't isolated their effect on throughput. Peak GPU and board sensor readings were 69°C and 72.5°C. No node crossed the 8 GiB floor. The 128-client test used short requests. It doesn't establish 128 simultaneous full-length sessions.
 
 [Evidence packet and verification script](https://github.com/jlacroix82/local-ai-lab/tree/c3d41d4e2ac9a9bc5787f119c3b81588860680ef/data/deepseek-1214-tp8/2026-12-15-tp8) · [Chart data](https://github.com/jlacroix82/local-ai-lab/blob/c3d41d4e2ac9a9bc5787f119c3b81588860680ef/data/deepseek-1214-tp8/2026-12-15-tp8/chart.csv) · [All DSpark comparisons](https://github.com/jlacroix82/local-ai-lab/blob/c3d41d4e2ac9a9bc5787f119c3b81588860680ef/data/deepseek-1214-tp8/2026-12-15-tp8/verification.csv) · [Checked work](https://github.com/jlacroix82/local-ai-lab/blob/c3d41d4e2ac9a9bc5787f119c3b81588860680ef/data/deepseek-1214-tp8/2026-12-15-tp8/checked-work.csv)
+
+## December 18 follow-up
+
+If your agents rotate between large projects, an extra 4 GiB of cache per machine can save a full reread. After 32 other sessions, **eight Hermes agents finished their next tested fixes in 10.04 seconds, down from 72.29 seconds**. Immediate repeats took about 10 seconds either way. For one active project I’d save the memory.
+
+Measured December 17–18, 2026 · Run `2026-12-18-hermes` · [Evidence and reproduction](https://github.com/jlacroix82/local-ai-lab/tree/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes) · [Verify the tables](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/verify.py)
+
+![Eight agents completed a changed issue in 72.29 seconds at 2 GiB and 10.04 at 6 GiB. Immediate replays took 9.83 and 10.01 seconds.](../media/deepseek-1214-tp8/hermes-repositories.png)
+
+### What the agents actually fixed
+
+I introduced four one-line regressions in [Sonar](https://github.com/christopherowen/Sonar/blob/d430736ed3af6821bf131b711add441b155a8d68/sonar/stats.py) and four in [more-itertools](https://github.com/more-itertools/more-itertools/blob/64be96ceb2a6e836f76f069f4a96d2394d59fd0c/more_itertools/more.py). Each worker got a 67,911-token opening with the target functions removed from the source packet. A tool supplied the current issue, broken function and line to replace. The model wrote one line and saved it once. An isolated runner tested the edited package. The agent had to check the result and return the right receipt.
+
+For example, the Sonar bug used population standard deviation for a sample. The five selected upstream tests still passed with that bug. An extra check required a standard deviation of 2 for the values 1, 3 and 5. DeepSeek replaced `statistics.pstdev` with `statistics.stdev` and kept the singleton fallback. [All eight faults and observed replacements](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/seeded-issues.csv)
+
+| Returning with another issue in the same project | 2 GiB per machine | 6 GiB per machine |
+|---|---:|---:|
+| Openings with at least 64,000 tokens reused | 0/8 | 8/8 |
+| Median time to execute the first tool | 44.77 s | 3.08 s |
+| Median time to send the passing test result back to the model | 53.14 s | 8.10 s |
+| All eight finished, including final receipts | 72.29 s | 10.04 s |
+| Same issues replayed immediately, all eight finished | 9.83 s | 10.01 s |
+
+[All 112 attempts](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/repositories-jobs.csv) passed. These were eight seeded issues repeated seven times per setting. I ran 6 GiB first, then 2 GiB. Each row about the changed issue comes from one eight-agent group per setting. Each worker got the next issue from a tool after the unchanged opening. Finding unfamiliar bugs is still an open question.
+
+### When does the extra cache pay for itself?
+
+In a separate test I rotated eight workers through 64 independent long sessions. They fixed a Python percentage calculation and ran five checks. I returned to the oldest group first, with 56 other sessions since its last visit, then the groups with 32 and 16 intervening sessions.
+
+![Cache reuse increased from zero to 16 to 24 of the 24 delayed sessions at 2, 4 and 6 GiB respectively. The oldest jobs benefited only at 6 GiB.](../media/deepseek-1214-tp8/hermes-cache.png)
+
+| Same schedule, eight workers at a time | 2 GiB | 4 GiB | 6 GiB |
+|---|---:|---:|---:|
+| Delayed sessions with a cache hit | 0/24 | 16/24 | 24/24 |
+| Median first tool after 56 other sessions | 43.83 s | 43.66 s | 2.47 s |
+| Median first tool on immediate replay | 2.51 s | 2.70 s | 2.83 s |
+| Checked jobs per hour, timed groups only | 497 | 581 | 634 |
+| Checked jobs per hour including setup and pauses between groups | 397 | 450 | 480 |
+| Lowest available memory on any machine in this screen | 14.66 GiB | 12.51 GiB | 10.40 GiB |
+
+Each allocation passed 117/117 jobs including the initial one- and four-worker checks. Hourly rates use the [112 jobs at eight workers](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/elapsed.csv) and depend on that mix of cold and returning work. One ordered run per setting gives a useful comparison, with no precise eviction threshold for other projects.
+
+### Where more memory made little difference
+
+- **Fresh prompts.** The median time to finish eight fresh calculation jobs stayed between 70.66 and 71.05 seconds. [All timed groups](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/waves.csv)
+- **Shared files.** With the same project material already cached, eight workers took 11.67 versus 11.68 seconds, 16 took 21.51 versus 20.15 and 32 took 41.61 versus 40.01. Both allocations passed 120/120 jobs including the prime. Each time is the median of two groups. With 32 clients the highest sampled number of requests running together was nine versus ten. Treat small differences as inconclusive. [Worker scaling](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/scaling.csv)
+- **Short questions.** While seven agents opened long contexts, the median delay to a visible short answer went from 2.20 to 2.12 seconds cold and from 1.43 to 1.52 seconds warm. Alone it was about 0.07 seconds. All 42 background jobs and 15 foreground checks passed per setting. Each condition ran three times. The foreground wait persisted with both sizes. [Foreground timings](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/foreground.csv)
+
+### A date change erased the benefit
+
+Over two hours, **696/696 jobs passed with one save each** at 6 GiB. They included 524 coding jobs and 172 shipment calculations. All 176 short probes passed. There were 1,916 tool executions and 2,788 model calls. This was repeated work on a single deployment. [Soak totals](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/soak-summary.csv)
+
+All 120 returns with an unchanged opening reused at least 64,000 tokens. Eight returns across midnight reused zero. The only change in those opening requests was the date in the system prompt. Median first-tool time was 2.75 seconds for unchanged openings and 43.81 for those eight. [Paired return checks](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/soak-returns.csv)
+
+I isolated the effect in a separate user message. Changing the date before a long block of text took 7.29 seconds to get the weekday back. Changing it after the text took 0.47 seconds and reused 65,280 tokens. Both orders got the answer right three times. This suggests keeping stable project material ahead of changing details where they belong in the same message. I left the system prompt and the clock alone. [Date test](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/date.csv)
+
+### Deployment and limits
+
+I kept the [official 1214 weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe), native FP8 with FP4 experts, and patched vLLM V1 `0.29.1rc1.dev187+gaf1c01499` from [spark-ds41f-1107](https://github.com/christopherowen/spark-ds41f/tree/759419e964f76b9df154a9828ebe1dd3760687a4/releases/spark-ds41f-1107). Eight ThinkStation PGX systems ran TP8 with CPU and GPU caps of 2 GHz, DSpark five-token drafts, prefix caching, 128 slots, thinking off and natural stops. Only the KV allocation changed in the launch plans. The per-request limit stayed at 131,072 tokens.
+
+During the soak, available memory stayed at or above 10.91 GiB on each machine. Peak GPU and ACPI temperatures were 64°C and 67.3°C. There was no swap-out or out-of-memory event. Both links on each machine carried traffic. Packet sequence counters increased, and their performance impact remains unresolved. [Machine and link summaries](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/health.csv)
+
+I chose **6 GiB per machine** with the existing 8 GiB floor. Both starts passed 20 protocol cases, 24 tool-result checks, five tokenizer checks and two jobs through the registered Hermes route.
+
+| Service check | Initial start | Managed restart |
+|---|---:|---:|
+| Launch to API available | 13 min 08 s | 12 min 58 s |
+| Launch to Hermes ready after checks and warmup | 14 min 11 s | 13 min 58 s |
+| Separate replay of eight warm jobs | 10.42 s | 10.12 s |
+| Lowest available memory on any machine | 10.35 GiB | 10.61 GiB |
+
+On the first start the benchmark controller loaded the wrong foreground test and tried to reuse an existing log name during recovery. The service stayed up. I fixed both issues before the managed restart. Startup is enabled. A physical reboot and multi-day reliability remain untested. [Service checks](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/service.csv)
+
+The nearest outside measurement I found was [DS41-fast on four Sparks](https://github.com/knapcio/ds41-fast/blob/8800bcc7ec42d248ceb8818f7f983deb0df167c6/README.md#multi-turn-prefix-caching). It reports a 64K follow-up with 301 new tokens going from 4,344 to 270 ms to first token. The engine, machine count and timing endpoint differ from the checked jobs here.
