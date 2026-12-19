@@ -1,0 +1,285 @@
+group,sample,issue,arm,state,ntests,output,seconds,ended,valid,single,all_targets,shown_broken,other_regressed,other_checks,regressed,solved
+1,0,fffw-136,replay,passed,29,168,6.812637843017001,stop,1,0,0,0,0,28,0,0
+1,0,jmespath-126,replay,passed,2,124,5.5389559919713065,stop,1,1,1,0,0,1,0,1
+1,0,dishka-87,replay,not run,6,90,5.019723676028661,stop,1,1,1,0,0,5,0,1
+1,0,fffw-68,replay,not run,10,181,6.490432174003217,stop,1,0,0,1,0,9,1,0
+1,0,starlette-701,replay,not run,16,186,6.736335069988854,stop,1,0,0,0,1,15,1,0
+1,0,pandas_dataclasses-122,replay,not run,23,208,6.988173405989073,stop,1,1,1,0,0,22,0,1
+1,0,py_conway-52,replay,passed,36,227,7.206869121990167,stop,1,0,0,0,1,35,1,0
+1,0,masterchess-6,replay,passed,27,315,7.962165426986758,stop,1,1,0,0,0,26,0,0
+1,0,trafaret-109,replay,passed,115,366,8.216556154016871,stop,1,1,1,0,1,114,1,0
+1,0,fffw-136,preserve,passed,29,168,6.474931011965964,stop,1,0,0,0,0,28,0,0
+1,0,jmespath-126,preserve,passed,2,66,4.604619593010284,stop,1,1,1,0,0,1,0,1
+1,0,dishka-87,preserve,not run,6,90,4.95791019697208,stop,1,1,1,0,0,5,0,1
+1,0,fffw-68,preserve,not run,10,174,6.309357749996707,stop,0,0,0,0,0,9,0,0
+1,0,starlette-701,preserve,not run,16,185,6.605487792985514,stop,1,1,1,0,1,15,1,0
+1,0,pandas_dataclasses-122,preserve,not run,23,208,6.760044400987681,stop,1,1,1,0,0,22,0,1
+1,0,py_conway-52,preserve,passed,36,119,5.617968890001066,stop,1,0,0,0,0,35,0,0
+1,0,masterchess-6,preserve,passed,27,228,7.082645911024883,stop,1,0,0,0,0,26,0,0
+1,0,trafaret-109,preserve,passed,115,364,7.825838260003366,stop,1,1,1,0,1,114,1,0
+2,0,markdownify-36,preserve,passed,37,291,8.034325129003264,stop,0,0,0,0,0,36,0,0
+2,0,masterchess-4,preserve,passed,22,615,11.171581394039094,stop,1,1,1,0,0,21,0,1
+2,0,py_conway-40,preserve,passed,31,161,6.218716923031025,stop,1,1,0,0,0,30,0,0
+2,0,bibtexparser-162,preserve,not run,8,359,9.785390626988374,stop,1,0,0,0,0,7,0,0
+2,0,numpydoc-175,preserve,failed,35,350,9.509753872989677,stop,1,0,0,0,1,34,1,0
+2,0,py_conway-39,preserve,passed,30,148,6.305158620001748,stop,1,0,0,0,0,29,0,0
+2,0,pre_commit_hooks-327,preserve,failed,16,268,7.942653273988981,stop,1,0,0,1,1,15,1,0
+2,0,masterchess-14,preserve,passed,77,534,11.04607192298863,stop,1,1,1,0,0,76,0,1
+2,0,markdownify-36,replay,passed,37,291,7.9372634799801745,stop,0,0,0,0,0,36,0,0
+2,0,masterchess-4,replay,passed,22,400,9.098845216038171,stop,1,1,0,0,0,21,0,0
+2,0,py_conway-40,replay,passed,31,161,6.068893257994205,stop,1,1,0,0,0,30,0,0
+2,0,bibtexparser-162,replay,not run,8,210,7.526788477960508,stop,1,0,0,0,0,7,0,0
+2,0,numpydoc-175,replay,failed,35,349,8.841699491022155,stop,1,0,0,0,1,34,1,0
+2,0,py_conway-39,replay,passed,30,148,6.167265212046914,stop,1,0,0,0,0,29,0,0
+2,0,pre_commit_hooks-327,replay,failed,16,268,7.87783697800478,stop,1,0,0,1,1,15,1,0
+2,0,masterchess-14,replay,passed,77,546,10.071173146017827,stop,1,1,1,0,0,76,0,1
+3,0,pycparser-394,replay,not run,35,478,8.994586201035418,stop,1,1,1,0,0,34,0,1
+3,0,omegaconf-27,replay,failed,109,88,6.268724569992628,stop,1,0,0,1,0,108,1,0
+3,0,fsspec-966,replay,not run,2,188,7.029474498995114,stop,0,0,0,0,0,1,0,0
+3,0,dataclass_cli-2,replay,passed,2,256,7.784510491997935,stop,1,1,0,0,0,1,0,0
+3,0,borax-21,replay,passed,15,87,5.6397263840190135,stop,1,1,1,0,0,14,0,1
+3,0,typesystem-65,replay,passed,17,,7.454305908002425,halt,1,1,1,0,0,16,0,1
+3,0,pre_commit_hooks-582,replay,passed,2,104,5.640001423947979,stop,1,1,1,0,1,1,1,0
+3,0,fffw-50,replay,passed,11,192,7.350935650989413,stop,1,1,1,0,0,10,0,1
+3,0,pycparser-394,preserve,not run,35,478,8.874098888016306,stop,1,1,1,0,0,34,0,1
+3,0,omegaconf-27,preserve,failed,109,88,6.180316583020613,stop,1,0,0,1,0,108,1,0
+3,0,fsspec-966,preserve,not run,2,188,6.931140307046007,stop,0,0,0,0,0,1,0,0
+3,0,dataclass_cli-2,preserve,passed,2,256,7.575093108986039,stop,1,1,0,0,0,1,0,0
+3,0,borax-21,preserve,passed,15,87,5.623653303948231,stop,1,1,1,0,0,14,0,1
+3,0,typesystem-65,preserve,passed,17,189,6.992593615024816,stop,1,1,1,0,0,16,0,1
+3,0,pre_commit_hooks-582,preserve,passed,2,104,5.706871728005353,stop,1,1,1,0,1,1,1,0
+3,0,fffw-50,preserve,passed,11,192,7.2773043750203215,stop,1,1,1,0,0,10,0,1
+4,0,markdownify-184,preserve,failed,49,138,6.073915595014114,stop,1,1,0,1,1,48,1,0
+4,0,fffw-56,preserve,failed,7,385,8.033839751966298,stop,1,0,0,0,1,6,1,0
+4,0,fffw-80,preserve,passed,31,301,7.796102162974421,stop,1,0,0,0,0,30,0,0
+4,0,croniter-13,preserve,passed,79,60,4.972628802002873,stop,1,0,0,0,0,78,0,0
+4,0,omegaconf-64,preserve,passed,69,,5.669308787968475,halt,1,0,0,0,1,68,1,0
+4,0,fsspec-1202,preserve,not run,42,258,7.221508515998721,stop,1,1,1,0,0,41,0,1
+4,0,bibtexparser-316,preserve,passed,15,124,5.9903325460036285,stop,1,0,0,0,0,14,0,0
+4,0,pre_commit-2686,preserve,passed,5,112,5.9919730460387655,stop,1,0,0,0,0,4,0,0
+4,0,markdownify-184,replay,failed,49,138,5.604818742023781,stop,1,1,0,1,1,48,1,0
+4,0,fffw-56,replay,failed,7,385,7.575851390953176,stop,1,0,0,0,1,6,1,0
+4,0,fffw-80,replay,passed,31,301,7.336306804965716,stop,1,0,0,0,0,30,0,0
+4,0,croniter-13,replay,passed,79,68,4.570471912971698,stop,0,0,0,0,0,78,0,0
+4,0,omegaconf-64,replay,passed,69,88,4.89649091497995,stop,1,0,0,0,0,68,0,0
+4,0,fsspec-1202,replay,not run,42,260,6.917455640039407,stop,1,1,1,0,0,41,0,1
+4,0,bibtexparser-316,replay,passed,15,124,5.449450852989685,stop,1,0,0,0,0,14,0,0
+4,0,pre_commit-2686,replay,passed,5,118,5.665749935025815,stop,1,0,0,0,0,4,0,0
+5,0,icontract-112,replay,passed,69,203,5.3218698959681205,stop,1,0,0,0,0,68,0,0
+5,0,rx-357,replay,passed,4,48,4.01295670599211,stop,0,0,0,0,0,3,0,0
+5,0,croniter-86,replay,not run,104,,5.398033564037178,halt,0,0,0,0,0,103,0,0
+5,0,croniter-69,replay,passed,86,85,4.454948222963139,stop,0,0,0,0,0,85,0,0
+5,0,fsspec-1245,replay,passed,47,46,4.012057230982464,stop,1,1,1,0,1,46,1,0
+5,0,markdownify-117,replay,failed,42,89,4.670355669979472,stop,1,0,0,1,1,41,1,0
+5,0,dishka-135,replay,passed,2,,6.223564289975911,halt,1,0,0,1,1,1,1,0
+5,0,icontract-112,preserve,passed,69,203,5.402962369960733,stop,1,0,0,0,0,68,0,0
+5,0,rx-357,preserve,passed,4,48,4.042711710964795,stop,0,0,0,0,0,3,0,0
+5,0,croniter-86,preserve,not run,104,,5.5941210449673235,halt,0,0,0,0,0,103,0,0
+5,0,croniter-69,preserve,passed,86,85,4.509599280019756,stop,0,0,0,0,0,85,0,0
+5,0,fsspec-1245,preserve,passed,47,138,5.260814551031217,stop,1,1,1,0,0,46,0,1
+5,0,markdownify-117,preserve,failed,42,89,4.50916433398379,stop,0,0,0,0,0,41,0,0
+5,0,dishka-135,preserve,passed,2,301,6.285430356976576,stop,0,0,0,0,0,1,0,0
+6,0,pandas_dataclasses-161,preserve,not run,5,49,3.336682962020859,stop,1,0,0,0,1,4,1,0
+6,0,dataclass_cli-10,preserve,passed,8,30,3.1985560339526273,stop,0,0,0,0,0,7,0,0
+6,0,bibtexparser-155,preserve,passed,7,103,4.003188764036167,stop,1,0,0,0,0,6,0,0
+6,0,markdownify-200,preserve,passed,48,202,4.511707441008184,stop,1,1,1,0,0,47,0,1
+6,0,rx-492,preserve,passed,6,67,3.805164725985378,stop,1,1,1,0,0,5,0,1
+6,0,pyhocon-196,preserve,passed,20,52,3.5993800909491256,stop,0,0,0,0,0,19,0,0
+6,0,pandas_dataclasses-161,replay,not run,5,49,3.341966843989212,stop,1,0,0,0,1,4,1,0
+6,0,dataclass_cli-10,replay,passed,8,64,3.5432025550398976,stop,0,0,0,0,0,7,0,0
+6,0,bibtexparser-155,replay,passed,7,103,3.977206768002361,stop,1,0,0,0,0,6,0,0
+6,0,markdownify-200,replay,passed,48,202,4.452426567033399,stop,1,1,1,0,0,47,0,1
+6,0,rx-492,replay,passed,6,67,3.540159905969631,stop,1,1,1,0,0,5,0,1
+6,0,pyhocon-196,replay,passed,20,52,3.609196547011379,stop,0,0,0,0,0,19,0,0
+7,1,pandas_dataclasses-122,replay,not run,23,260,6.034069230023306,stop,1,1,1,0,0,22,0,1
+7,1,pre_commit_hooks-327,replay,failed,16,251,6.126441918022465,stop,1,0,0,1,1,15,1,0
+7,1,omegaconf-64,replay,passed,69,,4.359462091000751,halt,1,1,1,0,0,68,0,1
+7,1,conllu-64,replay,failed,63,62,3.6767062610015273,stop,1,1,1,0,0,62,0,1
+7,1,borax-21,replay,passed,15,76,4.087380727985874,stop,1,1,1,0,0,14,0,1
+7,1,fsspec-966,replay,not run,2,233,6.035352353996132,stop,1,0,0,1,1,1,1,0
+7,1,icontract-112,replay,passed,69,203,5.230820555007085,stop,1,0,0,0,0,68,0,0
+7,1,pandas_dataclasses-122,preserve,not run,23,251,6.005121783004142,stop,1,1,1,0,0,22,0,1
+7,1,pre_commit_hooks-327,preserve,failed,16,251,6.113856483949348,stop,1,0,0,1,1,15,1,0
+7,1,omegaconf-64,preserve,passed,69,94,4.1380079360096715,stop,1,1,1,0,0,68,0,1
+7,1,conllu-64,preserve,failed,63,62,3.571394156955648,stop,1,1,1,0,0,62,0,1
+7,1,borax-21,preserve,passed,15,80,4.349123657040764,stop,1,1,1,0,0,14,0,1
+7,1,fsspec-966,preserve,not run,2,233,6.054095134022646,stop,1,0,0,1,1,1,1,0
+7,1,icontract-112,preserve,passed,69,203,5.351976565027144,stop,1,0,0,0,0,68,0,0
+8,1,dataclass_cli-2,preserve,passed,2,255,7.5615961190196685,stop,1,1,0,0,0,1,0,0
+8,1,bibtexparser-162,preserve,not run,8,252,7.868386681017,stop,1,1,1,0,0,7,0,1
+8,1,bibtexparser-316,preserve,passed,15,104,5.598052215005737,stop,1,0,0,0,0,14,0,0
+8,1,fffw-136,preserve,passed,29,165,6.771036649006419,stop,1,0,0,0,0,28,0,0
+8,1,masterchess-14,preserve,passed,77,536,9.306151880009566,stop,1,1,1,0,0,76,0,1
+8,1,croniter-69,preserve,passed,86,85,5.499229477951303,stop,0,0,0,0,0,85,0,0
+8,1,markdownify-200,preserve,passed,48,227,7.380740915017668,stop,1,1,1,0,0,47,0,1
+8,1,pre_commit_hooks-582,preserve,passed,2,104,5.402486376988236,stop,1,1,1,0,1,1,1,0
+8,1,markdownify-36,preserve,passed,37,255,7.6631345769856125,stop,0,0,0,0,0,36,0,0
+8,1,dataclass_cli-2,replay,passed,2,256,7.420553221018054,stop,1,1,0,0,0,1,0,0
+8,1,bibtexparser-162,replay,not run,8,575,10.508484860009048,stop,1,1,1,0,0,7,0,1
+8,1,bibtexparser-316,replay,passed,15,104,5.5565799959586,stop,1,0,0,0,0,14,0,0
+8,1,fffw-136,replay,passed,29,168,6.8171222870005295,stop,1,0,0,0,0,28,0,0
+8,1,masterchess-14,replay,passed,77,522,9.859044196957257,stop,1,1,1,0,0,76,0,1
+8,1,croniter-69,replay,passed,86,85,5.349280414986424,stop,0,0,0,0,0,85,0,0
+8,1,markdownify-200,replay,passed,48,222,7.548900600988418,stop,1,1,1,0,0,47,0,1
+8,1,pre_commit_hooks-582,replay,passed,2,104,5.552137135004159,stop,1,1,1,0,1,1,1,0
+8,1,markdownify-36,replay,passed,37,255,7.646102293976583,stop,0,0,0,0,0,36,0,0
+9,1,trafaret-109,replay,failed,115,366,9.098383693024516,stop,1,1,1,1,1,114,1,0
+9,1,numpydoc-175,replay,failed,35,321,9.161356763041113,stop,1,0,0,1,1,34,1,0
+9,1,markdownify-184,replay,not run,49,,7.078057830047328,halt,0,0,0,0,0,48,0,0
+9,1,dishka-87,replay,not run,6,107,6.177168665046338,stop,1,1,1,0,0,5,0,1
+9,1,croniter-13,replay,passed,79,68,5.75846648204606,stop,1,0,0,0,0,78,0,0
+9,1,masterchess-6,replay,passed,27,314,8.936363707995042,stop,1,1,0,0,0,26,0,0
+9,1,pyhocon-196,replay,passed,20,72,5.850838001992088,stop,1,1,1,0,0,19,0,1
+9,1,rx-492,replay,passed,6,67,5.657346666033845,stop,1,1,1,0,0,5,0,1
+9,1,masterchess-4,replay,passed,22,250,8.089427492988762,stop,1,1,0,0,0,21,0,0
+9,1,trafaret-109,preserve,failed,115,373,9.686619819025509,stop,1,1,1,0,0,114,0,1
+9,1,numpydoc-175,preserve,failed,35,,9.33390500297537,halt,1,0,0,1,1,34,1,0
+9,1,markdownify-184,preserve,not run,49,,8.511149560043123,halt,0,0,0,0,0,48,0,0
+9,1,dishka-87,preserve,not run,6,93,6.120971892029047,stop,1,1,1,0,0,5,0,1
+9,1,croniter-13,preserve,passed,79,68,5.702927392965648,stop,1,0,0,0,0,78,0,0
+9,1,masterchess-6,preserve,passed,27,440,9.824894536985084,stop,1,0,0,0,1,26,1,0
+9,1,pyhocon-196,preserve,passed,20,72,5.881386894034222,stop,1,1,1,0,0,19,0,1
+9,1,rx-492,preserve,passed,6,34,5.264448276022449,stop,1,1,1,0,0,5,0,1
+9,1,masterchess-4,preserve,passed,22,250,8.57515626505483,stop,1,1,0,0,0,21,0,0
+10,1,markdownify-117,preserve,failed,42,117,6.399627782986499,stop,1,1,0,0,0,41,0,0
+10,1,py_conway-39,preserve,passed,30,149,6.486915032961406,stop,1,0,0,0,0,29,0,0
+10,1,pycparser-394,preserve,not run,35,453,8.730636626016349,stop,1,0,0,0,0,34,0,0
+10,1,fffw-50,preserve,passed,11,192,7.234895532019436,stop,1,1,0,0,0,10,0,0
+10,1,fffw-68,preserve,not run,10,209,7.291195271012839,stop,1,0,0,1,0,9,1,0
+10,1,py_conway-52,preserve,passed,36,119,5.974752561014611,stop,1,0,0,0,0,35,0,0
+10,1,omegaconf-27,preserve,failed,109,154,6.964187967998441,stop,1,0,0,1,1,108,1,0
+10,1,fsspec-1202,preserve,not run,42,294,8.074688573018648,stop,1,1,1,0,0,41,0,1
+10,1,markdownify-117,replay,failed,42,117,6.434251639002468,stop,1,1,0,0,0,41,0,0
+10,1,py_conway-39,replay,passed,30,144,6.5149983880110085,stop,1,0,0,0,0,29,0,0
+10,1,pycparser-394,replay,not run,35,458,8.939216435013805,stop,1,1,1,0,0,34,0,1
+10,1,fffw-50,replay,passed,11,192,7.2487106419866905,stop,1,1,0,0,0,10,0,0
+10,1,fffw-68,replay,not run,10,214,7.383517676964402,stop,1,0,0,1,0,9,1,0
+10,1,py_conway-52,replay,passed,36,112,5.948091571975965,stop,1,0,0,0,0,35,0,0
+10,1,omegaconf-27,replay,failed,109,131,6.801239222986624,stop,0,0,0,0,0,108,0,0
+10,1,fsspec-1202,replay,not run,42,352,8.512306893011555,stop,1,1,1,0,0,41,0,1
+11,1,typesystem-65,replay,passed,17,101,4.810967967961915,stop,1,1,1,0,0,16,0,1
+11,1,fffw-56,replay,failed,7,611,8.288094402989373,stop,1,0,0,0,1,6,1,0
+11,1,py_conway-40,replay,passed,31,259,6.538907261041459,stop,1,1,1,0,0,30,0,1
+11,1,pre_commit-2686,replay,passed,5,161,5.469974061008543,stop,1,0,0,0,0,4,0,0
+11,1,dataclass_cli-10,replay,passed,8,64,4.305773566011339,stop,0,0,0,0,0,7,0,0
+11,1,croniter-86,replay,not run,104,,5.975316158030182,halt,0,0,0,0,0,103,0,0
+11,1,starlette-701,replay,passed,16,63,4.476704730011988,stop,1,0,0,0,1,15,1,0
+11,1,markdownify-114,replay,passed,43,137,5.8569253670284525,stop,1,1,1,0,0,42,0,1
+11,1,typesystem-65,preserve,passed,17,101,4.832272878964432,stop,1,1,1,0,0,16,0,1
+11,1,fffw-56,preserve,failed,7,579,8.318783264025114,stop,1,0,0,0,1,6,1,0
+11,1,py_conway-40,preserve,passed,31,263,6.760446769010741,stop,1,1,1,0,0,30,0,1
+11,1,pre_commit-2686,preserve,passed,5,166,5.864208601997234,stop,1,0,0,0,0,4,0,0
+11,1,dataclass_cli-10,preserve,passed,8,30,3.612158010015264,stop,0,0,0,0,0,7,0,0
+11,1,croniter-86,preserve,not run,104,,5.994565155997407,halt,0,0,0,0,0,103,0,0
+11,1,starlette-701,preserve,passed,16,139,5.86276753997663,stop,1,0,0,0,1,15,1,0
+11,1,markdownify-114,preserve,passed,43,188,6.469300018041395,stop,1,1,1,0,0,42,0,1
+12,1,bibtexparser-155,preserve,passed,7,137,5.569726073008496,stop,1,0,0,0,0,6,0,0
+12,1,rx-357,preserve,passed,4,50,4.095463036966976,stop,1,1,1,0,0,3,0,1
+12,1,dacite-216,preserve,failed,15,96,4.8614507670281455,stop,1,1,1,0,0,14,0,1
+12,1,fffw-80,preserve,passed,31,168,5.747805334976874,stop,1,0,0,0,0,30,0,0
+12,1,pandas_dataclasses-161,preserve,not run,5,49,4.34236210299423,stop,1,0,0,0,1,4,1,0
+12,1,fsspec-1245,preserve,passed,47,143,5.512524835008662,stop,1,1,1,0,0,46,0,1
+12,1,dishka-135,preserve,passed,2,242,6.208356240997091,stop,1,0,0,0,0,1,0,0
+12,1,jmespath-126,preserve,passed,2,66,4.71079030202236,stop,1,1,1,0,0,1,0,1
+12,1,bibtexparser-155,replay,passed,7,137,5.355315278982744,stop,1,0,0,0,0,6,0,0
+12,1,rx-357,replay,passed,4,50,4.22320473002037,stop,1,1,1,0,0,3,0,1
+12,1,dacite-216,replay,failed,15,96,4.756048077950254,stop,1,1,1,0,0,14,0,1
+12,1,fffw-80,replay,passed,31,450,7.305327164998744,stop,0,0,0,0,0,30,0,0
+12,1,pandas_dataclasses-161,replay,not run,5,49,4.2254747719853185,stop,1,0,0,0,1,4,1,0
+12,1,fsspec-1245,replay,passed,47,143,5.4188644319656305,stop,1,1,1,0,0,46,0,1
+12,1,dishka-135,replay,passed,2,229,6.369095686008222,stop,1,0,0,0,0,1,0,0
+12,1,jmespath-126,replay,passed,2,66,4.611226251989137,stop,1,1,1,0,0,1,0,1
+13,2,markdownify-36,replay,failed,37,461,8.168824979977217,stop,1,0,0,0,0,36,0,0
+13,2,pyhocon-196,replay,passed,20,72,4.735251266974956,stop,1,1,1,0,0,19,0,1
+13,2,pre_commit_hooks-582,replay,passed,2,112,4.830777069029864,stop,1,1,1,0,1,1,1,0
+13,2,fffw-50,replay,passed,11,170,6.413788356992882,stop,1,1,0,0,1,10,1,0
+13,2,masterchess-4,replay,passed,22,272,7.348990727041382,stop,1,1,0,0,0,21,0,0
+13,2,markdownify-117,replay,failed,42,93,5.228499152988661,stop,0,0,0,0,0,41,0,0
+13,2,bibtexparser-155,replay,passed,7,156,6.2999987920047715,stop,1,0,0,0,0,6,0,0
+13,2,markdownify-184,replay,failed,49,138,6.083208127005491,stop,1,1,0,1,1,48,1,0
+13,2,markdownify-36,preserve,failed,37,480,8.848760467022657,stop,1,0,0,0,0,36,0,0
+13,2,pyhocon-196,preserve,passed,20,72,4.9208620869903825,stop,1,1,1,0,0,19,0,1
+13,2,pre_commit_hooks-582,preserve,passed,2,112,5.186643330031075,stop,1,1,1,0,1,1,1,0
+13,2,fffw-50,preserve,passed,11,173,6.653712329978589,stop,1,1,0,0,1,10,1,0
+13,2,masterchess-4,preserve,passed,22,371,8.307660886959638,stop,1,1,1,0,0,21,0,1
+13,2,markdownify-117,preserve,failed,42,102,5.827209098031744,stop,1,1,1,0,0,41,0,1
+13,2,bibtexparser-155,preserve,passed,7,195,6.886982642987277,stop,1,0,0,0,0,6,0,0
+13,2,markdownify-184,preserve,failed,49,138,6.342706807015929,stop,1,1,0,1,1,48,1,0
+14,2,numpydoc-175,preserve,failed,35,244,8.718829346995335,stop,1,0,0,1,1,34,1,0
+14,2,fsspec-1245,preserve,passed,47,146,6.886896232026629,stop,1,0,0,0,0,46,0,0
+14,2,masterchess-14,preserve,passed,77,547,11.081579833989963,stop,1,1,1,0,0,76,0,1
+14,2,fffw-80,preserve,passed,31,395,10.0114062789944,stop,1,0,0,0,0,30,0,0
+14,2,jmespath-126,preserve,passed,2,124,6.882958183996379,stop,1,1,1,0,0,1,0,1
+14,2,fffw-136,preserve,passed,29,133,6.971178282983601,stop,1,0,0,0,1,28,1,0
+14,2,pycparser-394,preserve,not run,35,493,10.72220225899946,stop,1,1,1,0,0,34,0,1
+14,2,pre_commit_hooks-327,preserve,failed,16,251,8.649008001026232,stop,1,0,0,1,1,15,1,0
+14,2,numpydoc-175,replay,failed,35,191,7.303843803994823,stop,1,0,0,1,1,34,1,0
+14,2,fsspec-1245,replay,passed,47,156,7.155638199008536,stop,1,1,1,0,0,46,0,1
+14,2,masterchess-14,replay,passed,77,532,10.601021995011251,stop,1,1,1,0,0,76,0,1
+14,2,fffw-80,replay,passed,31,154,6.986121063004248,stop,1,0,0,0,0,30,0,0
+14,2,jmespath-126,replay,passed,2,126,6.453977260971442,stop,1,1,1,0,0,1,0,1
+14,2,fffw-136,replay,passed,29,199,7.865531076968182,stop,1,0,0,0,1,28,1,0
+14,2,pycparser-394,replay,not run,35,458,9.852000633021817,stop,1,1,1,0,0,34,0,1
+14,2,pre_commit_hooks-327,replay,failed,16,410,10.181856128037907,stop,1,0,0,0,1,15,1,0
+15,2,pandas_dataclasses-122,replay,not run,23,251,6.785918081004638,stop,1,1,1,0,0,22,0,1
+15,2,starlette-701,replay,not run,16,40,3.887364947993774,stop,1,0,0,0,1,15,1,0
+15,2,dishka-135,replay,passed,2,352,7.614665233006235,stop,1,0,0,0,0,1,0,0
+15,2,fffw-68,replay,failed,10,250,6.724841721996199,stop,1,0,0,1,0,9,1,0
+15,2,py_conway-40,replay,passed,31,183,6.105762783030514,stop,1,1,0,0,0,30,0,0
+15,2,icontract-112,replay,passed,69,341,7.528870559995994,stop,0,0,0,0,0,68,0,0
+15,2,rx-492,replay,passed,6,34,3.885224523022771,stop,1,1,1,0,0,5,0,1
+15,2,conllu-64,replay,failed,63,67,4.671089128009044,stop,1,1,1,0,0,62,0,1
+15,2,croniter-13,replay,passed,79,121,5.308183282031678,stop,1,1,1,0,0,78,0,1
+15,2,pandas_dataclasses-122,preserve,not run,23,251,6.855196767020971,stop,1,1,1,0,0,22,0,1
+15,2,starlette-701,preserve,not run,16,40,3.9749590379651636,stop,1,0,0,0,1,15,1,0
+15,2,dishka-135,preserve,passed,2,385,7.997766737011261,stop,1,0,0,0,0,1,0,0
+15,2,fffw-68,preserve,failed,10,250,6.903010698966682,stop,1,0,0,1,0,9,1,0
+15,2,py_conway-40,preserve,passed,31,183,6.346685984986834,stop,1,1,0,0,0,30,0,0
+15,2,icontract-112,preserve,passed,69,368,7.840204478998203,stop,1,0,0,0,0,68,0,0
+15,2,rx-492,preserve,passed,6,67,4.908508217020426,stop,1,1,1,0,0,5,0,1
+15,2,conllu-64,preserve,failed,63,60,4.530724600015674,stop,1,1,1,0,0,62,0,1
+15,2,croniter-13,preserve,passed,79,121,5.6262542639742605,stop,1,1,1,0,0,78,0,1
+16,2,borax-21,preserve,passed,15,66,3.7748847900074907,stop,1,0,0,0,0,14,0,0
+16,2,bibtexparser-316,preserve,passed,15,137,4.434306374983862,stop,1,0,0,0,0,14,0,0
+16,2,trafaret-109,preserve,passed,115,339,5.835519262996968,stop,1,1,1,0,1,114,1,0
+16,2,croniter-69,preserve,passed,86,98,4.118398432037793,stop,1,0,0,0,0,85,0,0
+16,2,fsspec-966,preserve,not run,2,233,5.239157098985743,stop,1,0,0,1,1,1,1,0
+16,2,borax-21,replay,passed,15,70,3.8004166610189714,stop,1,0,0,0,0,14,0,0
+16,2,bibtexparser-316,replay,passed,15,90,3.9706761119887233,stop,1,0,0,0,0,14,0,0
+16,2,trafaret-109,replay,passed,115,340,5.597276154032443,stop,1,1,1,0,1,114,1,0
+16,2,croniter-69,replay,passed,86,95,3.733301386993844,stop,1,0,0,0,0,85,0,0
+16,2,fsspec-966,replay,not run,2,188,4.731251401011832,stop,0,0,0,0,0,1,0,0
+17,2,bibtexparser-162,replay,not run,8,297,8.44919500197284,stop,1,0,0,0,0,7,0,0
+17,2,omegaconf-27,replay,failed,109,547,9.647497367055621,stop,1,0,0,1,1,108,1,0
+17,2,dataclass_cli-2,replay,passed,2,265,7.798028096964117,stop,1,1,0,0,0,1,0,0
+17,2,croniter-86,replay,not run,104,,6.896297217987012,halt,0,0,0,0,0,103,0,0
+17,2,markdownify-200,replay,passed,48,206,7.169155620038509,stop,1,1,1,0,0,47,0,1
+17,2,typesystem-65,replay,passed,17,101,5.694713103992399,stop,1,1,1,0,0,16,0,1
+17,2,masterchess-6,replay,passed,27,232,7.729026465036441,stop,1,0,0,0,0,26,0,0
+17,2,dishka-87,replay,not run,6,118,5.877857738989405,stop,1,1,1,0,0,5,0,1
+17,2,bibtexparser-162,preserve,not run,8,203,7.183874826005194,stop,1,0,0,0,0,7,0,0
+17,2,omegaconf-27,preserve,failed,109,64,5.785860786039848,stop,1,0,0,1,1,108,1,0
+17,2,dataclass_cli-2,preserve,passed,2,256,7.49991128500551,stop,1,1,0,0,0,1,0,0
+17,2,croniter-86,preserve,not run,104,,6.818990325962659,halt,0,0,0,0,0,103,0,0
+17,2,markdownify-200,preserve,passed,48,206,7.23845802800497,stop,1,1,1,0,0,47,0,1
+17,2,typesystem-65,preserve,passed,17,101,5.701092434988823,stop,1,1,1,0,0,16,0,1
+17,2,masterchess-6,preserve,passed,27,226,7.439256346959155,stop,1,0,0,0,0,26,0,0
+17,2,dishka-87,preserve,not run,6,118,5.865541210980155,stop,1,1,1,0,0,5,0,1
+18,2,dataclass_cli-10,preserve,passed,8,89,4.758738933014683,stop,1,0,0,0,0,7,0,0
+18,2,pre_commit-2686,preserve,passed,5,137,5.372515394992661,stop,1,0,0,0,0,4,0,0
+18,2,omegaconf-64,preserve,passed,69,,4.563213905028533,halt,1,0,0,0,1,68,1,0
+18,2,fsspec-1202,preserve,not run,42,326,6.652040112006944,stop,1,1,1,0,0,41,0,1
+18,2,py_conway-52,preserve,passed,36,111,4.899526328023057,stop,0,0,0,0,0,35,0,0
+18,2,fffw-56,preserve,failed,7,619,8.309181898017414,stop,1,0,0,0,1,6,1,0
+18,2,py_conway-39,preserve,passed,30,124,5.265559947001748,stop,1,0,0,0,0,29,0,0
+18,2,pandas_dataclasses-161,preserve,not run,5,48,4.123916225042194,stop,1,0,0,0,1,4,1,0
+18,2,rx-357,preserve,passed,4,50,4.123585567984264,stop,1,0,0,0,0,3,0,0
+18,2,dataclass_cli-10,replay,passed,8,120,4.890936804993544,stop,1,1,0,0,0,7,0,0
+18,2,pre_commit-2686,replay,passed,5,170,5.458436869026627,stop,1,0,0,0,0,4,0,0
+18,2,omegaconf-64,replay,passed,69,90,4.421813631022815,stop,1,1,1,0,0,68,0,1
+18,2,fsspec-1202,replay,not run,42,363,7.019154058012646,stop,0,0,0,0,0,41,0,0
+18,2,py_conway-52,replay,passed,36,111,4.889739727950655,stop,0,0,0,0,0,35,0,0
+18,2,fffw-56,replay,failed,7,383,7.15678406402003,stop,1,0,0,1,1,6,1,0
+18,2,py_conway-39,replay,passed,30,164,5.843586970004253,stop,1,0,0,0,0,29,0,0
+18,2,pandas_dataclasses-161,replay,not run,5,48,4.015568803995848,stop,1,0,0,0,1,4,1,0
+18,2,rx-357,replay,passed,4,50,4.214418096002191,stop,1,0,0,0,0,3,0,0
