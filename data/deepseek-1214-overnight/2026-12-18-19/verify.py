@@ -122,8 +122,166 @@ def streams():
         assert len(sub)==4
         print('Streaming',p,'median worst pause, ms',round(med(sub,'max_gap_ms')))
 
+def kept(group):
+    return sum(int(v['hits'])>=64000 for v in group)
+
+def summarize(label,group):
+    print(label, 'jobs, cache hits >=64k, % cached, median first tool (s), strict passes',
+          len(group), kept(group), round(100*total(group,'hits')/total(group,'opening'),3),
+          round(med(group,'tool_s'),3),total(group,'strict'))
+
+def overnight():
+    waves=read('project-waves')
+    data=read('project-jobs')
+    assert len(data)==sum(int(v['n']) for v in waves)
+    for wave in waves:
+        jobs=[j for j in data if all(j[k]==wave[k] for k in ['layout','cohort','visit'])]
+        assert len(jobs)==int(wave['n'])==total(jobs,'code')==total(jobs,'saves')
+        for key in ['strict','opening','hits','out']:assert total(jobs,key)==int(wave[key])
+        assert all((j['receipt']=='bare')==(j['strict']=='1') for j in jobs)
+        assert kept(jobs)==int(wave['over64'])
+        same(wave['pct'],100*total(jobs,'hits')/total(jobs,'opening'))
+        assert float(wave['preempt'])==int(wave['preempt_between'])==0
+        assert (wave['concurrent']=='1')==(float(wave['overlap_ms'] or 0)>0 and len(jobs)>1)
+        if len(jobs)>1 and wave['concurrent']=='0':
+            assert (wave['layout'],wave['cohort'],wave['visit'])==('turn','bridge','midnight')
+            assert wave['all_done']==wave['first']==''
+        else:
+            for a,b in [('tool_s','first'),('ttft','ttft'),('feedback','test')]:same(med(jobs,a),wave[b])
+        if wave['visit']=='prime':assert total(jobs,'hits')==0
+    primary=[j for j in data if j['cohort'] in ('A','B')]
+    assert all(j['simultaneous']=='1' for j in primary)
+    for k,n in [('prime',32),('immediate',32),('midnight',16),('morning',32),('again',32)]:
+        rows=[j for j in primary if j['visit']==k]
+        assert len(rows)==n
+        assert len(set((j['layout'],j['cohort'],j['slot']) for j in rows))==n
+        if k=='midnight':assert all(j['cohort']=='A' for j in rows)
+        summarize(k,rows)
+    b=[j for j in data if j['cohort']=='bridge' and j['visit']=='midnight']
+    assert kept(b)==len(b)==4 and total(b,'simultaneous')==2
+    summarize('small date check',b)
+    assert [total([j for j in primary if j['layout']==k],'strict') for k in ('turn','plugin')]==[55,72]
+    assert all(j['receipt'] in ('record','bare') for j in primary)
+    assert [kept([j for j in primary if j['visit']==k]) for k in ('prime','immediate','midnight','morning','again')]==[0,32,0,0,32]
+    assert len(primary)==144 and total(primary,'code')==total(primary,'saves')==144
+
+def rotation():
+    waves=read('rotation-waves')
+    data=read('rotation-jobs')
+    assert len(waves)==29 and len(data)==232
+    for wave in waves:
+        jobs=[j for j in data if j['visit']==wave['visit']]
+        assert len(jobs)==total(jobs,'code')==total(jobs,'saves')==8
+        for key,col in [('strict','strict'),('opening','open'),('hits','hits'),('out','output')]:
+            assert total(jobs,key)==int(wave[col])
+        assert int(wave['preemptions'])==total(jobs,'preempt_between')==0
+        assert float(wave['wall'])>=max(float(j['wall_s']) for j in jobs)
+    select=lambda prefix:[j for j in data if j['visit'].startswith(prefix)]
+    assert len(select('open'))==24 and len(select('other'))==128
+    assert total(select('open')+select('other'),'hits')==0
+    for prefix,n in [('often',24),('once',8),('last',24),('again',24)]:
+        jobs=select(prefix)
+        assert len(jobs)==n
+        for arm in ['after32','after64','idle']:
+            part=[j for j in jobs if j['arm']==arm]
+            if not part:continue
+            assert len(set(j['slot'] for j in part))==8
+            summarize(prefix+' '+arm,part)
+        if prefix in ['last','again']:
+            assert len(set((r['arm'],r['slot']) for r in jobs))==24
+            for slot in range(8):assert len(set(j['issue'] for j in jobs if int(j['slot'])==slot))==1
+    assert total(data,'strict')==203
+    assert [kept([j for j in select('last') if j['arm']==k]) for k in ('idle','after64','after32')]==[0,0,8]
+    assert kept(select('again'))==kept(select('often'))==24 and kept(select('once'))==0
+    assert total(select('other'),'opening')==8732416
+    assert total([x for x in waves if x['visit'].startswith('often')],'uncached_input')==32559
+    assert total([x for x in waves if x['visit'].startswith('once')],'uncached_input')==553571
+    print('Rotation strict passes',total(data,'strict'),'of',len(data))
+
+def service():
+    checks=read('warm-service')
+    assert len(checks)==14 and total(checks,'n')==total(checks,'once')==total(checks,'success')==112
+    assert all(int(v['cached'])>=8*64000 and int(v['min_cached'])>=64000 for v in checks if v['stage']=='replay8')
+    assert set(int(v['gateway_restarts_since_initial']) for v in checks)=={0,1}
+    assert total(checks,'service_restarts')==0
+    last=checks[-1]
+    assert last['visit']=='close' and last['stage']=='replay8'
+    print('Final replay % cached',round(100*int(last['cached'])/int(last['inputs']),3))
+    ranks=read('resources')
+    rails=read('rail-counters')
+    service,=read('service-window')
+    assert len(ranks)==8 and set(int(r['rank']) for r in ranks)==set(range(8))
+    assert all(float(r['min_gib'])>=8 and float(r['peak_mhz'])<=2000 and
+               float(r['peak_gpu'])<80 and float(r['peak_acpi'])<90 for r in ranks)
+    assert total(ranks,'oom_kill')==total(ranks,'pswpout')==0
+    assert len(rails)==16 and {(int(r['rank']),int(r['port'])) for r in rails}=={(i,k) for i in range(8) for k in (0,1)}
+    assert all(min(int(r['port_xmit_data']),int(r['port_rcv_data']))>0 for r in rails)
+    for k in ['req_cqe_error','resp_cqe_error','out_of_buffer']:assert total(rails,k)==0
+    assert int(service['engine_restarts'])==int(service['preemptions'])==0 and int(service['engine_pool_tokens'])==6165971
+    print('Trace samples, lowest GiB, GPU and board peaks, sequence events', total(ranks,'n'),
+          min(float(v['min_gib']) for v in ranks),max(float(v['peak_gpu']) for v in ranks),
+          max(float(v['peak_acpi']) for v in ranks),total(rails,'packet_seq_err'))
+    print('Controller swap-out MiB',int(service['client_page_bytes'])*int(service['client_swap_out_pages'])/2**20)
+
+def morning_start():
+    groups=read('cold-priority')
+    jobs=read('cold-priority-jobs')
+    assert len(jobs)==8*len(groups)==64
+    assert total(jobs,'hits')==0 and total(jobs,'code')==total(jobs,'saves')==total(jobs,'strict')==len(jobs)
+    assert [r['variant'] for r in groups]==list('ABBABAAB')
+    for w in groups:
+        sub=[j for j in jobs if j['pair']==w['pair'] and j['variant']==w['variant']]
+        assert int(w['overlap'])==(8 if w['variant']=='A' else 7)
+        assert len(sub)==8 and total(sub,'explicit')==8 and total(sub,'strict')==int(w['strict'])
+        assert sub[0]['slot']=='0'
+        same(w['first'],sub[0]['offer_first'])
+        same(w['tested'],sub[0]['offer_test'])
+        same(w['finished'],sub[0]['offer_done'])
+        same(w['bg_test'],med(sub[1:],'offer_test'))
+        same(w['bg_last'],max(float(j['offer_done']) for j in sub[1:]))
+        assert max(float(j['offer_done']) for j in sub)<=float(w['wall'])
+        if w['variant']=='B':
+            assert min(float(j['wait']) for j in sub[1:])>=float(w['first'])-.002
+    for ix in range(0,len(groups),2):
+        a,b=groups[ix:ix+2]
+        assert a['pair']==b['pair']
+        for i in range(8):
+            u,v=jobs[ix*8+i],jobs[(ix+1)*8+i]
+            assert all(u[k]==v[k] for k in ['issue','slot','opening','cohort'])
+    for ix in range(4):
+        a,b=sorted([w for w in groups if int(w['pair'])==ix],key=lambda w:w['variant'])
+        assert float(a['tested'])>float(b['tested']) and float(a['wall'])<float(b['wall'])
+    for typ in ('A','B'):
+        v=[g for g in groups if g['variant']==typ]
+        print('All cold',typ,'first, checked, group seconds',*[round(med(v,k),2) for k in ('first','tested','wall')],total(v,'strict'),'strict passes')
+
+def inventory():
+    builds=read('builds')
+    spec=read('sources')
+    topo=read('topology-dec18')
+    watch=read('watch')
+    window,=read('service-window')
+    assert len(builds)==8 and total(builds,'restarts')==0
+    assert sorted(Counter(x['image_id'] for x in builds).values())==[3,5]
+    assert all(x['page_bytes']=='4096' and x['kernel']=='7.0.0-1024-nvidia' and x['driver']=='580.178.04' for x in builds)
+    assert len(spec)==6 and spec[0]['tree']=='ed1bdb7a7684da33d403a055521ac0c4dd7ca670'
+    assert len(topo)==16 and len(set(x['physical_port'] for x in topo))==8
+    assert all(x['link_gbps']=='200' and x['mtu']=='9000' for x in topo)
+    assert len(watch)==int(window['controller_samples'])
+    for row in watch:
+        assert int(row['cpu_cap_khz'])==2000000 and int(row['gpu_mhz'])<=2000
+        assert int(row['preemptions'])==0 and min(float(row[k]) for k in ['lowest_serving_gib','free_gib'])>=8
+    same(min(float(q['free_gib']) for q in watch),window['client_min_gib'])
+    assert watch[-1]['swap_out_since_start']==window['client_swap_out_pages']
+    assert watch[0]['est']==window['client_start_est'] and watch[-1]['est']==window['client_end_est']
+
 if __name__=='__main__':
     assert __debug__
     retry()
     streams()
     admission()
+    overnight()
+    rotation()
+    service()
+    morning_start()
+    inventory()

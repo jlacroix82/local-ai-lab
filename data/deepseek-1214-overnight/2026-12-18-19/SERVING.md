@@ -61,6 +61,26 @@ We preselected two combined settings. A sends all eight with the old prompt. B l
 
 Each directory delivered its checked foreground patch earlier under B, saving between 4.35 and 5.15 seconds. Each group finished between 0.55 and 1.39 seconds later. The median paired cost was 0.94 seconds. Subtracting the two separate group medians gives 1.30 seconds. [Each pair](transfer.csv) · [All jobs including warmup](transfer-jobs.csv)
 
+## If all eight projects start cold
+
+The evening experiment always gave the foreground agent a cached opening. After the 05:50 rotation showed that some sessions could lose it, we specified an additional test. It ran after the morning return and before the final service warmup. Every opening had a new cache key and zero recorded cached tokens. Both arms used the additional receipt instruction, identical opening requests apart from the keys, and identical assignments within each pair. Only the release rule changed.
+
+Four new directories saw the policies in AB, BA, BA, AB order. The foreground worker got a different one of the four Sonar edits per pair. A released everyone. B let that worker read first and then released its seven peers. All eight opening calls overlapped in A. In B, seven overlapped after the first read. Every worker's clock includes time held in the client.
+
+| Median of four waves | Together | First read ahead |
+| --- | ---: | ---: |
+| First foreground tool | 37.19 s | 9.24 s |
+| Foreground checks passed | 46.51 s | 14.27 s |
+| Foreground final reply | 49.23 s | 17.22 s |
+| Typical background check¹ | 58.40 s | 59.72 s |
+| Last background reply | 73.43 s | 74.81 s |
+| All eight workers finished | 74.55 s | 75.62 s |
+| Correct, one save and exact receipt | 32/32 | 32/32 |
+
+¹ First take the median within each set of seven peers, then the median across the four waves.
+
+The four matched foreground gains were 59.02, 37.20, 27.78 and 14.34 seconds. Their median was 32.49 seconds. The group took 0.87, 0.55, 2.11 and 1.26 seconds longer. Times in the table are the separate arm medians. The simultaneous foreground client was sometimes near the back of the queue. The effect depends on arrival order. The other clients are paying for a designated person's priority, and we did not test long-term fairness. [Pairs](cold-priority.csv) · [All 64 attempts](cold-priority-jobs.csv)
+
 ## Streaming interruptions
 
 Before the agent trial a separate client asked for a Python LRU cache with get and put, type hints, docstrings and unit tests. One second later three independent 32,781-token documents were offered. Each asked for OK. A tiny OK probe followed at 1.35 seconds. We varied admission in four balanced orders. Timing includes client waiting. Count the longest pause between delivered text fragments. A fragment can include several model tokens.

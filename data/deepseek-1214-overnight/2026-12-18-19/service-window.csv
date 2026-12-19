@@ -1,0 +1,2 @@
+client_start_est,client_end_est,start_est,end_est,hours,controller_samples,client_min_gib,client_peak_gpu,client_peak_acpi,client_swap_out_pages,client_page_bytes,controller_interval_max_s,preemptions,engine_restarts,engine_pool_tokens
+2026-12-18T19:32:09-05:00,2026-12-19T06:55:05-05:00,2026-12-18T19:27:20-05:00,2026-12-19T06:55:13-05:00,11.464707330862682,674,49.458919525146484,50,54.4,189727,4096,61.43099570274353,0,0,6165971

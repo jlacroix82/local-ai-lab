@@ -92,6 +92,81 @@ def admission():
     txt(54,851,'Three waves per row. Times include the queue. Bars start at zero and use a separate scale per metric and section.',19,slate)
     footer(877,'64K projects  •  Dec 2026')
     save('shared-coding')
+def returning():
+    data=rows('rotation-jobs')
+    groups=rows('rotation-waves')
+    start('Which projects were still warm after 128 jobs?',
+          'Eight sessions per schedule on two codebases. The model stayed loaded. Each opening had 68,222 tokens.',
+          'Returning to code',1004)
+    xs=[67,526,734,939,1166]
+    for x,s in zip(xs,['Between visits','Extra work','Still warm','First tool','Checked edit']):
+        txt(x,235,s,23,ink,True)
+    for x,s in zip(xs,['One overnight rotation','Jobs / seconds','At final return','Median wait','Median wait']):
+        txt(x,265,s,19,slate)
+    for i,(arm,title,extra) in enumerate([('idle','No intervening work',None),('after64','Work once, after 64 jobs','once'),('after32','Work every 32 jobs','often')]):
+        items=[j for j in data if j['visit'].startswith('last') and j['arm']==arm]
+        assert len(items)==8 and total(items,'opening')==8*68222
+        earlier=[r for r in groups if extra and r['visit'].startswith(extra)]
+        spent=sum(float(r['wall']) for r in earlier)
+        warm=sum(int(j['hits'])>=64000 for j in items)
+        y=287+i*97
+        rect(54,y,1332,96,'#e1f1ea' if i==2 else ('#eff3f2' if i==0 else paper))
+        txt(68,y+54,title,25,ink,i==2)
+        txt(xs[1],y+54,f'{8*len(earlier)} / {spent:.1f} s',24,slate,True)
+        txt(xs[2],y+43,f'{warm} of 8',26,teal if warm else slate,True)
+        for n in range(8):rect(xs[2]+n*19,y+58,14,14,teal if n<warm else '#bdcccb',2)
+        for x,key,color in zip(xs[3:],['tool_s','check_s'],[blue,teal]):
+            v=med(items,key)
+            txt(x,y+43,f'{v:.2f} s',26,color,True)
+            bar(x,y+62,170,v,50,color)
+    txt(54,627,'On the next turn, all 24 projects were warm again.',30,teal,True)
+    txt(54,672,'The final return mixed all three schedules in groups of eight. Cold projects waited on one another.',22,slate)
+    txt(54,706,'Both rows with zero hits needed the full prompt. Queue position can change the wait.',22,slate)
+    rect(54,746,1332,116,'#edf2f3',7)
+    txt(75,785,'Warm means at least 64,000 opening tokens reused. Extra work counts real eight-agent edits and group time.',20,ink)
+    txt(75,818,'All 232 edits passed and saved once. Only 203 replies had the exact receipt. The bars use a 0–50 second scale.',20,ink)
+    txt(75,847,'Eight seeded defects, repeated. This one traffic pattern cannot set a universal refresh interval.',18,slate)
+    footer(898,'Hermes C8  •  Dec 2026')
+    save('returning-projects')
+def all_cold():
+    data=rows('cold-priority')
+    baseline=[v for v in data if v['variant']=='A']
+    first=[v for v in data if v['variant']=='B']
+    assert len(baseline)==len(first)==4 and total(data,'code')==total(data,'strict')==64
+    start('A faster patch for the person waiting',
+          'Eight cold projects. Same issues and instructions. The client decides when to start the other seven.',
+          'Morning starts',1006)
+    rect(54,215,642,133,'#e1f1ea',8)
+    rect(715,215,671,133,'#f4e9de',8)
+    for x,key,description,color in [(79,'tested','ONE DEVELOPER    /    PATCH PASSED TESTS',teal),(740,'wall','WHOLE GROUP    /    ALL EIGHT FINISHED',rust)]:
+        txt(x,253,description,21,color,True)
+        txt(x,317,f"{med(baseline,key):.2f} s  →  {med(first,key):.2f} s",43,ink,True)
+    txt(54,402,'Time to a checked foreground patch, by pair',27,ink,True)
+    for x,color,lab in [(864,blue,'Together'),(1104,teal,'First read ahead')]:
+        rect(x,383,16,16,color,4);txt(x+25,399,lab,21,ink,True)
+    left=235;span=1052
+    for t in (0,20,40,60,80):
+        x=left+t*span/80
+        rect(x,458,2,272,'#d3dfdf')
+        txt(x,446,str(t)+' s',18,slate,False,'middle')
+    for i,(a,b) in enumerate(zip(baseline,first)):
+        assert a['pair']==b['pair']
+        y=489+i*67
+        txt(72,y+8,'Pair '+str(i+1),24,ink,True)
+        x1=left+float(b['tested'])*span/80
+        x2=left+float(a['tested'])*span/80
+        rect(x1,y-3,x2-x1,6,'#b0c9d2')
+        for x,item,col,dx,side in [(x1,b,teal,-20,'end'),(x2,a,blue,20,'start')]:
+            rect(x-10,y-10,20,20,col,10)
+            txt(x+dx,y+8,f"{float(item['tested']):.2f} s",23,col,True,side)
+    txt(54,778,'The first read helped in every pair. The group paid an extra 0.55 to 2.11 seconds.',26,ink,True)
+    txt(54,823,'All 64 edits passed, saved once and returned the exact receipt. Each pair used the same eight seeded issues.',22,slate)
+    txt(54,859,'Top row shows medians. Timing starts when all clients are ready and includes waiting in the queue.',21,slate)
+    footer(899,'Hermes  •  64K projects  •  Dec 2026')
+    save('first-read')
+
 if __name__=='__main__':
     repair()
     admission()
+    returning()
+    all_cold()
