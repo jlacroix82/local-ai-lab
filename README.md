@@ -10,6 +10,7 @@ The [comparison index](docs/comparisons.md) collects local before-and-after meas
 
 Use the [results handoff template](docs/results-handoff-template.md) to prepare new findings and evidence for the lab tracker.
 
+- **[18 · Giving one developer a head start on a shared DeepSeek server](notes/18-deepseek-1214-overnight.md)** With eight cold projects, a first read cut the wait for a passing check from 46.51 to 14.27 seconds and added about one second to the group.
 - **[17 · Can DeepSeek learn to fix its own code?](notes/17-deepseek-1214-rsi.md)** Across 24 rounds the retry strategies tied at 228/620 in the middle phase, then the selected rule fixed 23/60 fresh issues versus 19/60 at higher cost and with more regressions. [Explore all 24 rounds](https://jlacroix82.github.io/local-ai-lab/deepseek-1214-rsi/)
 - **[16 · DeepSeek built a 747 and a steam engine](notes/16-deepseek-1214-visuals.md)** The locomotive missed all eight rod checks, and a formatting change raised ChartQA from 68 to 110 out of 120 with low thinking. [Explore the 3D models](https://jlacroix82.github.io/local-ai-lab/deepseek-1214-visuals/).
 - **[15 · DeepSeek 1214 at 128 concurrent requests](notes/15-deepseek-1214-tp8.md)** Eight Sparks at 2 GHz sustained 832.8 tok/s at C128. Moving the shared files ahead of each assignment cut the median Hermes first-tool wait from 41.4 to 9.6 seconds.

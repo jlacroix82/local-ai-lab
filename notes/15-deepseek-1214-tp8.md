@@ -52,7 +52,7 @@ I matched the [Sonar workload](https://github.com/christopherowen/Sonar/tree/d43
 
 ## Setup and evidence
 
-I used the [official DeepSeek V4.1 Flash 1214 revision](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe) on eight 128 GB GB10 systems, tensor parallelism across all eight, two 200 Gb/s RoCE rails per node and CPU/GPU caps of 2 GHz. The runtime was a locally adapted 1107 vLLM build with 1214 tokenizer and grammar changes, 4 KiB pages, device-resident Engram, a 131,072-token context ceiling, 8,192 batched tokens and 2 GiB KV per rank for the scaling runs. The speed tests used greedy decoding with thinking off. Each startup passed 20 protocol and 24 independent association checks.
+I used the [official DeepSeek V4.1 Flash 1214 revision](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe) on eight 128 GB GB10 systems, tensor parallelism across all eight, two logical RoCE paths sharing one physical 200 Gb/s switch port per node and CPU/GPU caps of 2 GHz. The runtime was a locally adapted 1107 vLLM build with 1214 tokenizer and grammar changes, 4 KiB pages, device-resident Engram, a 131,072-token context ceiling, 8,192 batched tokens and 2 GiB KV per rank for the scaling runs. The speed tests used greedy decoding with thinking off. Each startup passed 20 protocol and 24 independent association checks.
 
 All 12,063 mixed requests across the main runs and shorter screens finished without a request error. Both rails carried traffic on every rank. Packet sequence counters rose, and I haven't isolated their effect on throughput. Peak GPU and board sensor readings were 69°C and 72.5°C. No node crossed the 8 GiB floor. The 128-client test used short requests. It doesn't establish 128 simultaneous full-length sessions.
 
@@ -131,3 +131,9 @@ I chose **6 GiB per machine** with the existing 8 GiB floor. Both starts passed 
 On the first start the benchmark controller loaded the wrong foreground test and tried to reuse an existing log name during recovery. The service stayed up. I fixed both issues before the managed restart. Startup is enabled. A physical reboot and multi-day reliability remain untested. [Service checks](https://github.com/jlacroix82/local-ai-lab/blob/33b972b049d1ad562d7b546f6551db4cc62ae982/data/deepseek-1214-tp8/2026-12-18-hermes/service.csv)
 
 The nearest outside measurement I found was [DS41-fast on four Sparks](https://github.com/knapcio/ds41-fast/blob/8800bcc7ec42d248ceb8818f7f983deb0df167c6/README.md#multi-turn-prefix-caching). It reports a 64K follow-up with 301 new tokens going from 4,344 to 270 ms to first token. The engine, machine count and timing endpoint differ from the checked jobs here.
+
+## December 19 follow-up
+
+A loaded service can still have to reread a project. [Lab Note 18](18-deepseek-1214-overnight.md#will-my-project-still-be-warm-tomorrow) follows 32 sessions into the next morning and compares three return schedules with 128 other jobs. A separate [scheduling test](18-deepseek-1214-overnight.md) measured the cost of giving one developer the first read.
+
+**Topology correction.** The [December 18 port inventory](https://github.com/jlacroix82/local-ai-lab/blob/801d0384d2fc634e758cbcf8b632418370ce1e66/data/deepseek-1214-overnight/2026-12-18-19/topology-dec18.csv) showed two logical paths per machine sharing a single 200 Gb/s switch port. I corrected the description above. All measurements stand as recorded.
