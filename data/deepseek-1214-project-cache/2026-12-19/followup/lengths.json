@@ -1,0 +1,130 @@
+{
+  "checks": "abcfb9a625f5195b5d0c31d85873ca53755c47d7b48a9aad5f9474d7a23a5dee",
+  "groups": {
+    "0": {
+      "10": {
+        "cut": 2575,
+        "end": 123784,
+        "prime": 32751,
+        "updates": {
+          "append": [
+            {
+              "common_tokens": 32632,
+              "step": 1,
+              "tokens": 32801
+            },
+            {
+              "common_tokens": 32670,
+              "step": 2,
+              "tokens": 32818
+            },
+            {
+              "common_tokens": 32687,
+              "step": 3,
+              "tokens": 32835
+            }
+          ],
+          "compact": [
+            {
+              "common_tokens": 32632,
+              "step": 1,
+              "tokens": 32801
+            },
+            {
+              "common_tokens": 32657,
+              "step": 2,
+              "tokens": 32801
+            },
+            {
+              "common_tokens": 32657,
+              "step": 3,
+              "tokens": 32801
+            }
+          ],
+          "rewrite": [
+            {
+              "common_tokens": 3292,
+              "step": 1,
+              "tokens": 32764
+            },
+            {
+              "common_tokens": 3292,
+              "step": 2,
+              "tokens": 32764
+            },
+            {
+              "common_tokens": 3292,
+              "step": 3,
+              "tokens": 32764
+            }
+          ]
+        }
+      },
+      "source_sha256": "e3d1bfb6593b86710e1931c2e0e97e98d632be0ecd5c67b2f1b2930148dd8bee"
+    },
+    "1": {
+      "10": {
+        "cut": 2696,
+        "end": 124808,
+        "prime": 32734,
+        "updates": {
+          "append": [
+            {
+              "common_tokens": 32615,
+              "step": 1,
+              "tokens": 32784
+            },
+            {
+              "common_tokens": 32653,
+              "step": 2,
+              "tokens": 32801
+            },
+            {
+              "common_tokens": 32670,
+              "step": 3,
+              "tokens": 32818
+            }
+          ],
+          "compact": [
+            {
+              "common_tokens": 32615,
+              "step": 1,
+              "tokens": 32784
+            },
+            {
+              "common_tokens": 32640,
+              "step": 2,
+              "tokens": 32784
+            },
+            {
+              "common_tokens": 32640,
+              "step": 3,
+              "tokens": 32784
+            }
+          ],
+          "rewrite": [
+            {
+              "common_tokens": 3276,
+              "step": 1,
+              "tokens": 32747
+            },
+            {
+              "common_tokens": 3276,
+              "step": 2,
+              "tokens": 32747
+            },
+            {
+              "common_tokens": 3276,
+              "step": 3,
+              "tokens": 32747
+            }
+          ]
+        }
+      },
+      "source_sha256": "ecf3243c52ff7e91eb7b9b843316e269d0e80ed86c7bce894e68c2f0edf138dc"
+    }
+  },
+  "tokenizer": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+  "tokenizers": "0.22.2",
+  "upstream": "e98e076bbb48ffc35e4e1ed6748a4aba3f793b10b324f41a7e7a61ac25583c90"
+}

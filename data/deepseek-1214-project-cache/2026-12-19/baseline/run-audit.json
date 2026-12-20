@@ -1,0 +1,11 @@
+{
+  "checked_speed_requests": 2013,
+  "native_output": 257664,
+  "checked_prefill_returns": 39,
+  "agent_jobs": 128,
+  "turns": 512,
+  "projection_fp32": 159822400,
+  "same_units": true,
+  "heldout_projection_wins": 53,
+  "warm": 528384
+}

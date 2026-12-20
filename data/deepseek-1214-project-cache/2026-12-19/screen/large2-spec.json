@@ -1,0 +1,43 @@
+{
+  "label": "pgx19large2",
+  "phase": "holdout",
+  "seed": 1789129,
+  "sequence": [
+    641,
+    640,
+    570,
+    511,
+    320,
+    300,
+    257,
+    200,
+    160,
+    155,
+    129,
+    128
+  ],
+  "pairs": 48,
+  "replays": 8,
+  "draws": 6,
+  "version": "0.1.15+snapshot.35f15411cf3af0fc06a1cb0097215b1372a40464",
+  "arms": {
+    "A": "stock",
+    "B": "stage3",
+    "C": "stage3_tail",
+    "D": "stage2"
+  },
+  "patch": "791cc41e1f8feb9ec9047449a5a01b7cd9e0e200e220240654151fdc88142e75",
+  "trial": "cfaa644115b347bda80cf4779704ffca41d853b11030c736f410661438862f4a",
+  "recipe": "78c226bc65cdb2196296ac4d00d8c6c65df5a57dca064928bf68632d9fbbd575",
+  "reference": "99c699b3135806b11b7f5130ec33d1cd2b85e0537fa062d02ccbaab7e25d16e5",
+  "compiler": "e678990f7e4859ff28bb7610e1ca64850b534663eab37137b51d9c64f6652871",
+  "base": "064a38e436c039cc819d6f6b61ef94bb83d9253855e9267cedf9eb810c0ab79d",
+  "deployed": "324bd5c60dc0936b2aef627d62b029160ac8417ef46a11c6194176d16cdb02a7",
+  "sha": {
+    "window.py": "687ed11e3715a7988e771d824062a57fa80d27ce516fbab367fc0f9be16af3b9",
+    "choices.py": "1ce53b311cd232535f07b0d5e1eae12e5fc6dac5aeaf303c2fd10d3ca6f38bc5",
+    "project.py": "032309ac1c6de4643599edd135d61ecfc215324679677ca56835f18837f476f2",
+    "watch.py": "712970b53c8d2a13aba31fa7adc558d7f7574010846d966828d8a597b4c971c2",
+    "score.py": "c95b6d3c9f49c15aafd00bc87f8d45c75456300db79741adfd6c928743537d9d"
+  }
+}

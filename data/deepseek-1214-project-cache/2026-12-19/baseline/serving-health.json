@@ -1,0 +1,14 @@
+{
+  "min_gib": 10.881649017333984,
+  "peak_gpu": 59,
+  "peak_acpi": 61.3,
+  "swap_out": 0,
+  "swap_in": 176,
+  "oom": 0,
+  "max_sample_gap": 1.172886610031128,
+  "peak_clock": 1989,
+  "rails": 16,
+  "link_err": 0,
+  "seq_inc": 1250340,
+  "count": 14598
+}

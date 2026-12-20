@@ -1,0 +1,32 @@
+{
+  "label": "pgx19gpu1",
+  "phase": "screen",
+  "choices": {
+    "16": [
+      "s3",
+      "s2",
+      "s3a2"
+    ],
+    "32": [
+      "s3",
+      "s2",
+      "wide3"
+    ],
+    "64": [
+      "s3",
+      "s2",
+      "half3"
+    ]
+  },
+  "seed": 366912,
+  "pairs": 16,
+  "replays": 8,
+  "version": "0.1.15+snapshot.35f15411cf3af0fc06a1cb0097215b1372a40464",
+  "sha": {
+    "choices.py": "e29728a4b639f64380711685d8fd06291bebbe0042570464f25bbca555b01e27",
+    "project.py": "f9173c1db9718062b523a6c31eeb33a7df6609f8f33f75f742b7c8c4092bbb80",
+    "watch.py": "712970b53c8d2a13aba31fa7adc558d7f7574010846d966828d8a597b4c971c2",
+    "window.py": "9e15cb10ae11caeb29fe7384c41879b40cbf7766ebafdec1b1ef175dbce56291"
+  },
+  "config_sha": "be6f17a41fc0dc6532fe4b30d2d6d3152a1c19150b3c417e62c870b8016de474"
+}

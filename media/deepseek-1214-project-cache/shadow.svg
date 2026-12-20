@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1040" viewBox="0 0 1520 1040" role="img"><title>DeepSeek with a shadow tokenizer</title><desc>Unchanged waiting time for eight warm Hermes jobs. The offline GPU patch acts only above 128 rows.</desc>
+<rect x="0" y="0" width="1520" height="1040" fill="#fcfcf9"/>
+<rect x="0" y="0" width="1520" height="10" fill="#006a5e"/>
+<text x="52" y="53" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#006a5e" text-anchor="start">LOCAL AI LAB    /    19 DEC 2026    /    SHADOW</text>
+<text x="1466" y="53" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#466071" text-anchor="end">DEEPSEEK V4.1 FLASH 1214    •    TP8</text>
+<text x="50" y="116" font-family="DejaVu Sans" font-weight="700" font-size="48" fill="#122f3c" text-anchor="start">Eight coding jobs still took about nine seconds</text>
+<text x="52" y="162" font-family="DejaVu Sans" font-weight="400" font-size="22" fill="#466071" text-anchor="start">The proposed tokenizer ran alongside Hermes. The original tokenizer served every request. All 96 timed jobs passed.</text>
+<rect x="52" y="192" width="1416" height="1.3" fill="#ccd9d6"/>
+<text x="52" y="236" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#122f3c" text-anchor="start">How long the developer waited</text>
+<text x="800" y="236" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#122f3c" text-anchor="start">Time to finish all eight jobs</text>
+<text x="52" y="271" font-family="DejaVu Sans" font-weight="400" font-size="19" fill="#466071" text-anchor="start">Median of six warm waves per condition</text>
+<text x="800" y="271" font-family="DejaVu Sans" font-weight="400" font-size="19" fill="#466071" text-anchor="start">Each dot compares one pair of waves. Each side won three.</text>
+<text x="52" y="321" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#466071" text-anchor="start">From release</text>
+<text x="509" y="321" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#466071" text-anchor="end">Off</text>
+<text x="699" y="321" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#466071" text-anchor="end">Shadow</text>
+<rect x="52" y="333" width="661" height="53" fill="#e9f3f1"/>
+<text x="62" y="369" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#122f3c" text-anchor="start">First tool executed</text>
+<text x="509" y="369" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#335e90" text-anchor="end">2.82 s</text>
+<text x="699" y="369" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#006a5e" text-anchor="end">2.79 s</text>
+<text x="62" y="425" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#122f3c" text-anchor="start">Tests passed¹</text>
+<text x="509" y="425" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#335e90" text-anchor="end">7.59 s</text>
+<text x="699" y="425" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#006a5e" text-anchor="end">7.57 s</text>
+<rect x="52" y="445" width="661" height="53" fill="#e9f3f1"/>
+<text x="62" y="481" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#122f3c" text-anchor="start">Last receipt returned</text>
+<text x="509" y="481" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#335e90" text-anchor="end">9.20 s</text>
+<text x="699" y="481" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#006a5e" text-anchor="end">9.18 s</text>
+<text x="52" y="539" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#466071" text-anchor="start">¹ Measured at the next request, after the tests finished.</text>
+<text x="800" y="315" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#006a5e" text-anchor="start">Shadow faster</text>
+<text x="1466" y="315" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#335e90" text-anchor="end">Off faster</text>
+<text x="1126" y="315" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#466071" text-anchor="middle">0</text>
+<rect x="1126" y="324" width="1.8" height="188" fill="#466071"/>
+<rect x="1074.6291684131138" y="335.5" width="51.3708315868862" height="5" fill="#006a5e"/>
+<circle cx="1074.6291684131138" cy="338" r="6" fill="#006a5e"/>
+<text x="1061.6291684131138" y="344" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#006a5e" text-anchor="end">-154 ms</text>
+<text x="1464" y="344" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#466071" text-anchor="end">Pair 1</text>
+<rect x="896.8874922775431" y="367.5" width="229.11250772245694" height="5" fill="#006a5e"/>
+<circle cx="896.8874922775431" cy="370" r="6" fill="#006a5e"/>
+<text x="883.8874922775431" y="376" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#006a5e" text-anchor="end">-686 ms</text>
+<text x="1464" y="376" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#466071" text-anchor="end">Pair 2</text>
+<rect x="1126" y="399.5" width="55.83582743257284" height="5" fill="#335e90"/>
+<circle cx="1181.8358274325728" cy="402" r="6" fill="#335e90"/>
+<text x="1194.8358274325728" y="408" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#335e90" text-anchor="start">+167 ms</text>
+<text x="1464" y="408" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#466071" text-anchor="end">Pair 3</text>
+<rect x="1126" y="431.5" width="6.572914922027849" height="5" fill="#335e90"/>
+<circle cx="1132.5729149220278" cy="434" r="6" fill="#335e90"/>
+<text x="1145.5729149220278" y="440" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#335e90" text-anchor="start">+20 ms</text>
+<text x="1464" y="440" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#466071" text-anchor="end">Pair 4</text>
+<rect x="1101.018390846788" y="463.5" width="24.981609153212048" height="5" fill="#006a5e"/>
+<circle cx="1101.018390846788" cy="466" r="6" fill="#006a5e"/>
+<text x="1088.018390846788" y="472" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#006a5e" text-anchor="end">-75 ms</text>
+<text x="1464" y="472" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#466071" text-anchor="end">Pair 5</text>
+<rect x="1126" y="495.5" width="111.26034554746002" height="5" fill="#335e90"/>
+<circle cx="1237.26034554746" cy="498" r="6" fill="#335e90"/>
+<text x="1250.26034554746" y="504" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#335e90" text-anchor="start">+333 ms</text>
+<text x="1464" y="504" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#466071" text-anchor="end">Pair 6</text>
+<text x="800" y="539" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#466071" text-anchor="start">The median paired difference was 28 ms in favor of shadow.</text>
+<rect x="52" y="570" width="1416" height="1.3" fill="#ccd9d6"/>
+<text x="52" y="615" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#122f3c" text-anchor="start">CPU  /  Converting text to tokens</text>
+<text x="800" y="615" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#122f3c" text-anchor="start">GPU  /  Scoring vocabulary candidates</text>
+<text x="52" y="651" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#466071" text-anchor="start">Separate controller process · 56 sessions, four turns each</text>
+<text x="800" y="651" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#466071" text-anchor="start">Separate GB10 · synthetic inputs · 40 timing pairs per size</text>
+<text x="52" y="694" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#466071" text-anchor="start">Per request</text>
+<text x="502" y="694" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#466071" text-anchor="end">Reference</text>
+<text x="700" y="694" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#466071" text-anchor="end">Candidate</text>
+<text x="800" y="694" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#466071" text-anchor="start">Input rows</text>
+<text x="1220" y="694" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#466071" text-anchor="end">Original</text>
+<text x="1462" y="694" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#466071" text-anchor="end">Patched</text>
+<text x="52" y="738" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#122f3c" text-anchor="start">First turn</text>
+<text x="502" y="738" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#335e90" text-anchor="end">177.6 ms</text>
+<text x="700" y="738" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#984108" text-anchor="end">195.6 ms</text>
+<text x="52" y="784" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#122f3c" text-anchor="start">Follow-up</text>
+<text x="502" y="784" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#335e90" text-anchor="end">170.0 ms</text>
+<text x="700" y="784" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#006a5e" text-anchor="end">9.5 ms</text>
+<text x="800" y="738" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#122f3c" text-anchor="start">40  •  unchanged path</text>
+<text x="1220" y="738" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#335e90" text-anchor="end">0.552 ms</text>
+<text x="1462" y="738" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#466071" text-anchor="end">0.551 ms</text>
+<text x="800" y="784" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#122f3c" text-anchor="start">160</text>
+<text x="1220" y="784" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#335e90" text-anchor="end">1.344 ms</text>
+<text x="1462" y="784" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#006a5e" text-anchor="end">1.309 ms</text>
+<text x="800" y="830" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#122f3c" text-anchor="start">640</text>
+<text x="1220" y="830" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#335e90" text-anchor="end">3.817 ms</text>
+<text x="1462" y="830" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#006a5e" text-anchor="end">3.722 ms</text>
+<text x="52" y="830" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#006a5e" text-anchor="start">2,190,275 IDs matched the live server in 32 replays.</text>
+<rect x="52" y="863" width="1416" height="1.3" fill="#ccd9d6"/>
+<text x="52" y="905" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#122f3c" text-anchor="start">Eight ThinkStation PGX  •  patched vLLM 1107  •  FP8 / FP4  •  DSpark 5  •  switched RoCE  •  2 GHz CPU and GPU caps</text>
+<text x="52" y="947" font-family="DejaVu Sans" font-weight="400" font-size="19" fill="#466071" text-anchor="start">Hermes at C8  /  ~68K input tokens per job  /  99.56% warm opening reuse  /  6 GiB KV per rank  /  8 GiB available floor</text>
+<text x="52" y="984" font-family="DejaVu Sans" font-weight="400" font-size="19" fill="#466071" text-anchor="start">The GPU patch changes 129–640 rows only. It ran in isolation. Neither candidate has a measured live serving speedup.</text>
+</svg>

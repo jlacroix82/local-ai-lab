@@ -1,0 +1,45 @@
+{
+  "start": 1797689358.1062236,
+  "end": 1797690393.2090871,
+  "health": {
+    "min_gib": 10.884502410888672,
+    "peak_gpu": 55,
+    "peak_acpi": 56.9,
+    "swap_out": 0,
+    "swap_in": 117,
+    "oom": 0,
+    "max_sample_gap": 1.1713051795959473,
+    "peak_clock": 1989,
+    "rails": 16,
+    "link_err": 0,
+    "seq_inc": 340708,
+    "count": 7580
+  },
+  "original_services": true,
+  "kv_gib": 6,
+  "active_limit": 131072,
+  "post": [
+    {
+      "wave": "late8",
+      "success": 8,
+      "elapsed": 10.214071112975944,
+      "jobs_h": 2819.639659979703,
+      "first_tool": 2.633559443493141,
+      "first_tool_max": 3.724766575032845,
+      "saves_once": 8,
+      "cache": 528384,
+      "peak": 7.0
+    },
+    {
+      "wave": "replay8",
+      "success": 8,
+      "elapsed": 10.412674346996937,
+      "jobs_h": 2765.8600509585754,
+      "first_tool": 2.498453694017371,
+      "first_tool_max": 3.424650934000965,
+      "saves_once": 8,
+      "cache": 528384,
+      "peak": 7.0
+    }
+  ]
+}

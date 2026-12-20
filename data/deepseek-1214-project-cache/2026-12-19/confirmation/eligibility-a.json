@@ -1,0 +1,18 @@
+{
+  "files": {
+    "model_executor/layers/logits_processor.py": "122f5a4729514263c5ded29173b6715a2ab32d036eb61b65d56d244ee9b78c7a",
+    "models/deepseek_v4_1/nvidia/dspark.py": "89130644797651498fa40545b61105777ddd53ca8c93f5d68e6b263378a24762",
+    "models/deepseek_v4_1/tilelang/prepare.py": "26ac641e9ca3e1154af012b0f5fd49660cde24a48897bab77ce8740efad3be05",
+    "models/deepseek_v4_1/tilelang/vocab.py": "4d6b957a0d15c638d93cbcf6eba4877db8da4407aa835a5dc1d324b1b8b3514c",
+    "v1/worker/gpu/spec_decode/dspark/speculator.py": "993e9735c3038cf6ab48647b450e28fd2356b016734e1e662262fe4a6ff4cf5a",
+    "v1/worker/gpu/model_runner.py": "276786b254511a5278818f174ac3bc95f6e9ec1358b574fe7c86d1bc808274e5",
+    "models/deepseek_v4_1/tilelang/pdl.py": "38d9f90bc1031a95b8f5b4fe11d34f5bef4b0ee7444bb61e34c7a8c68d2bde85"
+  },
+  "ranks": 8,
+  "same_boot": true,
+  "runner_pdl_match": [
+    true,
+    true
+  ],
+  "deployed_image": "sha256:d07538ce5f47dd7dbdf9f7ea534e34321ca30a2dbaabfadfde3fe1451f89711a"
+}

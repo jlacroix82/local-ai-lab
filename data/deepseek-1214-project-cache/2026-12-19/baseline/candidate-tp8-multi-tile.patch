@@ -1,0 +1,39 @@
+--- a/vllm/models/deepseek_v4_1/tilelang/vocab.py
++++ b/vllm/models/deepseek_v4_1/tilelang/vocab.py
+@@ -1623,7 +1623,7 @@
+     """A packed head's projection for every token tile, as calls (its exponent base
+     comes from the packed weights)."""
+     n, k = int(layer.weight.shape[0]), layer.packed_bf16_in_features
+-    return {
++    calls = {
+         block_M: prepare.call(
+             packed_vocab_projection,
+             n,
+@@ -1635,6 +1635,15 @@
+         )
+         for block_M in _head_row_tiles(layer)
+     }
++    # Retain the usual single-tile kernel for 65-128 input rows.
++    if n == 16160 and k == 5120 and out_dtype == torch.float32 and 128 in calls:
++        config = tile_config(128, k)
++        config["num_stages"] = 3
++        calls["tp8_multi_tile"] = prepare.call(
++            packed_vocab_projection, n, k, layer.packed_bf16_exponent_base,
++            block_M=128, out_dtype=_OUT[out_dtype], **config,
++        )
++    return calls
+ 
+ 
+ def _packed_head_greedy_kernels(layer: nn.Module, out_dtype: torch.dtype) -> dict:
+@@ -1930,7 +1939,10 @@
+             dtype=getattr(layer, "tilelang_vocab_dtype", torch.bfloat16),
+             device=x.device,
+         )
+-    kernel = layer.tilelang_vocab[row_tile(rows)]
++    if 128 < rows <= 640 and "tp8_multi_tile" in layer.tilelang_vocab:
++        kernel = layer.tilelang_vocab["tp8_multi_tile"]
++    else:
++        kernel = layer.tilelang_vocab[row_tile(rows)]
+     if hasattr(layer, "packed_bf16_exponent_base"):
+         kernel(
+             x,

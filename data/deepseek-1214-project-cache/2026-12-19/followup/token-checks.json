@@ -1,0 +1,13 @@
+{
+  "tool_definition_orders": 216,
+  "reference_input_ids": 32754,
+  "turns": 128,
+  "worker_sessions": 32,
+  "input_positions": 16418220,
+  "min_tokens": 127978,
+  "max_tokens": 128733,
+  "panel": "pgx19freshbscr3",
+  "definition": "Hybrid input IDs matched local full encoding. Lengths matched server usage. One separate opening matched the recorded server IDs.",
+  "python312_strict_checks": 14,
+  "python314_strict_checks": 14
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="974" viewBox="0 0 1500 974" role="img" aria-labelledby="title desc">
+<title id="title">Time for eight Hermes agents to finish a first job and three edits</title>
+<desc id="desc">Median summed wave times including an initial uncached task and all worker launches. Full rewrites took 164.80 seconds. A log took 79.11. Sending the latest correction took 78.15 seconds.</desc>
+<rect x="0" y="0" width="1500" height="974" rx="0" fill="#fafbf9"/>
+<rect x="0" y="0" width="1500" height="9" rx="0" fill="#006558"/>
+<text x="54" y="57" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start" font-size="20" fill="#006558">LOCAL AI LAB   /   HERMES CODING   /   19 DEC 2026</text>
+<text x="1448" y="57" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end" font-size="20" fill="#415d6c">LAB NOTE 19    •    DEEPSEEK V4.1 FLASH 1214</text>
+<text x="50" y="131" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="52" fill="#102b38">Keeping the project stable cut wait time in half</text>
+<text x="54" y="183" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="24" fill="#415d6c">Eight agents fixed a Python exporter, then changed its row limit three times. Each wave started fresh workers.</text>
+<path d="M54,215 l1392,0" fill="none" stroke="#415d6c" stroke-width="2"/>
+<text x="54" y="258" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="21" fill="#102b38">How each edit was sent</text>
+<text x="458" y="258" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="21" fill="#102b38">Four waves, including the first load and all worker starts</text>
+<text x="1445" y="258" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="end" font-size="21" fill="#102b38">Median</text>
+<path d="M460.0,281 l0,289" fill="none" stroke="#dae3e5" stroke-width="1.5"/>
+<text x="460.0" y="600" font-family="DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle" font-size="18" fill="#415d6c">0 s</text>
+<path d="M640.8,281 l0,289" fill="none" stroke="#dae3e5" stroke-width="1.5"/>
+<text x="640.8" y="600" font-family="DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle" font-size="18" fill="#415d6c">40 s</text>
+<path d="M821.5999999999999,281 l0,289" fill="none" stroke="#dae3e5" stroke-width="1.5"/>
+<text x="821.5999999999999" y="600" font-family="DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle" font-size="18" fill="#415d6c">80 s</text>
+<path d="M1002.4,281 l0,289" fill="none" stroke="#dae3e5" stroke-width="1.5"/>
+<text x="1002.4" y="600" font-family="DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle" font-size="18" fill="#415d6c">120 s</text>
+<path d="M1183.1999999999998,281 l0,289" fill="none" stroke="#dae3e5" stroke-width="1.5"/>
+<text x="1183.1999999999998" y="600" font-family="DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle" font-size="18" fill="#415d6c">160 s</text>
+<path d="M1273.6,281 l0,289" fill="none" stroke="#dae3e5" stroke-width="1.5"/>
+<text x="1273.6" y="600" font-family="DejaVu Sans Mono, monospace" font-weight="400" text-anchor="middle" font-size="18" fill="#415d6c">180 s</text>
+<text x="54" y="324" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="26" fill="#51697b">Rewrite the project</text>
+<text x="54" y="353" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="19" fill="#415d6c">Update the original source in place</text>
+<rect x="460" y="310" width="744.8806590002401" height="34" rx="3" fill="#51697b"/>
+<circle cx="1203.79" cy="315" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="1215.07" cy="323" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="1205.86" cy="331" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="1203.91" cy="339" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<text x="1448" y="337" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end" font-size="31" fill="#51697b">164.80 s</text>
+<text x="54" y="422" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="26" fill="#245589">Append every change</text>
+<text x="54" y="451" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="19" fill="#415d6c">Keep the base and a running log</text>
+<rect x="460" y="408" width="357.58123990145975" height="34" rx="3" fill="#245589"/>
+<circle cx="817.47" cy="413" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="818.19" cy="421" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="817.69" cy="429" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="810.59" cy="437" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<text x="1448" y="435" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end" font-size="31" fill="#245589">79.11 s</text>
+<text x="54" y="520" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="26" fill="#006558">Send the latest change</text>
+<text x="54" y="549" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="19" fill="#415d6c">Keep the base and one correction</text>
+<rect x="460" y="506" width="353.2399147646932" height="34" rx="3" fill="#006558"/>
+<circle cx="815.75" cy="511" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="810.08" cy="519" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="811.70" cy="527" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<circle cx="814.78" cy="535" r="3.8" fill="#fff" stroke="#102b38" stroke-width="1.5"/>
+<text x="1448" y="533" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end" font-size="31" fill="#006558">78.15 s</text>
+<text x="54" y="599" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="19" fill="#415d6c">Dots mark the four matched trials.</text>
+<rect x="54" y="631" width="1392" height="125" rx="7" fill="#e5f2ee"/>
+<text x="80" y="684" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="35" fill="#006558">52.6% less time</text>
+<text x="80" y="720" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="20" fill="#415d6c">Median paired reduction</text>
+<text x="514" y="678" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="23" fill="#102b38">Appending the latest change saved 85.8–89.6 s per trial.</text>
+<text x="514" y="720" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="21" fill="#415d6c">All 288 follow-up patches passed and saved once. We repeated one synthetic task.</text>
+<text x="54" y="807" font-family="DejaVu Sans, sans-serif" font-weight="700" text-anchor="start" font-size="23" fill="#102b38">Why it helped</text>
+<text x="260" y="807" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="22" fill="#415d6c">The first wave took about 42 s each way. Across four waves, uncached opening tokens fell</text>
+<text x="260" y="840" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="22" fill="#415d6c">from 998,376 to 268,128. Both methods sent the full 32K project. The changed value was near the start.</text>
+<path d="M54,870 l1392,0" fill="none" stroke="#dae3e5" stroke-width="2"/>
+<text x="54" y="907" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="20" fill="#415d6c">8 ThinkStation PGX   •   TP8 RoCE   •   2 GHz CPU/GPU caps   •   6 GiB KV per node   •   8 GiB available RAM floor</text>
+<text x="54" y="943" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="start" font-size="19" fill="#415d6c">vLLM 0.29.1rc1.dev187+gaf1c01499   •   FP8/FP4   •   DSpark 5   •   Standard chat   •   Natural stops   •   Idle gaps excluded</text>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "apply_and_reverse": true,
+  "source_configurations": 48,
+  "added_configurations": 1,
+  "dispatch_tests": 9228,
+  "changed_cases": 512,
+  "only_rows_129_to_640": true
+}

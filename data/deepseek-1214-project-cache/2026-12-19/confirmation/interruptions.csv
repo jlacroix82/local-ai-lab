@@ -1,0 +1,5 @@
+scope,label,attempts,fixture_pass,exact,one_save,cached,opening,seconds
+original control primer,pgx19confirmscr0-00-1-A,8,8,7,8,,,
+original fresh task attempt,pgx19freshscr0-00-1-A,1,1,1,1,0,32754,6.646491915045772
+original fresh task attempt,pgx19freshscr0-01-1-A,1,1,1,1,32512,32754,3.3797971429885365
+original fresh task attempt,pgx19freshscr0-01-2-B,1,1,1,1,0,32754,5.991835320019163

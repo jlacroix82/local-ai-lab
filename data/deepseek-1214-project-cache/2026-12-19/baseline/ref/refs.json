@@ -1,0 +1,44 @@
+{
+  "conc_off_w4_champ.json": {
+    "path": "results/wave4_ratchet/conc_off_w4_champ.json",
+    "ref": "2a311a74c6ad9f1a6c63ae8714424fdcc6475b14",
+    "repo": "bonellisystems/DeepSeek-V4.1-1214-Flash-Pico-4x-DGX-Spark",
+    "sha": "9e936b019cb7084bc22b1a6bfa9344376458ba66"
+  },
+  "conc_off_w3_champ.json": {
+    "path": "results/wave3_ratchet/conc_off_w3_champ.json",
+    "ref": "2a311a74c6ad9f1a6c63ae8714424fdcc6475b14",
+    "repo": "bonellisystems/DeepSeek-V4.1-1214-Flash-Pico-4x-DGX-Spark",
+    "sha": "c24732c9e266fcf78bebffa2d04a0694f8b5fbec"
+  },
+  "prefill_pure_fp8_w4.json": {
+    "path": "results/wave4_ratchet/prefill_pure_fp8_w4.json",
+    "ref": "2a311a74c6ad9f1a6c63ae8714424fdcc6475b14",
+    "repo": "bonellisystems/DeepSeek-V4.1-1214-Flash-Pico-4x-DGX-Spark",
+    "sha": "678319be954d34edcdc38b6aa5b7884abb8d2bff"
+  },
+  "conc_off_pure_fp8_w4.json": {
+    "path": "results/wave4_ratchet/conc_off_pure_fp8_w4.json",
+    "ref": "2a311a74c6ad9f1a6c63ae8714424fdcc6475b14",
+    "repo": "bonellisystems/DeepSeek-V4.1-1214-Flash-Pico-4x-DGX-Spark",
+    "sha": "5cdad51f7624c5308faede08dbbf0ca72e6f106d"
+  },
+  "prefill_sweep.py": {
+    "path": "scripts/prefill_sweep.py",
+    "ref": "2a311a74c6ad9f1a6c63ae8714424fdcc6475b14",
+    "repo": "bonellisystems/DeepSeek-V4.1-1214-Flash-Pico-4x-DGX-Spark",
+    "sha": "ff79e6b9eb3f84ef58477d21a4d4dca79a101859"
+  },
+  "bench_concurrency.py": {
+    "path": "benchmarks/bench_concurrency.py",
+    "ref": "022a73d8a0685d72ab5209ce1f30c5fd3ef1da12",
+    "repo": "bonellisystems/openllms-bench",
+    "sha": "e5825a20686cd907f356a43371094db35be3b2c6"
+  },
+  "prefill_aligned_final.json": {
+    "path": "results/wave4_ratchet/prefill_aligned_final.json",
+    "ref": "2a311a74c6ad9f1a6c63ae8714424fdcc6475b14",
+    "repo": "bonellisystems/DeepSeek-V4.1-1214-Flash-Pico-4x-DGX-Spark",
+    "sha": "f88d27eda7a483e89007416063a1265bf2b28cb2"
+  }
+}

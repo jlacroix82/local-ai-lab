@@ -1,0 +1,159 @@
+{
+  "seed": 1598312,
+  "torch": "2.11.0+cu130",
+  "tilelang": "0.1.15+snapshot.35f15411cf3af0fc06a1cb0097215b1372a40464",
+  "cuda": "13.0",
+  "configs": {
+    "A": {
+      "16": {
+        "sha": "3398b978a8a16ffeec2c3e606e076ae27266145207982c99e487ad876ea62c77",
+        "params": {
+          "block_M": 16,
+          "block_N": 32,
+          "threads": 128,
+          "step_groups": 2,
+          "num_stages": 4
+        }
+      },
+      "32": {
+        "sha": "a52aef38bd392265bc8f140ca7e4a86b92debcf2071bfd1557737039f10fa7ae",
+        "params": {
+          "block_M": 32,
+          "block_N": 16,
+          "threads": 128,
+          "step_groups": 2,
+          "num_stages": 4
+        }
+      },
+      "64": {
+        "sha": "2fc98e65e39dc33203841df70ef95eaf4cf79fe01cf68a90de75e3d64d9d8fe0",
+        "params": {
+          "block_M": 64,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 4
+        }
+      },
+      "128": {
+        "sha": "40591dc9df9bf958b3af1dcaf17bce1cc40f5fb06c87ee3baf594f256e44862e",
+        "params": {
+          "block_M": 128,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 4,
+          "act_stages": 2
+        }
+      }
+    },
+    "B": {
+      "16": {
+        "sha": "3398b978a8a16ffeec2c3e606e076ae27266145207982c99e487ad876ea62c77",
+        "params": {
+          "block_M": 16,
+          "block_N": 32,
+          "threads": 128,
+          "step_groups": 2,
+          "num_stages": 4
+        }
+      },
+      "32": {
+        "sha": "a52aef38bd392265bc8f140ca7e4a86b92debcf2071bfd1557737039f10fa7ae",
+        "params": {
+          "block_M": 32,
+          "block_N": 16,
+          "threads": 128,
+          "step_groups": 2,
+          "num_stages": 4
+        }
+      },
+      "64": {
+        "sha": "2fc98e65e39dc33203841df70ef95eaf4cf79fe01cf68a90de75e3d64d9d8fe0",
+        "params": {
+          "block_M": 64,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 4
+        }
+      },
+      "128": {
+        "sha": "40591dc9df9bf958b3af1dcaf17bce1cc40f5fb06c87ee3baf594f256e44862e",
+        "params": {
+          "block_M": 128,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 4,
+          "act_stages": 2
+        }
+      },
+      "tp8_multi_tile": {
+        "sha": "e72c7c14214bb5a74fcfe3654928c30ce500178cb88cf0e2c1636daaf36803b5",
+        "params": {
+          "block_M": 128,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 3,
+          "act_stages": 2
+        }
+      }
+    },
+    "D": {
+      "16": {
+        "sha": "3398b978a8a16ffeec2c3e606e076ae27266145207982c99e487ad876ea62c77",
+        "params": {
+          "block_M": 16,
+          "block_N": 32,
+          "threads": 128,
+          "step_groups": 2,
+          "num_stages": 4
+        }
+      },
+      "32": {
+        "sha": "a52aef38bd392265bc8f140ca7e4a86b92debcf2071bfd1557737039f10fa7ae",
+        "params": {
+          "block_M": 32,
+          "block_N": 16,
+          "threads": 128,
+          "step_groups": 2,
+          "num_stages": 4
+        }
+      },
+      "64": {
+        "sha": "2fc98e65e39dc33203841df70ef95eaf4cf79fe01cf68a90de75e3d64d9d8fe0",
+        "params": {
+          "block_M": 64,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 4
+        }
+      },
+      "128": {
+        "sha": "40591dc9df9bf958b3af1dcaf17bce1cc40f5fb06c87ee3baf594f256e44862e",
+        "params": {
+          "block_M": 128,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 4,
+          "act_stages": 2
+        }
+      },
+      "tp8_multi_tile": {
+        "sha": "0e27b908b74253c9d3a7739eb8fade86b80c06d32ef4336a2ba6aff409e15e28",
+        "params": {
+          "block_M": 128,
+          "block_N": 32,
+          "threads": 256,
+          "step_groups": 1,
+          "num_stages": 2,
+          "act_stages": 2
+        }
+      }
+    }
+  }
+}

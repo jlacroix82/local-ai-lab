@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1112" viewBox="0 0 1460 1112" role="img"><title>How a local model helped optimize DeepSeek inference</title><desc>Paired developer time and group completion. Matched outside comparison. Offline operation timings.</desc>
+<rect x="0" y="0" width="1460" height="1112" fill="#fbfcf9"/>
+<rect x="0" y="0" width="1460" height="10" fill="#006e60"/>
+<text font-family="DejaVu Sans" x="50" y="52" text-anchor="start" font-size="19" fill="#006e60" font-weight="700">LOCAL AI LAB    /    INFERENCE EXPERIMENT    /    19 DEC 2026</text>
+<text font-family="DejaVu Sans" x="1408" y="52" text-anchor="end" font-size="19" fill="#496374" font-weight="700">BASELINE    •    DEEPSEEK V4.1 FLASH 1214</text>
+<text font-family="DejaVu Sans" x="49" y="116" text-anchor="start" font-size="43" fill="#122e39" font-weight="700">The developer finished sooner. The team waited longer.</text>
+<text font-family="DejaVu Sans" x="50" y="160" text-anchor="start" font-size="24" fill="#496374" font-weight="400">DeepSeek proposed when to release eight coding jobs. All 128 timed jobs passed and saved once.</text>
+<rect x="50" y="189" width="1360" height="1" fill="#cad6d4"/>
+<text font-family="DejaVu Sans" x="50" y="225" text-anchor="start" font-size="23" fill="#122e39" font-weight="700">LIVE    /    Median seconds from the same start signal</text>
+<text font-family="DejaVu Sans" x="1408" y="225" text-anchor="end" font-size="19" fill="#496374" font-weight="400">4 pairs per trial   •   Lower is better</text>
+<text font-family="DejaVu Sans" x="50" y="272" text-anchor="start" font-size="23" fill="#122e39" font-weight="700">Foreground patch checked</text>
+<text font-family="DejaVu Sans" x="50" y="318" text-anchor="start" font-size="19" fill="#496374" font-weight="400">Together   A</text>
+<rect x="245" y="302" width="340" height="19" fill="#e5eceb"/>
+<rect x="245" y="302" width="247.9493272727273" height="19" fill="#345484"/>
+<text font-family="DejaVu Sans" x="681" y="320" text-anchor="end" font-size="21" fill="#345484" font-weight="700">8.02 s</text>
+<text font-family="DejaVu Sans" x="50" y="361" text-anchor="start" font-size="19" fill="#496374" font-weight="700">2 + 3 + 3</text>
+<rect x="245" y="345" width="340" height="19" fill="#e5eceb"/>
+<rect x="245" y="345" width="178.57510909090908" height="19" fill="#006e60"/>
+<text font-family="DejaVu Sans" x="681" y="363" text-anchor="end" font-size="21" fill="#006e60" font-weight="700">5.78 s</text>
+<text font-family="DejaVu Sans" x="50" y="416" text-anchor="start" font-size="19" fill="#496374" font-weight="400">Together   B</text>
+<rect x="245" y="400" width="340" height="19" fill="#e5eceb"/>
+<rect x="245" y="400" width="224.68869090909092" height="19" fill="#345484"/>
+<text font-family="DejaVu Sans" x="681" y="418" text-anchor="end" font-size="21" fill="#345484" font-weight="700">7.27 s</text>
+<text font-family="DejaVu Sans" x="50" y="459" text-anchor="start" font-size="19" fill="#496374" font-weight="700">2 + 6   /   350 ms</text>
+<rect x="245" y="443" width="340" height="19" fill="#e5eceb"/>
+<rect x="245" y="443" width="225.98934545454543" height="19" fill="#9e470e"/>
+<text font-family="DejaVu Sans" x="681" y="461" text-anchor="end" font-size="21" fill="#9e470e" font-weight="700">7.31 s</text>
+<text font-family="DejaVu Sans" x="762" y="272" text-anchor="start" font-size="23" fill="#122e39" font-weight="700">All eight jobs finished</text>
+<text font-family="DejaVu Sans" x="762" y="318" text-anchor="start" font-size="19" fill="#496374" font-weight="400">Together   A</text>
+<rect x="957" y="302" width="340" height="19" fill="#e5eceb"/>
+<rect x="957" y="302" width="281.63683636363635" height="19" fill="#345484"/>
+<text font-family="DejaVu Sans" x="1393" y="320" text-anchor="end" font-size="21" fill="#345484" font-weight="700">9.11 s</text>
+<text font-family="DejaVu Sans" x="762" y="361" text-anchor="start" font-size="19" fill="#496374" font-weight="700">2 + 3 + 3</text>
+<rect x="957" y="345" width="340" height="19" fill="#e5eceb"/>
+<rect x="957" y="345" width="315.82043636363636" height="19" fill="#9e470e"/>
+<text font-family="DejaVu Sans" x="1393" y="363" text-anchor="end" font-size="21" fill="#9e470e" font-weight="700">10.22 s</text>
+<text font-family="DejaVu Sans" x="762" y="416" text-anchor="start" font-size="19" fill="#496374" font-weight="400">Together   B</text>
+<rect x="957" y="400" width="340" height="19" fill="#e5eceb"/>
+<rect x="957" y="400" width="284.85045454545457" height="19" fill="#345484"/>
+<text font-family="DejaVu Sans" x="1393" y="418" text-anchor="end" font-size="21" fill="#345484" font-weight="700">9.22 s</text>
+<text font-family="DejaVu Sans" x="762" y="459" text-anchor="start" font-size="19" fill="#496374" font-weight="700">2 + 6   /   350 ms</text>
+<rect x="957" y="443" width="340" height="19" fill="#e5eceb"/>
+<rect x="957" y="443" width="286.88149090909087" height="19" fill="#9e470e"/>
+<text font-family="DejaVu Sans" x="1393" y="461" text-anchor="end" font-size="21" fill="#9e470e" font-weight="700">9.28 s</text>
+<text font-family="DejaVu Sans" x="50" y="507" text-anchor="start" font-size="21" fill="#496374" font-weight="400">A and B used different foreground roles. The first schedule cost the group 12%. The second split the wins 2–2.</text>
+<rect x="50" y="533" width="1360" height="1" fill="#cad6d4"/>
+<text font-family="DejaVu Sans" x="50" y="573" text-anchor="start" font-size="23" fill="#122e39" font-weight="700">LIVE    /    Aggregate output, tok/s</text>
+<text font-family="DejaVu Sans" x="50" y="606" text-anchor="start" font-size="18" fill="#496374" font-weight="400">128 tokens per request   •   Higher is better</text>
+<text font-family="DejaVu Sans" x="50" y="654" text-anchor="start" font-size="17" fill="#496374" font-weight="700">Users</text>
+<text font-family="DejaVu Sans" x="326" y="654" text-anchor="end" font-size="17" fill="#496374" font-weight="700">TP8</text>
+<text font-family="DejaVu Sans" x="484" y="654" text-anchor="end" font-size="17" fill="#496374" font-weight="700">Pico Exact</text>
+<text font-family="DejaVu Sans" x="668" y="654" text-anchor="end" font-size="17" fill="#496374" font-weight="700">Pico Speed</text>
+<rect x="50" y="666" width="630" height="41" fill="#eef4f2"/>
+<text font-family="DejaVu Sans" x="61" y="695" text-anchor="start" font-size="21" fill="#122e39" font-weight="700">1</text>
+<text font-family="DejaVu Sans" x="326" y="695" text-anchor="end" font-size="22" fill="#006e60" font-weight="700">189.0</text>
+<text font-family="DejaVu Sans" x="484" y="695" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">133.0</text>
+<text font-family="DejaVu Sans" x="668" y="695" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">159.5</text>
+<text font-family="DejaVu Sans" x="61" y="738" text-anchor="start" font-size="21" fill="#122e39" font-weight="700">16</text>
+<text font-family="DejaVu Sans" x="326" y="738" text-anchor="end" font-size="22" fill="#006e60" font-weight="700">691.2</text>
+<text font-family="DejaVu Sans" x="484" y="738" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">713.3</text>
+<text font-family="DejaVu Sans" x="668" y="738" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">1,009.9</text>
+<rect x="50" y="752" width="630" height="41" fill="#eef4f2"/>
+<text font-family="DejaVu Sans" x="61" y="781" text-anchor="start" font-size="21" fill="#122e39" font-weight="700">64</text>
+<text font-family="DejaVu Sans" x="326" y="781" text-anchor="end" font-size="22" fill="#006e60" font-weight="700">1,254.1</text>
+<text font-family="DejaVu Sans" x="484" y="781" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">1,718.2</text>
+<text font-family="DejaVu Sans" x="668" y="781" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">2,055.7</text>
+<text font-family="DejaVu Sans" x="61" y="824" text-anchor="start" font-size="21" fill="#122e39" font-weight="700">128</text>
+<text font-family="DejaVu Sans" x="326" y="824" text-anchor="end" font-size="22" fill="#006e60" font-weight="700">1,520.5</text>
+<text font-family="DejaVu Sans" x="484" y="824" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">2,189.1</text>
+<text font-family="DejaVu Sans" x="668" y="824" text-anchor="end" font-size="22" fill="#122e39" font-weight="400">2,512.3</text>
+<rect x="717" y="558" width="1" height="292" fill="#cad6d4"/>
+<text font-family="DejaVu Sans" x="760" y="573" text-anchor="start" font-size="23" fill="#122e39" font-weight="700">ISOLATED    /    Candidate operations</text>
+<text font-family="DejaVu Sans" x="760" y="606" text-anchor="start" font-size="18" fill="#496374" font-weight="400">Separate GB10   •   Lower is better</text>
+<text font-family="DejaVu Sans" x="760" y="654" text-anchor="start" font-size="17" fill="#496374" font-weight="700">Median time</text>
+<text font-family="DejaVu Sans" x="1210" y="654" text-anchor="end" font-size="17" fill="#496374" font-weight="700">Original</text>
+<text font-family="DejaVu Sans" x="1404" y="654" text-anchor="end" font-size="17" fill="#496374" font-weight="700">Proposed</text>
+<rect x="759" y="666" width="651" height="41" fill="#eef4f2"/>
+<text font-family="DejaVu Sans" x="769" y="695" text-anchor="start" font-size="20" fill="#122e39" font-weight="400">GPU projection, 640 rows</text>
+<text font-family="DejaVu Sans" x="1210" y="695" text-anchor="end" font-size="20" fill="#345484" font-weight="700">3.93 ms</text>
+<text font-family="DejaVu Sans" x="1402" y="695" text-anchor="end" font-size="20" fill="#006e60" font-weight="700">3.75 ms</text>
+<text font-family="DejaVu Sans" x="769" y="738" text-anchor="start" font-size="20" fill="#122e39" font-weight="400">CPU, follow-up</text>
+<text font-family="DejaVu Sans" x="1210" y="738" text-anchor="end" font-size="20" fill="#345484" font-weight="700">148.56 ms</text>
+<text font-family="DejaVu Sans" x="1402" y="738" text-anchor="end" font-size="20" fill="#006e60" font-weight="700">9.61 ms</text>
+<rect x="759" y="752" width="651" height="41" fill="#eef4f2"/>
+<text font-family="DejaVu Sans" x="769" y="781" text-anchor="start" font-size="20" fill="#122e39" font-weight="400">CPU, late edit at 128K</text>
+<text font-family="DejaVu Sans" x="1210" y="781" text-anchor="end" font-size="20" fill="#345484" font-weight="700">305.82 ms</text>
+<text font-family="DejaVu Sans" x="1402" y="781" text-anchor="end" font-size="20" fill="#006e60" font-weight="700">3.33 ms</text>
+<text font-family="DejaVu Sans" x="769" y="824" text-anchor="start" font-size="20" fill="#122e39" font-weight="400">CPU, middle edit at 128K</text>
+<text font-family="DejaVu Sans" x="1210" y="824" text-anchor="end" font-size="20" fill="#345484" font-weight="700">314.61 ms</text>
+<text font-family="DejaVu Sans" x="1402" y="824" text-anchor="end" font-size="20" fill="#496374" font-weight="700">310.24 ms</text>
+<text font-family="DejaVu Sans" x="50" y="877" text-anchor="start" font-size="18" fill="#496374" font-weight="400">Bonelli’s TP4 runs used different software and clocks.</text>
+<text font-family="DejaVu Sans" x="760" y="877" text-anchor="start" font-size="18" fill="#496374" font-weight="400">CPU times cover tokenization only. No changes deployed.</text>
+<rect x="50" y="907" width="1360" height="1" fill="#cad6d4"/>
+<text font-family="DejaVu Sans" x="50" y="950" text-anchor="start" font-size="21" fill="#122e39" font-weight="700">8 ThinkStation PGX  /  TP8 switched RoCE  /  2 GHz CPU + GPU caps  /  6 GiB KV per rank  /  131,072 context</text>
+<text font-family="DejaVu Sans" x="50" y="992" text-anchor="start" font-size="18" fill="#496374" font-weight="400">Patched vLLM 1107 · FP8 / FP4 weights · adaptive DSpark 5 · thinking off · Hermes at ~69K warm input tokens per agent.</text>
+<text font-family="DejaVu Sans" x="50" y="1028" text-anchor="start" font-size="18" fill="#496374" font-weight="400">AVL code bursts · 3 local waves per level vs one reported Pico v2 Wave 4 value · TP4 uncapped · 128 output tokens each.</text>
+<text font-family="DejaVu Sans" x="50" y="1064" text-anchor="start" font-size="18" fill="#496374" font-weight="400">GPU times use 12 paired timing blocks. CPU uses 24 follow-ups and 3 edits per position. See the report for controls and limits.</text>
+</svg>

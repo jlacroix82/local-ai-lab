@@ -1,0 +1,11 @@
+stage,rows,base_us,fused_us,more_threads_us,suggested,rule_decrease_pct
+selection,1,3.58807,6.15687,3.08747,tl256,13.9518
+selection,8,3.95527,6.16153,3.6726,tl256,7.14659
+selection,32,5.90933,11.7846,6.15593,live128,0.0
+selection,64,30.25047,30.24747,30.0954,live128,0.0
+selection,128,62.3906,61.8614,62.30047,live128,0.0
+confirmation,2,3.61513,6.1836,3.1102,tl256,13.96721
+confirmation,16,4.64953,6.29373,4.56507,tl256,1.81667
+confirmation,48,14.9878,16.436,14.95447,live128,0.0
+confirmation,96,45.36213,44.65853,45.18573,live128,0.0
+confirmation,112,52.48947,52.126,52.4146,live128,0.0

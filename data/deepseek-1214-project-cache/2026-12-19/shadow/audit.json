@@ -1,0 +1,25 @@
+{
+  "compared": 144535040,
+  "changed": 89138560,
+  "same_rank_processes": 8,
+  "images": 2,
+  "tilelang": "0.1.15+snapshot.35f15411cf3af0fc06a1cb0097215b1372a40464",
+  "serving_torch": "2.13.0+cu130",
+  "source": {
+    "original": "4d6b957a0d15c638d93cbcf6eba4877db8da4407aa835a5dc1d324b1b8b3514c",
+    "applied": "2dc79fb1a606daab6ed5dac88f1ab8e305010947ac0a7b4bba529f0a152b970b",
+    "patch": "791cc41e1f8feb9ec9047449a5a01b7cd9e0e200e220240654151fdc88142e75",
+    "reverse": true,
+    "base_module": "064a38e436c039cc819d6f6b61ef94bb83d9253855e9267cedf9eb810c0ab79d",
+    "trial_module": "cfaa644115b347bda80cf4779704ffca41d853b11030c736f410661438862f4a"
+  },
+  "controller_torch": "2.11.0+cu130",
+  "source_checks_per_run": 32,
+  "live_ids": 2190275,
+  "exact_oracle_positions": 15331925,
+  "preflight": 600,
+  "controller_gpu_min": 49.9556770324707,
+  "controller_gpu_peak": 45,
+  "new_compiler_mismatches": 0,
+  "old_compiler_mismatches": 45
+}

@@ -1,0 +1,45 @@
+{
+  "health": {
+    "window_s": 28800,
+    "serving_ranks": 8,
+    "min_gib": 10.846244812011719,
+    "peak_gpu": 61,
+    "peak_acpi": 64.5,
+    "swap_out": 0,
+    "swap_in": 2318,
+    "oom": 0,
+    "max_sample_gap": 1.1988563537597656,
+    "peak_clock": 1989,
+    "rails": 16,
+    "link_err": 0,
+    "seq_inc": 29985342,
+    "count": 210176
+  },
+  "production_check": {
+    "verification_finished_local": "2026-12-19T18:51:10",
+    "opening": {
+      "jobs": 8,
+      "saves_once": 8,
+      "success": 8,
+      "elapsed_s": 18.436501662014052,
+      "median_first_tool_s": 10.039841118996264,
+      "min_cached_tokens": 0,
+      "total_cached_tokens": 445440
+    },
+    "replay": {
+      "jobs": 8,
+      "saves_once": 8,
+      "success": 8,
+      "elapsed_s": 10.313228512008209,
+      "median_first_tool_s": 2.6971063734963536,
+      "min_cached_tokens": 66048,
+      "total_cached_tokens": 528384
+    },
+    "model_requests": 56,
+    "preemptions": 0,
+    "same_serving_unit": true,
+    "messaging_gateway_restarts": 2,
+    "kv_gib_per_rank": 6,
+    "caps_verified_on_all_ranks": true
+  }
+}

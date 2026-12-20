@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1008" viewBox="0 0 1320 1008" role="img" aria-labelledby="title description">
+<title id="title">Standard chat. Eight edits in 6.91 s, down from 37.89 s</title>
+<desc id="description">The second of two coding tasks changed a Python row limit. A trusted update after stable source text let the server reuse the original prefix. The comparison is against rewriting that line in place. Standard chat, 1 workers, source line at 10 percent. Cached input 0.0 to 99.2 percent, first tool 4.22 to 0.97 seconds, last receipt 6.10 to 2.87 seconds. Median time saved 53.7 percent, faster in 4 of four pairs. Standard chat, 8 workers, source line at 10 percent. Cached input 0.0 to 99.2 percent, first tool 23.74 to 1.75 seconds, last receipt 37.89 to 6.91 seconds. Median time saved 81.8 percent, faster in 4 of four pairs. Token IDs, 1 workers, source line at 10 percent. Cached input 0.0 to 99.2 percent, first tool 4.35 to 0.93 seconds, last receipt 6.03 to 2.56 seconds. Median time saved 58.8 percent, faster in 4 of four pairs. Token IDs, 1 workers, source line at 50 percent. Cached input 25.0 to 99.2 percent, first tool 3.40 to 1.07 seconds, last receipt 5.15 to 2.69 seconds. Median time saved 49.7 percent, faster in 4 of four pairs. Token IDs, 1 workers, source line at 90 percent. Cached input 75.1 to 99.2 percent, first tool 1.81 to 0.81 seconds, last receipt 3.44 to 2.43 seconds. Median time saved 28.4 percent, faster in 4 of four pairs. Token IDs, 8 workers, source line at 10 percent. Cached input 0.0 to 99.2 percent, first tool 23.40 to 1.48 seconds, last receipt 37.61 to 5.61 seconds. Median time saved 85.1 percent, faster in 4 of four pairs.</desc>
+<g font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect x="0" y="0" width="1320.00" height="1008" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1320.00" height="8" rx="0" fill="#0B695E"/>
+<text x="46" y="44" fill="#0B695E" font-size="18" font-weight="700" text-anchor="start" letter-spacing="2">LOCAL AI LAB</text>
+<line x1="218" y1="28" x2="218" y2="48" stroke="#D2DFE2" stroke-width="2"/>
+<text x="239" y="44" fill="#536978" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.35">HERMES  /  CODING AGENTS</text>
+<text x="1274" y="44" fill="#536978" font-size="17" font-weight="700" text-anchor="end" letter-spacing="1.3">19 DEC 2026</text>
+<text x="44" y="108" fill="#102F43" font-size="54" font-weight="700" text-anchor="start" letter-spacing="-1.25">Eight edits in 6.91 s, down from 37.89 s</text>
+<text x="46" y="148" fill="#536978" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">Standard chat  ·  Appending a trusted change let the server reuse the cached source on the next task.</text>
+<text x="46" y="203" fill="#102F43" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">8 workers</text>
+<text x="184" y="203" fill="#4E6578" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">32K input tokens each (C8)   /   Changed line 10% into the source   /   Four matched pairs per route</text>
+<rect x="36" y="224" width="1248.00" height="52" rx="3" fill="#102F43"/>
+<text x="54" y="257" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Request route</text>
+<text x="249" y="257" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Source edit</text>
+<text x="432" y="257" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Cached input</text>
+<text x="660" y="257" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">First tool</text>
+<text x="873" y="257" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Last receipt</text>
+<text x="1191" y="257" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle" letter-spacing="0">Time saved</text>
+<rect x="36" y="276" width="1248.00" height="112" rx="0" fill="#F4F8F8"/>
+<line x1="36" y1="388" x2="1284" y2="388" stroke="#D2DFE2" stroke-width="1"/>
+<text x="54" y="324" fill="#102F43" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Standard chat</text>
+<text x="54" y="352" fill="#4E6578" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Second task</text>
+<text x="249" y="317" fill="#4E6578" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Rewrite</text>
+<text x="441.0" y="317" fill="#4E6578" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">0%</text>
+<rect x="660" y="302" width="82.72" height="16" rx="2" fill="#4E6578"/>
+<text x="751.7169654836194" y="317" fill="#4E6578" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">23.74 s</text>
+<rect x="873" y="302" width="132.00" height="16" rx="2" fill="#4E6578"/>
+<text x="1014.0" y="317" fill="#4E6578" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">37.89 s</text>
+<text x="249" y="362" fill="#0B695E" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Append</text>
+<rect x="432" y="347" width="117.09" height="16" rx="2" fill="#008477"/>
+<text x="558.0942054420316" y="362" fill="#0B695E" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">99.2%</text>
+<rect x="660" y="347" width="6.09" height="16" rx="2" fill="#008477"/>
+<text x="675.0899877299992" y="362" fill="#0B695E" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">1.75 s</text>
+<rect x="873" y="347" width="24.08" height="16" rx="2" fill="#008477"/>
+<text x="906.0844890658119" y="362" fill="#0B695E" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">6.91 s</text>
+<text x="1191" y="327" fill="#0B695E" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0">81.8%</text>
+<text x="1191" y="355" fill="#536978" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">4/4 faster</text>
+<line x1="36" y1="500" x2="1284" y2="500" stroke="#D2DFE2" stroke-width="1"/>
+<text x="54" y="436" fill="#102F43" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Token IDs</text>
+<text x="54" y="464" fill="#4E6578" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Second task</text>
+<text x="249" y="429" fill="#4E6578" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Rewrite</text>
+<text x="441.0" y="429" fill="#4E6578" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">0%</text>
+<rect x="660" y="414" width="81.51" height="16" rx="2" fill="#4E6578"/>
+<text x="750.5119860443541" y="429" fill="#4E6578" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">23.40 s</text>
+<rect x="873" y="414" width="131.02" height="16" rx="2" fill="#4E6578"/>
+<text x="1013.0225580617723" y="429" fill="#4E6578" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">37.61 s</text>
+<text x="249" y="474" fill="#0B695E" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Append</text>
+<rect x="432" y="459" width="117.08" height="16" rx="2" fill="#008477"/>
+<text x="558.079911497673" y="474" fill="#0B695E" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">99.2%</text>
+<rect x="660" y="459" width="5.16" height="16" rx="2" fill="#008477"/>
+<text x="674.1581565715354" y="474" fill="#0B695E" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">1.48 s</text>
+<rect x="873" y="459" width="19.56" height="16" rx="2" fill="#008477"/>
+<text x="901.5556121288986" y="474" fill="#0B695E" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">5.61 s</text>
+<text x="1191" y="439" fill="#0B695E" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0">85.1%</text>
+<text x="1191" y="467" fill="#536978" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">4/4 faster</text>
+<line x1="1102" y1="276" x2="1102" y2="500" stroke="#D2DFE2" stroke-width="1"/>
+<text x="46" y="532" fill="#4E6578" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Times start at worker release. First tool is the median across workers. Last receipt is when all eight finished.</text>
+<text x="46" y="562" fill="#4E6578" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Bars show wave medians. Time saved is the median percentage drop in last receipt time within matched pairs.</text>
+<text x="46" y="615" fill="#102F43" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">1 worker</text>
+<text x="184" y="615" fill="#4E6578" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Same 32K task   /   How far into the source did the line change?</text>
+<rect x="36" y="636" width="1248.00" height="40" rx="3" fill="#102F43"/>
+<text x="54" y="663" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Request route</text>
+<text x="247" y="663" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Line position</text>
+<text x="480" y="663" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Cached input</text>
+<text x="755" y="663" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">First tool</text>
+<text x="1030" y="663" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Last receipt</text>
+<rect x="36" y="676" width="1248.00" height="37" rx="0" fill="#F4F8F8"/>
+<text x="54" y="701" fill="#102F43" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Standard chat</text>
+<text x="247" y="701" fill="#4E6578" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">10%</text>
+<text x="516" y="701" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">0%</text>
+<text x="542" y="701" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="568" y="701" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">99.2%</text>
+<text x="791" y="701" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">4.22 s</text>
+<text x="817" y="701" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="843" y="701" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">0.97 s</text>
+<text x="1066" y="701" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">6.10 s</text>
+<text x="1092" y="701" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="1118" y="701" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">2.87 s</text>
+<text x="54" y="738" fill="#102F43" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Token IDs</text>
+<text x="247" y="738" fill="#4E6578" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">10%</text>
+<text x="516" y="738" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">0%</text>
+<text x="542" y="738" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="568" y="738" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">99.2%</text>
+<text x="791" y="738" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">4.35 s</text>
+<text x="817" y="738" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="843" y="738" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">0.93 s</text>
+<text x="1066" y="738" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">6.03 s</text>
+<text x="1092" y="738" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="1118" y="738" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">2.56 s</text>
+<rect x="36" y="750" width="1248.00" height="37" rx="0" fill="#F4F8F8"/>
+<text x="54" y="775" fill="#102F43" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Token IDs</text>
+<text x="247" y="775" fill="#4E6578" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">50%</text>
+<text x="516" y="775" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">25.0%</text>
+<text x="542" y="775" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="568" y="775" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">99.2%</text>
+<text x="791" y="775" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">3.40 s</text>
+<text x="817" y="775" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="843" y="775" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">1.07 s</text>
+<text x="1066" y="775" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">5.15 s</text>
+<text x="1092" y="775" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="1118" y="775" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">2.69 s</text>
+<text x="54" y="812" fill="#102F43" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Token IDs</text>
+<text x="247" y="812" fill="#4E6578" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">90%</text>
+<text x="516" y="812" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">75.1%</text>
+<text x="542" y="812" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="568" y="812" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">99.2%</text>
+<text x="791" y="812" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">1.81 s</text>
+<text x="817" y="812" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="843" y="812" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">0.81 s</text>
+<text x="1066" y="812" fill="#4E6578" font-size="19" font-weight="700" text-anchor="end" letter-spacing="0">3.44 s</text>
+<text x="1092" y="812" fill="#4E6578" font-size="20" font-weight="400" text-anchor="middle" letter-spacing="0">→</text>
+<text x="1118" y="812" fill="#0B695E" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">2.43 s</text>
+<line x1="36" y1="824" x2="1284" y2="824" stroke="#D2DFE2" stroke-width="1"/>
+<text x="46" y="853" fill="#536978" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Rewrite → Append   ·   Four pairs per row   ·   Synthetic Python row limit changes   ·   Worker preparation and first task excluded</text>
+<text x="46" y="891" fill="#102F43" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">All 128 edits at C8 matched the target, passed 18 checks each and saved once. Tests rejected all 128 stale versions.</text>
+<text x="46" y="919" fill="#536978" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">One fixed task with changing values. Use only trusted revisions. Thinking off, natural stops. Routes ran separately.</text>
+<line x1="46" y1="940" x2="1274" y2="940" stroke="#D2DFE2" stroke-width="1"/>
+<text x="46" y="965" fill="#4E6578" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">DeepSeek V4.1 Flash 1214  ·  FP8/FP4 weights  ·  Patched vLLM 0.29.1rc1.dev187+gaf1c01499  ·  Adaptive DSpark, 5 draft positions</text>
+<text x="46" y="991" fill="#4E6578" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">8 ThinkStation PGX GB10 systems  ·  TP8  ·  2 GHz CPU and GPU limits  ·  131,072-token window  ·  6 GiB KV per rank</text>
+</g>
+</svg>

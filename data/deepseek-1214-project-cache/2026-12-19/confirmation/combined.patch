@@ -1,0 +1,456 @@
+--- a/vllm/models/deepseek_v4_1/tilelang/vocab.py
++++ b/vllm/models/deepseek_v4_1/tilelang/vocab.py
+@@ -949,6 +949,190 @@
+     return vocab_packed_projection
+ 
+ 
++# Build-time opt-ins. Keep identical on every rank before warmup and graph capture.
++_TP8_MATERIALIZED_COLUMNS = False
++_TP8_GREEDY_COLUMNS = False
++
++
++_COLUMN_HEADER = _GREEDY_HEADER + r"""
++// Valid for the fixed TP8 packed FP32 projection on the pinned GB10 build.
++// The mma fragment layout follows the existing TileLang greedy helper and
++// is checked independently against the baseline generated CUDA and FP32 bits.
++template <int BM, int BN, int THREADS, int K>
++__device__ __forceinline__ void pgx_correct_columns(
++    float* __restrict__ frag, const void* __restrict__ activations,
++    const int* __restrict__ rows, const int* __restrict__ entries,
++    const int* __restrict__ offsets,
++    int by, int bx, int M, int E, int tx) {
++  static_assert(K == 5120 && (
++      (BM == 16 && BN == 32 && THREADS == 128) ||
++      (BM == 32 && BN == 16 && THREADS == 128) ||
++      ((BM == 64 || BM == 128) && BN == 32 && THREADS == 256)));
++  const auto* a = reinterpret_cast<const bfloat16_t*>(activations);
++  constexpr int warp_rows = (BM == 16 ? 1 : 2);
++  constexpr int owned_rows = BM / (8 * warp_rows);
++  const int warp = tx >> 5;
++  const int first = bx * BN + (warp / warp_rows) * 8 + (tx & 3) * 2;
++  const int token0 = by * BM + (warp % warp_rows) * (BM / warp_rows) + ((tx & 31) >> 2);
++  // Each thread owns two columns. Apply each column's original list in
++  // ascending order. An empty list leaves even a signed zero untouched.
++  #pragma unroll
++  for (int q = 0; q < 2; ++q) {
++    const int word = first + q;
++    const int end = offsets[word + 1];
++    for (int p = offsets[word]; p < end; ++p) {
++      if ((unsigned)p >= (unsigned)E || rows[p] != word) continue;
++      const unsigned entry = (unsigned)entries[p];
++      const unsigned col = entry >> 16;
++      if (col >= K) continue;
++      const float weight = __uint_as_float(entry << 16);
++      #pragma unroll
++      for (int slot = 0; slot < owned_rows; ++slot) {
++        const int token = token0 + slot * 8;
++        const int clamped = token < M ? token : M - 1;
++        const float x = (float)a[(long long)clamped * K + col];
++        frag[2 * slot + q] = frag[2 * slot + q] + weight * x;
++      }
++    }
++  }
++}
++// Use the same fragment reference convention as vllm_vocab_tile_argmax_clocal.
++#define pgx_correct_clocal(BM, BN, THREADS, K, a, er, ee, ofs, by, bx, M, E, tx) \
++  pgx_correct_columns<BM, BN, THREADS, K>(C_local, a, er, ee, ofs, by, bx, M, E, tx)
++
++"""
++
++
++@tilelang.jit
++def packed_vocab_columns(
++    N: int,
++    K: int,
++    exponent_base: int,
++    block_M: int = 16,
++    block_N: int = 64,
++    num_stages: int = 3,
++    threads: int = 128,
++    step_groups: int = 1,
++    act_stages: int | None = None,
++    out_dtype: T.dtype = T.bfloat16,
++):
++    """``C[M, N] = A @ W^T`` for BF16 ``A[M, K]`` and the packed ``W``, accumulated
++    in FP32 and written as ``out_dtype`` (FP32 keeps the reference head's logits).
++
++    Each pipeline step loads ``step_groups`` consecutive groups: longer
++    contiguous runs of each row's bytes and codes.
++    """
++    assert (N, K, exponent_base) == (16160, 5120, 112)
++    assert N % block_N == 0 and out_dtype == T.float32
++    assert K % (GROUP * step_groups) == 0
++    assert (
++        shared_memory_bytes(
++            block_M, block_N, num_stages, step_groups, act_stages=act_stages
++        )
++        <= SHARED_MEMORY
++    )
++    steps = K // (GROUP * step_groups)
++    STEP = GROUP * step_groups
++    row_bytes = K + K // 2
++    base_minus_one = exponent_base - 1
++    slices = HALF // VEC
++    items = block_N * step_groups * slices
++    M = T.dynamic("M")
++    E = T.dynamic("E")
++
++    @T.prim_func
++    def vocab_packed_projection(
++        A: T.Tensor((M, K), T.bfloat16),
++        W: T.Tensor((N, row_bytes), T.uint8),
++        exception_rows: T.Tensor((E,), T.int32),
++        exception_entries: T.Tensor((E,), T.int32),
++        row_offsets: T.Tensor((N + 1,), T.int32),
++        C: T.Tensor((M, N), out_dtype),
++    ):
++        # Token tiles vary fastest: both tiles of a 96-row step read a vocabulary
++        # block's packed weights back to back, the second from L2, instead of the
++        # whole shard twice from DRAM. Each block computes the same as before.
++        with T.Kernel(
++            T.ceildiv(M, block_M), T.ceildiv(N, block_N), threads=threads
++        ) as (by, bx):
++            T.import_source(_COLUMN_HEADER)
++            A_shared = T.alloc_shared((block_M, STEP), T.bfloat16)
++            low_shared = T.alloc_shared((block_N, STEP), T.uint8)
++            code_shared = T.alloc_shared((block_N, STEP // 2), T.uint8)
++            B_shared = T.alloc_shared((block_N, STEP), T.bfloat16)
++            C_local = T.alloc_fragment((block_M, block_N), T.float32)
++            low_a = T.alloc_local((VEC,), T.uint8)
++            low_b = T.alloc_local((VEC,), T.uint8)
++            codes = T.alloc_local((VEC,), T.uint8)
++            out_a = T.alloc_local((VEC,), T.bfloat16)
++            out_b = T.alloc_local((VEC,), T.bfloat16)
++            tx = T.get_thread_binding()
++            T.clear(C_local)
++            # The copies run num_stages - 1 steps ahead; decoding and the GEMM
++            # share the last stage, so the decoded weights need one buffer.
++            last = num_stages - 1
++            act_stage = 0 if act_stages is None else last - act_stages + 1
++            for s in (
++                T.serial(steps)
++                if num_stages <= 1
++                else T.Pipelined(
++                    steps, order=[0, 1, 2, 3, 4], stage=[act_stage, 0, 0, last, last]
++                )
++            ):
++                T.copy(A[by * block_M, s * STEP], A_shared)
++                T.copy(W[bx * block_N, s * STEP], low_shared)
++                T.copy(W[bx * block_N, K + s * (STEP // 2)], code_shared)
++                # Each item is 16 columns of a group's low half and the same
++                # 16 of its high half, which share 16 code bytes.
++                for step in T.serial(T.ceildiv(items, threads)):
++                    item = step * threads + tx
++                    if items % threads == 0 or item < items:
++                        j = item // (step_groups * slices)
++                        g = item // slices % step_groups
++                        c = item % slices * VEC
++                        for v in T.vectorized(VEC):
++                            low_a[v] = low_shared[j, g * GROUP + c + v]
++                        for v in T.vectorized(VEC):
++                            low_b[v] = low_shared[j, g * GROUP + HALF + c + v]
++                        for v in T.vectorized(VEC):
++                            codes[v] = code_shared[j, g * HALF + c + v]
++                        T.call_extern(
++                            "handle",
++                            f"vllm_vocab_decode_vec16<{base_minus_one}>",
++                            T.address_of(low_a[0]),
++                            T.address_of(low_b[0]),
++                            T.address_of(codes[0]),
++                            T.address_of(out_a[0]),
++                            T.address_of(out_b[0]),
++                        )
++                        for v in T.vectorized(VEC):
++                            B_shared[j, g * GROUP + c + v] = out_a[v]
++                        for v in T.vectorized(VEC):
++                            B_shared[j, g * GROUP + HALF + c + v] = out_b[v]
++                T.gemm(A_shared, B_shared, C_local, transpose_B=True)
++            if E > 0:
++                T.call_extern(
++                    "handle",
++                    "pgx_correct_clocal",
++                    block_M,
++                    block_N,
++                    threads,
++                    K,
++                    T.address_of(A[0, 0]),
++                    T.address_of(exception_rows[0]),
++                    T.address_of(exception_entries[0]),
++                    T.address_of(row_offsets[0]),
++                    by,
++                    bx,
++                    M,
++                    E,
++                    tx,
++                )
++            T.copy(C_local, C[by * block_M, bx * block_N])
++
++    return vocab_packed_projection
++
++
+ @tilelang.jit
+ def packed_vocab_greedy_partials(
+     N: int,
+@@ -1073,6 +1257,152 @@
+                                 C_local[i, j] = C_local[i, j] + value * T.Cast(
+                                     T.float32, A[token, column]
+                                 )
++            if out_dtype != T.float32:
++                T.copy(C_local, C_round)
++                T.copy(C_round, C_local)
++            T.call_extern(
++                "handle",
++                "vllm_vocab_tile_argmax_clocal",
++                        block_M,
++                        block_N,
++                        threads,
++                T.address_of(smem_v[0]),
++                T.address_of(smem_i[0]),
++                T.address_of(partial_vals[0, 0]),
++                T.address_of(partial_idxs[0, 0]),
++                by,
++                bx,
++                M,
++                vocab,
++                num_tiles,
++                tx,
++            )
++
++    return vocab_packed_greedy_partials
++
++
++@tilelang.jit
++def packed_vocab_greedy_columns(
++    N: int,
++    K: int,
++    exponent_base: int,
++    block_M: int = 16,
++    block_N: int = 64,
++    num_stages: int = 3,
++    threads: int = 128,
++    step_groups: int = 1,
++    act_stages: int | None = None,
++    out_dtype: T.dtype = T.bfloat16,
++):
++    """Per-tile ``(max, shard index)`` of ``A @ W^T`` for BF16 ``A[M, K]`` and the
++    packed ``W``, reduced in each CTA's epilogue without writing the ``[M, N]``
++    logits tensor to DRAM."""
++    assert (N, K, exponent_base) == (16160, 5120, 112)
++    assert N % block_N == 0 and out_dtype == T.float32
++    assert K % (GROUP * step_groups) == 0
++    assert (
++        shared_memory_bytes(
++            block_M, block_N, num_stages, step_groups, act_stages=act_stages
++        )
++        <= SHARED_MEMORY
++    )
++    steps = K // (GROUP * step_groups)
++    STEP = GROUP * step_groups
++    row_bytes = K + K // 2
++    base_minus_one = exponent_base - 1
++    slices = HALF // VEC
++    items = block_N * step_groups * slices
++    num_tiles = (N + block_N - 1) // block_N
++    warps_n = (threads // 32) // (1 if block_M == 16 else 2)
++    M = T.dynamic("M")
++    E = T.dynamic("E")
++
++    @T.prim_func
++    def vocab_packed_greedy_partials(
++        A: T.Tensor((M, K), T.bfloat16),
++        W: T.Tensor((N, row_bytes), T.uint8),
++        exception_rows: T.Tensor((E,), T.int32),
++        exception_entries: T.Tensor((E,), T.int32),
++        row_offsets: T.Tensor((N + 1,), T.int32),
++        partial_vals: T.Tensor((M, num_tiles), T.float32),
++        partial_idxs: T.Tensor((M, num_tiles), T.int32),
++        vocab: T.int32,
++    ):
++        with T.Kernel(
++            T.ceildiv(M, block_M), T.ceildiv(N, block_N), threads=threads
++        ) as (by, bx):
++            T.import_source(_COLUMN_HEADER)
++            A_shared = T.alloc_shared((block_M, STEP), T.bfloat16)
++            low_shared = T.alloc_shared((block_N, STEP), T.uint8)
++            code_shared = T.alloc_shared((block_N, STEP // 2), T.uint8)
++            B_shared = T.alloc_shared((block_N, STEP), T.bfloat16)
++            smem_v = T.alloc_shared((block_M * warps_n,), T.float32)
++            smem_i = T.alloc_shared((block_M * warps_n,), T.int32)
++            C_local = T.alloc_fragment((block_M, block_N), T.float32)
++            C_round = T.alloc_fragment((block_M, block_N), out_dtype)
++            low_a = T.alloc_local((VEC,), T.uint8)
++            low_b = T.alloc_local((VEC,), T.uint8)
++            codes = T.alloc_local((VEC,), T.uint8)
++            out_a = T.alloc_local((VEC,), T.bfloat16)
++            out_b = T.alloc_local((VEC,), T.bfloat16)
++            tx = T.get_thread_binding()
++            T.clear(C_local)
++            last = num_stages - 1
++            act_stage = 0 if act_stages is None else last - act_stages + 1
++            for s in (
++                T.serial(steps)
++                if num_stages <= 1
++                else T.Pipelined(
++                    steps, order=[0, 1, 2, 3, 4], stage=[act_stage, 0, 0, last, last]
++                )
++            ):
++                T.copy(A[by * block_M, s * STEP], A_shared)
++                T.copy(W[bx * block_N, s * STEP], low_shared)
++                T.copy(W[bx * block_N, K + s * (STEP // 2)], code_shared)
++                for step in T.serial(T.ceildiv(items, threads)):
++                    item = step * threads + tx
++                    if items % threads == 0 or item < items:
++                        j = item // (step_groups * slices)
++                        g = item // slices % step_groups
++                        c = item % slices * VEC
++                        for v in T.vectorized(VEC):
++                            low_a[v] = low_shared[j, g * GROUP + c + v]
++                        for v in T.vectorized(VEC):
++                            low_b[v] = low_shared[j, g * GROUP + HALF + c + v]
++                        for v in T.vectorized(VEC):
++                            codes[v] = code_shared[j, g * HALF + c + v]
++                        T.call_extern(
++                            "handle",
++                            f"vllm_vocab_decode_vec16<{base_minus_one}>",
++                            T.address_of(low_a[0]),
++                            T.address_of(low_b[0]),
++                            T.address_of(codes[0]),
++                            T.address_of(out_a[0]),
++                            T.address_of(out_b[0]),
++                        )
++                        for v in T.vectorized(VEC):
++                            B_shared[j, g * GROUP + c + v] = out_a[v]
++                        for v in T.vectorized(VEC):
++                            B_shared[j, g * GROUP + HALF + c + v] = out_b[v]
++                T.gemm(A_shared, B_shared, C_local, transpose_B=True)
++            if E > 0:
++                T.call_extern(
++                    "handle",
++                    "pgx_correct_clocal",
++                    block_M,
++                    block_N,
++                    threads,
++                    K,
++                    T.address_of(A[0, 0]),
++                    T.address_of(exception_rows[0]),
++                    T.address_of(exception_entries[0]),
++                    T.address_of(row_offsets[0]),
++                    by,
++                    bx,
++                    M,
++                    E,
++                    tx,
++                )
+             if out_dtype != T.float32:
+                 T.copy(C_local, C_round)
+                 T.copy(C_round, C_local)
+@@ -1623,7 +1953,7 @@
+     """A packed head's projection for every token tile, as calls (its exponent base
+     comes from the packed weights)."""
+     n, k = int(layer.weight.shape[0]), layer.packed_bf16_in_features
+-    return {
++    calls = {
+         block_M: prepare.call(
+             packed_vocab_projection,
+             n,
+@@ -1635,6 +1965,38 @@
+         )
+         for block_M in _head_row_tiles(layer)
+     }
++    # Retain the stock 128-row kernel. Declare a separate, multi-tile variant
++    # before the cache is frozen, restricted to the measured packed head.
++    if (
++        _TP8_MATERIALIZED_COLUMNS
++        and n == 16160
++        and k == 5120
++        and layer.packed_bf16_exponent_base == 112
++        and out_dtype == torch.float32
++        and 128 in calls
++    ):
++        for tile in _head_row_tiles(layer):
++            calls[f"tp8_col{tile}"] = prepare.call(
++                packed_vocab_columns,
++                n,
++                k,
++                layer.packed_bf16_exponent_base,
++                block_M=tile,
++                out_dtype=_OUT[out_dtype],
++                **tile_config(tile, k),
++            )
++        config = tile_config(128, k)
++        config["num_stages"] = 2
++        calls["tp8_multi_tile"] = prepare.call(
++            packed_vocab_columns,
++            n,
++            k,
++            layer.packed_bf16_exponent_base,
++            block_M=128,
++            out_dtype=_OUT[out_dtype],
++            **config,
++        )
++    return calls
+ 
+ 
+ def _packed_head_greedy_kernels(layer: nn.Module, out_dtype: torch.dtype) -> dict:
+@@ -1841,7 +2203,28 @@
+     partials = greedy["partials"]
+     finishes = greedy["finishes"]
+ 
++    columns = {}
++    if (
++        _TP8_GREEDY_COLUMNS
++        and int(layer.weight.shape[0]) == 16160
++        and layer.packed_bf16_in_features == 5120
++        and layer.packed_bf16_exponent_base == 112
++        and out_dtype == torch.float32
++        and 128 in partials
++    ):
++        columns = {
++            m: prepare.call(packed_vocab_greedy_columns, *args, **kwargs)
++            for m, (_, args, kwargs) in partials.items()
++        }
++        fn, args, options = columns[128]
++        two_stage = dict(options, num_stages=2)
++        columns["tp8_large"] = prepare.call(fn, *args, **two_stage)
++
+     def bind_greedy() -> None:
++        layer.tp8_greedy_columns = {
++            m: function(*args, **kwargs)
++            for m, (function, args, kwargs) in columns.items()
++        }
+         n, k = int(layer.weight.shape[0]), layer.packed_bf16_in_features
+         compiled_finishes = {
+             num_tiles: function(*args, **kwargs)
+@@ -1861,7 +2244,7 @@
+         }
+ 
+     prepare.declare(
+-        lambda: list(partials.values()) + list(finishes.values()),
++        lambda: list(partials.values()) + list(finishes.values()) + list(columns.values()),
+         bind=bind_greedy,
+     )
+     if getattr(layer, "tilelang_markov_head", False):
+@@ -1930,7 +2313,12 @@
+             dtype=getattr(layer, "tilelang_vocab_dtype", torch.bfloat16),
+             device=x.device,
+         )
+-    kernel = layer.tilelang_vocab[row_tile(rows)]
++    if 0 < rows <= 128 and "tp8_multi_tile" in layer.tilelang_vocab:
++        kernel = layer.tilelang_vocab[f"tp8_col{row_tile(rows)}"]
++    elif 128 < rows <= 640 and "tp8_multi_tile" in layer.tilelang_vocab:
++        kernel = layer.tilelang_vocab["tp8_multi_tile"]
++    else:
++        kernel = layer.tilelang_vocab[row_tile(rows)]
+     if hasattr(layer, "packed_bf16_exponent_base"):
+         kernel(
+             x,
+@@ -2036,6 +2424,9 @@
+     partials_kernel, finish_kernel, num_tiles = layer.tilelang_vocab_greedy[
+         row_tile(rows)
+     ]
++    if 0 < rows <= 768 and getattr(layer, "tp8_greedy_columns", None):
++        key = "tp8_large" if rows > 128 else row_tile(rows)
++        partials_kernel = layer.tp8_greedy_columns[key]
+     partial_vals, partial_idxs, pairs = _vocab_greedy_buffers(
+         layer,
+         rows,
