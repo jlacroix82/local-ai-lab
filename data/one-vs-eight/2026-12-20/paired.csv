@@ -1,0 +1,50 @@
+model,change,category,n,before,after,both,gained,lost,neither
+Qwen4,format,all,50,19,27,13,14,6,17
+Qwen4,format,Reasoning,10,2,7,1,6,1,2
+Qwen4,format,Math,10,0,3,0,3,0,7
+Qwen4,format,Coding,10,10,10,10,0,0,0
+Qwen4,format,Tool use,10,7,2,2,0,5,3
+Qwen4,format,Long-context accuracy,10,0,5,0,5,0,5
+Qwen4,auto-repair-1,completed,8,4,5,3,2,1,2
+Qwen4,auto-repair-1,original_steps,8,4,4,3,1,1,3
+Qwen4,auto-repair-1,artifact,8,7,7,6,1,1,0
+Qwen4,auto-repair-2,completed,8,5,7,5,2,0,1
+Qwen4,auto-repair-2,original_steps,8,5,6,4,2,1,1
+Qwen4,auto-repair-2,artifact,8,6,8,6,2,0,0
+Qwen4,auto-mixed-mixed,completed,8,0,0,0,0,0,8
+Qwen4,auto-mixed-mixed,original_steps,8,0,0,0,0,0,8
+Qwen4,auto-mixed-mixed,artifact,8,1,5,0,5,1,2
+NemoChonk,format,all,50,19,19,15,4,4,27
+NemoChonk,format,Reasoning,10,5,4,4,0,1,5
+NemoChonk,format,Math,10,3,2,1,1,2,6
+NemoChonk,format,Coding,10,8,9,8,1,0,1
+NemoChonk,format,Tool use,10,3,4,2,2,1,5
+NemoChonk,format,Long-context accuracy,10,0,0,0,0,0,10
+NemoChonk,auto-repair-1,completed,8,0,8,0,8,0,0
+NemoChonk,auto-repair-1,original_steps,8,0,0,0,0,0,8
+NemoChonk,auto-repair-1,artifact,8,8,8,8,0,0,0
+NemoChonk,auto-repair-2,completed,8,0,8,0,8,0,0
+NemoChonk,auto-repair-2,original_steps,8,0,0,0,0,0,8
+NemoChonk,auto-repair-2,artifact,8,8,8,8,0,0,0
+NemoChonk,auto-mixed-mixed,completed,8,2,4,2,2,0,4
+NemoChonk,auto-mixed-mixed,original_steps,8,2,4,2,2,0,4
+NemoChonk,auto-mixed-mixed,artifact,8,8,8,8,0,0,0
+DeepSeek,format,all,50,31,29,28,1,3,18
+DeepSeek,format,Reasoning,10,5,3,3,0,2,5
+DeepSeek,format,Math,10,5,4,4,0,1,5
+DeepSeek,format,Coding,10,10,10,10,0,0,0
+DeepSeek,format,Tool use,10,10,10,10,0,0,0
+DeepSeek,format,Long-context accuracy,10,1,2,1,1,0,8
+DeepSeek,low-512,all,10,1,10,1,9,0,0
+DeepSeek,low-512,Long-context accuracy,10,1,10,1,9,0,0
+DeepSeek,low-7460,all,10,0,9,0,9,0,1
+DeepSeek,low-7460,Long-context accuracy,10,0,9,0,9,0,1
+DeepSeek,auto-repair-1,completed,8,8,8,8,0,0,0
+DeepSeek,auto-repair-1,original_steps,8,8,8,8,0,0,0
+DeepSeek,auto-repair-1,artifact,8,8,8,8,0,0,0
+DeepSeek,auto-repair-2,completed,8,8,8,8,0,0,0
+DeepSeek,auto-repair-2,original_steps,8,8,8,8,0,0,0
+DeepSeek,auto-repair-2,artifact,8,8,8,8,0,0,0
+DeepSeek,auto-mixed-mixed,completed,8,8,8,8,0,0,0
+DeepSeek,auto-mixed-mixed,original_steps,8,8,8,8,0,0,0
+DeepSeek,auto-mixed-mixed,artifact,8,8,8,8,0,0,0

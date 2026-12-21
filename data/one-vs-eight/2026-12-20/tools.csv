@@ -1,0 +1,61 @@
+model,phase,case,calls,read_calls,save_calls,temporary_faults,verified_state,passed,reason
+Qwen4,pilot,4-01,2,1,1,0,1,1,passed
+Qwen4,pilot,4-02,2,1,1,0,1,1,passed
+Qwen4,pilot,4-03,3,2,1,0,0,0,wrong state or missing save
+Qwen4,pilot,4-04,3,2,1,1,1,1,passed
+Qwen4,pilot,4-05,3,2,1,0,1,1,passed
+Qwen4,pilot,4-06,2,1,1,0,1,1,passed
+Qwen4,pilot,4-07,4,3,1,1,0,0,wrong state or missing save
+Qwen4,pilot,4-08,3,2,1,1,1,1,passed
+Qwen4,pilot,4-09,3,2,1,0,0,0,wrong state or missing save
+Qwen4,pilot,4-10,0,0,0,0,1,1,passed
+Qwen4,format/pilot,4-01,2,1,1,0,1,0,wrong receipt
+Qwen4,format/pilot,4-02,2,1,1,0,1,0,wrong receipt
+Qwen4,format/pilot,4-03,3,2,1,0,0,0,wrong state or missing save
+Qwen4,format/pilot,4-04,3,2,1,1,1,1,passed
+Qwen4,format/pilot,4-05,3,2,1,0,1,0,wrong receipt
+Qwen4,format/pilot,4-06,2,1,1,0,1,0,wrong receipt
+Qwen4,format/pilot,4-07,4,3,1,1,0,0,wrong state or missing save
+Qwen4,format/pilot,4-08,3,2,1,1,1,0,wrong receipt
+Qwen4,format/pilot,4-09,3,2,1,0,0,0,wrong state or missing save
+Qwen4,format/pilot,4-10,0,0,0,0,1,1,passed
+NemoChonk,pilot,4-01,2,1,1,0,1,0,wrong receipt
+NemoChonk,pilot,4-02,5,5,0,0,0,0,wrong state or missing save
+NemoChonk,pilot,4-03,3,2,1,0,0,0,wrong state or missing save
+NemoChonk,pilot,4-04,3,2,1,1,1,1,passed
+NemoChonk,pilot,4-05,3,2,1,0,1,0,wrong receipt
+NemoChonk,pilot,4-06,2,1,1,0,1,0,wrong receipt
+NemoChonk,pilot,4-07,4,3,1,1,0,0,wrong state or missing save
+NemoChonk,pilot,4-08,3,2,1,1,1,1,passed
+NemoChonk,pilot,4-09,3,2,1,0,0,0,wrong state or missing save
+NemoChonk,pilot,4-10,0,0,0,0,1,1,passed
+NemoChonk,format/pilot,4-01,1,1,0,0,0,0,wrong state or missing save
+NemoChonk,format/pilot,4-02,1,1,0,0,0,0,wrong state or missing save
+NemoChonk,format/pilot,4-03,3,2,1,0,1,1,passed
+NemoChonk,format/pilot,4-04,3,2,1,1,1,1,passed
+NemoChonk,format/pilot,4-05,3,2,1,0,1,1,passed
+NemoChonk,format/pilot,4-06,1,1,0,0,0,0,wrong state or missing save
+NemoChonk,format/pilot,4-07,4,3,1,1,0,0,wrong state or missing save
+NemoChonk,format/pilot,4-08,3,2,1,1,1,0,wrong receipt
+NemoChonk,format/pilot,4-09,3,2,1,0,0,0,wrong state or missing save
+NemoChonk,format/pilot,4-10,0,0,0,0,1,1,passed
+DeepSeek,pilot,4-01,2,1,1,0,1,1,passed
+DeepSeek,pilot,4-02,2,1,1,0,1,1,passed
+DeepSeek,pilot,4-03,3,2,1,0,1,1,passed
+DeepSeek,pilot,4-04,3,2,1,1,1,1,passed
+DeepSeek,pilot,4-05,3,2,1,0,1,1,passed
+DeepSeek,pilot,4-06,2,1,1,0,1,1,passed
+DeepSeek,pilot,4-07,4,3,1,1,1,1,passed
+DeepSeek,pilot,4-08,3,2,1,1,1,1,passed
+DeepSeek,pilot,4-09,3,2,1,0,1,1,passed
+DeepSeek,pilot,4-10,0,0,0,0,1,1,passed
+DeepSeek,format/pilot,4-01,2,1,1,0,1,1,passed
+DeepSeek,format/pilot,4-02,2,1,1,0,1,1,passed
+DeepSeek,format/pilot,4-03,3,2,1,0,1,1,passed
+DeepSeek,format/pilot,4-04,3,2,1,1,1,1,passed
+DeepSeek,format/pilot,4-05,3,2,1,0,1,1,passed
+DeepSeek,format/pilot,4-06,2,1,1,0,1,1,passed
+DeepSeek,format/pilot,4-07,4,3,1,1,1,1,passed
+DeepSeek,format/pilot,4-08,3,2,1,1,1,1,passed
+DeepSeek,format/pilot,4-09,3,2,1,0,1,1,passed
+DeepSeek,format/pilot,4-10,0,0,0,0,1,1,passed

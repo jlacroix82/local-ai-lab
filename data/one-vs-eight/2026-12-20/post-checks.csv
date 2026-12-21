@@ -1,0 +1,5 @@
+model,test,requests,successful,min_cached_opening
+DeepSeek,late8,8,8,66048
+DeepSeek,replay8,8,8,66048
+Qwen4,speed-4k,1,1,0
+Qwen4,speed-4k-replay,1,1,4064

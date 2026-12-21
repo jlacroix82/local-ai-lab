@@ -1,0 +1,9 @@
+stage,requests_completed,preemptions,kv_gib_per_rank,engine_pool_tokens
+follow,62,0,6,6165971
+follow2,71,0,6,6165971
+hermes-deepseek,220,0,6,6165971
+qual,57,0,6,6165971
+quality,141,0,6,6165971
+reasoning,20,0,6,6165971
+short-deepseek,78,0,6,6165971
+speed-deepseek,18,0,6,6165971

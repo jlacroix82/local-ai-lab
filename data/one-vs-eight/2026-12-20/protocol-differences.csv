@@ -1,0 +1,3 @@
+profile,case,expected,received
+NemoChonk,07_nested,"{""outer"": {""list"": [1, {""x"": true}]}}","{""outer"": {""list"": 1, ""x"": true}}"
+NemoChonk,09_unicode_arguments,"""café 東京 🦊""","""café¶¶東京 ¶🦊"""

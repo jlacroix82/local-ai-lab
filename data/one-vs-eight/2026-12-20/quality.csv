@@ -1,0 +1,70 @@
+model,phase,category,n,passed,correct,terminated,min_tokens,max_tokens,output_tokens,missing_usage,median_s,group_s
+Qwen4,pilot,all,50,19,19,50,55,14685,5713,0,0.80512,96.466052
+Qwen4,pilot,Reasoning,10,2,2,10,55,85,444,0,0.508387,
+Qwen4,pilot,Math,10,0,0,10,56,66,737,0,0.670764,
+Qwen4,pilot,Coding,10,10,10,10,104,126,152,0,0.248618,
+Qwen4,pilot,Tool use,10,7,7,10,329,394,1416,0,1.576743,
+Qwen4,pilot,Long-context accuracy,10,0,0,10,14664,14685,2964,0,6.742225,
+Qwen4,format/pilot,all,50,27,32,50,100,14730,2095,0,0.271887,61.627842
+Qwen4,format/pilot,Reasoning,10,7,7,10,100,130,23,0,0.123592,
+Qwen4,format/pilot,Math,10,3,3,10,101,111,210,0,0.14285,
+Qwen4,format/pilot,Coding,10,10,10,10,149,171,122,0,0.243595,
+Qwen4,format/pilot,Tool use,10,2,7,10,374,439,1254,0,1.452845,
+Qwen4,format/pilot,Long-context accuracy,10,5,5,10,14709,14730,486,0,4.133376,
+Qwen4,public,all,40,12,12,40,59,146,1942,0,0.418679,23.388006
+Qwen4,public,ARC-Challenge,20,10,10,20,59,132,525,0,0.156256,
+Qwen4,public,GSM8K,20,2,2,20,61,146,1417,0,0.6661,
+Qwen4,extended-1900,all,10,0,0,10,54128,54168,2794,0,16.541506,162.537569
+Qwen4,extended-1900,Long-context accuracy,10,0,0,10,54128,54168,2794,0,16.541506,
+Qwen4,extended-3800,all,10,0,0,10,108175,108249,1797,0,28.263064,291.855799
+Qwen4,extended-3800,Long-context accuracy,10,0,0,10,108175,108249,1797,0,28.263064,
+Qwen4,extended-4500,all,10,0,0,10,128061,128164,1470,0,33.372698,341.453638
+Qwen4,extended-4500,Long-context accuracy,10,0,0,10,128061,128164,1470,0,33.372698,
+Qwen4,extended-7460,all,10,0,0,10,212252,212383,982,0,56.488247,568.929369
+Qwen4,extended-7460,Long-context accuracy,10,0,0,10,212252,212383,982,0,56.488247,
+NemoChonk,pilot,all,50,19,22,50,49,8971,1491,0,0.451,95.166424
+NemoChonk,pilot,Reasoning,10,5,5,10,49,79,23,0,0.265783,
+NemoChonk,pilot,Math,10,3,3,10,49,58,84,0,0.232501,
+NemoChonk,pilot,Coding,10,8,8,10,96,114,102,0,0.440493,
+NemoChonk,pilot,Tool use,10,3,6,10,227,291,896,0,3.151918,
+NemoChonk,pilot,Long-context accuracy,10,0,0,10,8969,8971,386,0,5.253141,
+NemoChonk,format/pilot,all,50,19,20,50,92,9014,1077,0,0.581828,86.953944
+NemoChonk,format/pilot,Reasoning,10,4,4,10,92,122,27,0,0.345783,
+NemoChonk,format/pilot,Math,10,2,2,10,92,101,26,0,0.334077,
+NemoChonk,format/pilot,Coding,10,9,9,10,139,157,90,0,0.596676,
+NemoChonk,format/pilot,Tool use,10,4,5,10,270,334,594,0,2.678778,
+NemoChonk,format/pilot,Long-context accuracy,10,0,0,10,9012,9014,340,0,4.944671,
+NemoChonk,public,all,40,22,22,40,49,137,125,0,0.303335,12.85539
+NemoChonk,public,ARC-Challenge,20,19,19,20,49,123,40,0,0.295532,
+NemoChonk,public,GSM8K,20,3,3,20,55,137,85,0,0.309947,
+NemoChonk,extended-1900,all,10,0,0,10,33027,33030,422,0,17.096558,170.043867
+NemoChonk,extended-1900,Long-context accuracy,10,0,0,10,33027,33030,422,0,17.096558,
+NemoChonk,extended-3800,all,10,0,0,10,65960,65963,392,0,33.552618,334.893213
+NemoChonk,extended-3800,Long-context accuracy,10,0,0,10,65960,65963,392,0,33.552618,
+NemoChonk,extended-7460,all,10,0,0,10,129402,129404,392,0,65.40538,655.864603
+NemoChonk,extended-7460,Long-context accuracy,10,0,0,10,129402,129404,392,0,65.40538,
+DeepSeek,pilot,all,50,31,31,50,36,8960,2269,0,0.244072,36.738361
+DeepSeek,pilot,Reasoning,10,5,5,10,36,66,77,0,0.129132,
+DeepSeek,pilot,Math,10,5,5,10,36,45,230,0,0.117864,
+DeepSeek,pilot,Coding,10,10,10,10,86,105,127,0,0.223555,
+DeepSeek,pilot,Tool use,10,10,10,10,406,470,1485,0,1.415748,
+DeepSeek,pilot,Long-context accuracy,10,1,1,10,8958,8960,350,0,1.758457,
+DeepSeek,format/pilot,all,50,29,29,50,78,9002,1942,0,0.223026,31.185759
+DeepSeek,format/pilot,Reasoning,10,3,3,10,78,108,22,0,0.159835,
+DeepSeek,format/pilot,Math,10,4,4,10,78,87,28,0,0.161355,
+DeepSeek,format/pilot,Coding,10,10,10,10,128,147,98,0,0.224338,
+DeepSeek,format/pilot,Tool use,10,10,10,10,446,510,1485,0,1.351607,
+DeepSeek,format/pilot,Long-context accuracy,10,2,2,10,9000,9002,309,0,1.365694,
+DeepSeek,public,all,40,32,32,40,36,123,250,0,0.151248,6.943756
+DeepSeek,public,ARC-Challenge,20,19,19,20,36,107,40,0,0.14777,
+DeepSeek,public,GSM8K,20,13,13,20,42,123,210,0,0.151912,
+DeepSeek,extended-1900,all,10,0,0,10,33016,33019,350,0,4.099834,42.037374
+DeepSeek,extended-1900,Long-context accuracy,10,0,0,10,33016,33019,350,0,4.099834,
+DeepSeek,extended-3800,all,10,1,1,10,65949,65952,350,0,7.68726,76.808567
+DeepSeek,extended-3800,Long-context accuracy,10,1,1,10,65949,65952,350,0,7.68726,
+DeepSeek,extended-7460,all,10,0,0,10,129391,129393,350,0,14.786735,147.003781
+DeepSeek,extended-7460,Long-context accuracy,10,0,0,10,129391,129393,350,0,14.786735,
+DeepSeek,reason/512,all,10,10,10,10,8984,8986,2561,0,2.636832,29.768628
+DeepSeek,reason/512,Long-context accuracy,10,10,10,10,8984,8986,2561,0,2.636832,
+DeepSeek,reason/7460,all,10,9,9,10,129417,129419,4248,0,16.845869,179.153089
+DeepSeek,reason/7460,Long-context accuracy,10,9,9,10,129417,129419,4248,0,16.845869,

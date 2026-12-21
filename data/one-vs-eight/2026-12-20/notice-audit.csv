@@ -1,0 +1,4 @@
+model,wave,case,notices,ids_arguments_and_result_match,agent_steps_otherwise_pass,strict_pass
+NemoChonk,mixedA,1,1,1,1,0
+NemoChonk,mixedA,4,1,1,0,0
+NemoChonk,mixedA,5,1,1,1,0
