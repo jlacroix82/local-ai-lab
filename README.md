@@ -10,6 +10,7 @@ The [comparison index](docs/comparisons.md) collects local before-and-after meas
 
 Use the [results handoff template](docs/results-handoff-template.md) to prepare new findings and evidence for the lab tracker.
 
+- **[20 · Testing on save took NemoChonk from 0 to 16 verified repairs](notes/20-one-vs-eight.md)** On one PGX, eight Hermes agents skipped testing even when the code was right. Automatic verification closed the gap on those eight repeated fixes. DeepSeek TP8 already passed them all. [Explore the comparison](https://jlacroix82.github.io/local-ai-lab/one-vs-eight/)
 - **[19 · Eight coding agents spent half as long on a changing project](notes/19-deepseek-1214-project-cache.md)** Keeping a stable project snapshot cut the wait for an initial repair and three updates from 164.80 to 78.15 seconds, including startup.
 - **[18 · Giving one developer a head start on a shared DeepSeek server](notes/18-deepseek-1214-overnight.md)** With eight cold projects, a first read cut the wait for a passing check from 46.51 to 14.27 seconds and added about one second to the group.
 - **[17 · Can DeepSeek learn to fix its own code?](notes/17-deepseek-1214-rsi.md)** Across 24 rounds the retry strategies tied at 228/620 in the middle phase, then the selected rule fixed 23/60 fresh issues versus 19/60 at higher cost and with more regressions. [Explore all 24 rounds](https://jlacroix82.github.io/local-ai-lab/deepseek-1214-rsi/)
